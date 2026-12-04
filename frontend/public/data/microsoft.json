@@ -2,15 +2,8 @@
   "name": "Microsoft",
   "slug": "microsoft",
   "ticker": "MSFT",
-  "fetched_at": "2026-12-03T14:07:10.460393+00:00",
+  "fetched_at": "2026-12-04T20:04:19.680614+00:00",
   "news": [
-    {
-      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5\" target=\"_blank\">‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
-      "published": "2026-12-03T06:24:00+00:00",
-      "source": "The Guardian"
-    },
     {
       "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning - CNBC",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZ3pRTkFJUVRScFhLZnhOenh0dWFCZWdOeF8weDFDRVVkQ2o3U0NpTzZ1Q0Q3cnpuMUFzWEZ1OEhJeng1ZjNIeU93WTVpeXB5NkVyX0RWNEptcnRQSVJvTGVTY0xOeHdXU09HSXV0WEdDaS1ZMS14NWppR1RjblJpZ1hKYXd4Y1lFYTVYUmxJYTBTZ9IBlwFBVV95cUxPTWdhcTh6UVpMQnBKLTA4bkJBWnhsaDlkLV9CYURJcTlhY0Y1Z2xZREFFMHJ6elVyMlRpVEFQcXViUHVEV255QlhiVFlDWG1aeGJGaUY1ZlZYMld0VUIwNnZhaXJ4bnhhQjU3M2IxMUtUbVB5OVZCdHJrMnBaN05jRnBuVWJZUkhKVU1aeHRycDdoLWlYQ0Vr?oc=5",
@@ -19,46 +12,53 @@
       "source": "CNBC"
     },
     {
-      "title": "\"Do not ignore this. This is no longer a drill\" Cloudflare, Anthropic, Microsoft, and other major tech giants issue emergency statement as U.S. government urges organizations to rapidly harden encryption after alarming AI cybersecurity discovery - Windows Central",
-      "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNdF96V2VwYVJzMFhrZ0h1WVBIVVR0TzZOUTNib2pEcjVhcEJIUjlnSkdxUHJxTWZUb294TVN6U0RFZDEyZnhiSWIzZHN6U25MMnN1ejBXMnl2ZmlCRjdoMHJtZ1N2YmdWSXFqcGJwZVlubkRyZ3pRdzBGbWNMZzZXNFliR1dhRTlUdTY4T1A2ZjhZZ2pSS3ZMc0VnQ1A1TkpQR2plVk52bEFuODF3OE90RV9xTzFSMFJUMWZZYlFLU0x0ZnVLSHg0N29BSHZyS3FuV2FZQWRHelMzTlJUWTlJeC1sbndNdnBHN0ZZVUZVai1sUE9jTkczbHVxNF9NMWJOb0lJV2cxUlY1VWRia1RWdnJFaXd3UnZDSHU4ekpOcjNCeHhxTG1BNTlDQjlFZFJmaEEzYlpRazFLNUtraWZwa1NJakVNUERzZDZyenRGN01mbWk2OVR3VUYyeEc5T3pfVXdjMVJkVVVyV3kxWDZNeFBVQVRTbUlfM3FBa0VhcHA0aG8?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwNBVV95cUxNdF96V2VwYVJzMFhrZ0h1WVBIVVR0TzZOUTNib2pEcjVhcEJIUjlnSkdxUHJxTWZUb294TVN6U0RFZDEyZnhiSWIzZHN6U25MMnN1ejBXMnl2ZmlCRjdoMHJtZ1N2YmdWSXFqcGJwZVlubkRyZ3pRdzBGbWNMZzZXNFliR1dhRTlUdTY4T1A2ZjhZZ2pSS3ZMc0VnQ1A1TkpQR2plVk52bEFuODF3OE90RV9xTzFSMFJUMWZZYlFLU0x0ZnVLSHg0N29BSHZyS3FuV2FZQWRHelMzTlJUWTlJeC1sbndNdnBHN0ZZVUZVai1sUE9jTkczbHVxNF9NMWJOb0lJV2cxUlY1VWRia1RWdnJFaXd3UnZDSHU4ekpOcjNCeHhxTG1BNTlDQjlFZFJmaEEzYlpRazFLNUtraWZwa1NJakVNUERzZDZyenRGN01mbWk2OVR3VUYyeEc5T3pfVXdjMVJkVVVyV3kxWDZNeFBVQVRTbUlfM3FBa0VhcHA0aG8?oc=5\" target=\"_blank\">\"Do not ignore this. This is no longer a drill\" Cloudflare, Anthropic, Microsoft, and other major tech giants issue emergency statement as U.S. government urges organizations to rapidly harden encryption after alarming AI cybersecurity discovery</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Central</font>",
-      "published": "2026-12-03T09:58:57+00:00",
-      "source": "Windows Central"
+      "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQX1FSZ09tVjg4ZHNFUDhuMEZTSGtUSktLLXhwNTBpTWw3Uk5iR2F3Z1paTzVJUmZNTWlsMjI4Nml5eXVJclVNT2R5ZHNoTDM0NFhoLXFrN0RDY1R3b1pKS0JRYU5Ed3NIYk5aRDJpcTNhT1F0QzhJaGYyZ29VbENYbUFZZGtiTzl4cVFTenl4N20xUDFTMTZaYW5fVmVEZlBVSWpGQ3IwSGY1dXUtYzlpdlg1ZkhhZWcwS1g4aENZc0pvYmpmc083UGM1c0ZJYUIzbmN6MU5rRHphOTUwS3c?oc=5\" target=\"_blank\">‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
+      "published": "2026-12-03T06:24:00+00:00",
+      "source": "The Guardian"
     },
     {
-      "title": "Apple, Google, Microsoft Join Calls for Immediate Action After NSA Warning - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VGdzMEc2UjVZZW9YSmtHNFlNMGQ5RUJ5SnBwS3JuT2dkMl9lLXdFa1pZa0FQNmZTbTNlMVhxWHdSRXlhakd3OFFRcmE4bUhmaFdWeF9HWmNwUkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3VGdzMEc2UjVZZW9YSmtHNFlNMGQ5RUJ5SnBwS3JuT2dkMl9lLXdFa1pZa0FQNmZTbTNlMVhxWHdSRXlhakd3OFFRcmE4bUhmaFdWeF9HWmNwUkE?oc=5\" target=\"_blank\">Apple, Google, Microsoft Join Calls for Immediate Action After NSA Warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox Business</font>",
-      "published": "2026-12-03T07:43:30+00:00",
-      "source": "Fox Business"
+      "title": "Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmpKSnpMdGpRcWdKMzNFTUZfY1NWSWZtcGlTM2lxZkpPMFBuTmtubERkRXBXY3ZjSm0wekhpZWtCdmlfVFVEeVc0ai1hWFNaa1JjWnZDUE9NNHFVWXdUWFM4aUwxeVVway1ydE1BWTkwNzltSlhkSmdqZE55NXgxN2FmZ28wcklpNy1tVldvZ21kbGFRQi1hZkVSdjFzYjI5MmhobQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmpKSnpMdGpRcWdKMzNFTUZfY1NWSWZtcGlTM2lxZkpPMFBuTmtubERkRXBXY3ZjSm0wekhpZWtCdmlfVFVEeVc0ai1hWFNaa1JjWnZDUE9NNHFVWXdUWFM4aUwxeVVway1ydE1BWTkwNzltSlhkSmdqZE55NXgxN2FmZ28wcklpNy1tVldvZ21kbGFRQi1hZkVSdjFzYjI5MmhobQ?oc=5\" target=\"_blank\">Apple, Google, Microsoft Urge Encryption Overhaul Over AI Threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-03T15:19:28+00:00",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "OpenAI, Microsoft, Apple tell firms nextgen security upgrade cannot wait - upi",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRpc1hNbURFWldlV1pNbkViTnB0bGZGbFpzMFZILWNST3Rwd1ZVMFQ1aDZWZ0JhdzhqNW56dXRlZ1daaEptM0F4VUthWnh1bVdjb2JNNzZGUjQ0V2Z6OWZsNmRxVTNQeUdJTWd5UDZIc2tESG16MUtXalVGeE15eWZLWndyLXZDdHdGZzJOWVNYdUt6eXNXZU5fOG9CUdIBowFBVV95cUxNQXdhU3d0RDFoZHBJSWItNlpZVHZWWHJRbHRzMkRnU2FMdTUwNkFPSzVVTmVWY3I2eWVhZE5Vb2NvaTdtY2lVdlNxUzhrTDJldDZFM3lSby13d0tUSi1QT25LajgtRVRFU0pTOENjZGNabUI0aGNhcDg5SW5QS3hVcjU2QXVrUXFSUV9Wa01NV2xfeVhZVWYtRGdiWkhMUUo0b0JV?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPdWRpc1hNbURFWldlV1pNbkViTnB0bGZGbFpzMFZILWNST3Rwd1ZVMFQ1aDZWZ0JhdzhqNW56dXRlZ1daaEptM0F4VUthWnh1bVdjb2JNNzZGUjQ0V2Z6OWZsNmRxVTNQeUdJTWd5UDZIc2tESG16MUtXalVGeE15eWZLWndyLXZDdHdGZzJOWVNYdUt6eXNXZU5fOG9CUdIBowFBVV95cUxNQXdhU3d0RDFoZHBJSWItNlpZVHZWWHJRbHRzMkRnU2FMdTUwNkFPSzVVTmVWY3I2eWVhZE5Vb2NvaTdtY2lVdlNxUzhrTDJldDZFM3lSby13d0tUSi1QT25LajgtRVRFU0pTOENjZGNabUI0aGNhcDg5SW5QS3hVcjU2QXVrUXFSUV9Wa01NV2xfeVhZVWYtRGdiWkhMUUo0b0JV?oc=5\" target=\"_blank\">OpenAI, Microsoft, Apple tell firms nextgen security upgrade cannot wait</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">upi</font>",
-      "published": "2026-12-03T11:37:32+00:00",
-      "source": "upi"
+      "title": "Bill Gates warns major cyberattacks could become a weekly reality - Axios",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmN0ODdFY2ZRdnMwOVdEZkxXSG5zUzRPVVNnU0U3SDhxaWFlVlBQdElNbllZamtqZWNrUVBNcXhGblRVZ2NCZ1FvSWhNMFdsNzB4VU1XVURzVlVPbkpzeUxwbmo2VHlxdkZ0M1RrdmxNeExPOEM0N0xwRVBGYmVTYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPbmN0ODdFY2ZRdnMwOVdEZkxXSG5zUzRPVVNnU0U3SDhxaWFlVlBQdElNbllZamtqZWNrUVBNcXhGblRVZ2NCZ1FvSWhNMFdsNzB4VU1XVURzVlVPbkpzeUxwbmo2VHlxdkZ0M1RrdmxNeExPOEM0N0xwRVBGYmVTYw?oc=5\" target=\"_blank\">Bill Gates warns major cyberattacks could become a weekly reality</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font>",
+      "published": "2026-12-04T02:52:46+00:00",
+      "source": "Axios"
     },
     {
-      "title": "Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum encryption - AppleInsider",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUdwUzhJMER4cWhRQTZYWXNJYklzNnhkNUQ3SFFyWWJyRndRVWZpcWZSLU9TRmN6TFEtTTlGeU5YZWp5UUdfMkJfVjhtUUhQQWU3MDJWTC1WTldtN0dzcnZEYzlhckZJekhVajNUWDBpbi1JODNjZTFqc2xOT1ZRd29IUk9ta0xVbllMZGszakxzRDVKMmpwODBvbnBmNnVQWkVZV2FpWXc5TUcwQTA4d0RJOWhadUFxMS13OQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOYUdwUzhJMER4cWhRQTZYWXNJYklzNnhkNUQ3SFFyWWJyRndRVWZpcWZSLU9TRmN6TFEtTTlGeU5YZWp5UUdfMkJfVjhtUUhQQWU3MDJWTC1WTldtN0dzcnZEYzlhckZJekhVajNUWDBpbi1JODNjZTFqc2xOT1ZRd29IUk9ta0xVbllMZGszakxzRDVKMmpwODBvbnBmNnVQWkVZV2FpWXc5TUcwQTA4d0RJOWhadUFxMS13OQ?oc=5\" target=\"_blank\">Apple, Google, Microsoft, Anthropic all urge adoption of post-quantum encryption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AppleInsider</font>",
-      "published": "2026-12-03T12:22:00+00:00",
-      "source": "AppleInsider"
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ndlA0STB3SVNqQ0lrSk1LVXZxR0JTUW9SNTBzclVzTFlIVmRuYXpTanBfRGo1cEdlTTZrejgxZUxrNnhoeU5LREV0dExKenlVcXRmZ2JCLU02TWVfRkViNURPaWM?oc=5\" target=\"_blank\">Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "published": "2026-12-04T16:46:00+00:00",
+      "source": "Barron's"
     },
     {
-      "title": "‘Do Not Ignore This’ — Google, Microsoft, Amazon Call for Urgent Security Action on AI Threat - TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFRabk52aXF4RU5FQkJKYzF2bzFNeGgwRUNlSUF5cGQ2NkVtTUwzeENyUXZmNWRvOUdhR1lpREJOUE14RzdqYnI0THNfdkliRnZxbEhleEJoOUpSWmxMVUJid2VrWHBKbHBEUDlZekpwTkowWk12MnJaU05PMl8xdUt6YUM2d3Y4c19uY1ZVLXBtc2lnUDg5bkdMOVVVc0NIUEEzY19BQzhyVUdUb2FvQnZUN0gtZU15?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFRabk52aXF4RU5FQkJKYzF2bzFNeGgwRUNlSUF5cGQ2NkVtTUwzeENyUXZmNWRvOUdhR1lpREJOUE14RzdqYnI0THNfdkliRnZxbEhleEJoOUpSWmxMVUJid2VrWHBKbHBEUDlZekpwTkowWk12MnJaU05PMl8xdUt6YUM2d3Y4c19uY1ZVLXBtc2lnUDg5bkdMOVVVc0NIUEEzY19BQzhyVUdUb2FvQnZUN0gtZU15?oc=5\" target=\"_blank\">‘Do Not Ignore This’ — Google, Microsoft, Amazon Call for Urgent Security Action on AI Threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TipRanks</font>",
-      "published": "2026-12-03T09:06:43+00:00",
-      "source": "TipRanks"
+      "title": "Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOUS12dkY0U0c5WHJFYU43TkNsbUpkeV85SkxsN0R4TWdRU0dKX1JWUnVKSDBxb3U1Z2VKYk8yZTV1UjFQN0dZalZROGVtS3JzY0NNVkFQNktDVU9OdTZHd3pHQ2F1LVVvTDYzdVdJc2M1cXFiOGVIaVBmT1V5M2JDY3hwcmtfTG02TkNUdlNLdUpza1dLaGZEdzdHV0xWTHZzT0RNT3QzUXl6U3o0QzlCVnRLNVJYenJBQ28xeFM2OA?oc=5\" target=\"_blank\">Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-03T10:37:15+00:00",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Global Cyber Threat: Microsoft, Google, Apple Issue Rare Warning - Gulte",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW05SVc2UGtiU1N5S2ZMNk1aS2dqSllzZG9HY0JtWnhiTS13Q21teGhoMTFmeHY5enZMaVctU19rVDVyTkJTVXAtV3RUUnEzZHk3dGFIbFVRLVVUWUlPWXlhSWZjMFphWUdxNjdfbnVZUlN0c2ZIMWNoSFgzckdEQVJBNWlpRVZEVmRYUWg2d2JLTXNkTHdYcVVWek14Z9IBowFBVV95cUxNV0ZRUklKc2RnemhkTzdEdjR3NG9Ha1lRWVg2ZkNNUDhuQmRRbFppazJMc0pjdTVwZE52TGhjOVcxYWs3TFM3VnRMcFI4a2ZHbDNTZm53YUc2bXRTMTVUb2E3LVVVeWM1YWdDa0dNZThxdHVnRUxtZmkwRmNNRGN0X190c01iQXROX0NaenVDNnlGUVRnMFo2dzJHcUNCMWszY05z?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNMW05SVc2UGtiU1N5S2ZMNk1aS2dqSllzZG9HY0JtWnhiTS13Q21teGhoMTFmeHY5enZMaVctU19rVDVyTkJTVXAtV3RUUnEzZHk3dGFIbFVRLVVUWUlPWXlhSWZjMFphWUdxNjdfbnVZUlN0c2ZIMWNoSFgzckdEQVJBNWlpRVZEVmRYUWg2d2JLTXNkTHdYcVVWek14Z9IBowFBVV95cUxNV0ZRUklKc2RnemhkTzdEdjR3NG9Ha1lRWVg2ZkNNUDhuQmRRbFppazJMc0pjdTVwZE52TGhjOVcxYWs3TFM3VnRMcFI4a2ZHbDNTZm53YUc2bXRTMTVUb2E3LVVVeWM1YWdDa0dNZThxdHVnRUxtZmkwRmNNRGN0X190c01iQXROX0NaenVDNnlGUVRnMFo2dzJHcUNCMWszY05z?oc=5\" target=\"_blank\">Global Cyber Threat: Microsoft, Google, Apple Issue Rare Warning</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gulte</font>",
-      "published": "2026-12-03T09:25:59+00:00",
-      "source": "Gulte"
+      "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQVmhRcUxZc1phY3BWS2dOdVhQU0htSDFWUUVXTkgzWmQ1cjVtWTdhdWVjRm9ITWdNQXF1UlVYd01lazR2M051VkJPdUpqTXdvQ2NyUl9XWkFwRkpwd21iX2Q3TTRrRURIUVJHSUxNdFlrd3paUWpBV1lyT21MOGYwcDJhbHNYRU5DVWtCVU1Mc0M2VUhl?oc=5\" target=\"_blank\">Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-04T19:25:19+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing - Ars Technica",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZDlaM3BkZmFzRHdGNTR0aHFUT2VVQXdJNWVQQ3c2ODRVUVdmbFFnbFFXeWF2bVVpLTlzdmN3d2d4clB3QnV4UV95cmUxVkttNm5CZUNMWHFOTzVSUFZ3eGtYOWRhM196LUY5bWYzWDczXzU1dUZhdTl1Q0ZjVG9KcjRBWktEWjEyekdYd291elpWeFRvRHpQakZQa0FPeUR2Q0pYVEFxSEgyWnRmU2E5TWVmUldsX2g0eXU1ekZkRVFFTG5R?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOZDlaM3BkZmFzRHdGNTR0aHFUT2VVQXdJNWVQQ3c2ODRVUVdmbFFnbFFXeWF2bVVpLTlzdmN3d2d4clB3QnV4UV95cmUxVkttNm5CZUNMWHFOTzVSUFZ3eGtYOWRhM196LUY5bWYzWDczXzU1dUZhdTl1Q0ZjVG9KcjRBWktEWjEyekdYd291elpWeFRvRHpQakZQa0FPeUR2Q0pYVEFxSEgyWnRmU2E5TWVmUldsX2g0eXU1ekZkRVFFTG5R?oc=5\" target=\"_blank\">Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
+      "published": "2026-12-03T18:39:06+00:00",
+      "source": "Ars Technica"
     }
   ],
   "product_launches": [
@@ -70,13 +70,6 @@
       "source": "The Verge"
     },
     {
-      "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5\" target=\"_blank\">Amazon Challenges Microsoft With Document, Spreadsheet Apps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "published": "2026-11-30T08:01:00+00:00",
-      "source": "Bloomberg.com"
-    },
-    {
       "title": "AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace - TechRadar",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMl9TUDVyRzlZSENyc0ZHSlhGNkNseF9GRUREdkUtUkxEOVZHSm4xV29vNWZHTXZYOGVVeDhBNFRKYUNhMVp0bUVwWXJkM3lxUmk4RkpTbHhFbkk0M1B5emUwVnNBc0xoRThLMlJoYld5cXF0VzFqTWNLTFNsOXYyaWRHM0s4aGk3aFk2Uk9kX3o5ams5WmZ0Ni02bzJ3eUp2RVhRdjhOaGVZWEFGRnVzandCWXBHb0FOdHlDYjNqemxkQl8tQUE?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPMl9TUDVyRzlZSENyc0ZHSlhGNkNseF9GRUREdkUtUkxEOVZHSm4xV29vNWZHTXZYOGVVeDhBNFRKYUNhMVp0bUVwWXJkM3lxUmk4RkpTbHhFbkk0M1B5emUwVnNBc0xoRThLMlJoYld5cXF0VzFqTWNLTFNsOXYyaWRHM0s4aGk3aFk2Uk9kX3o5ams5WmZ0Ni02bzJ3eUp2RVhRdjhOaGVZWEFGRnVzandCWXBHb0FOdHlDYjNqemxkQl8tQUE?oc=5\" target=\"_blank\">AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
@@ -84,36 +77,35 @@
       "source": "TechRadar"
     },
     {
-      "title": "Microsoft Contact Center Intelligence now generally available: Transform customer interactions - Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5\" target=\"_blank\">Microsoft Contact Center Intelligence now generally available: Transform customer interactions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft</font>",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": "Microsoft"
+      "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5\" target=\"_blank\">Amazon Challenges Microsoft With Document, Spreadsheet Apps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "published": "2026-11-30T08:01:00+00:00",
+      "source": "Bloomberg.com"
     },
     {
-      "title": "A Challenge for Microsoft Office: Amazon to Launch AI Apps for Working with Documents - Oninvest",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPazhHVUVDZW5vUEJpbGQwT0pVSjdxZW54eTREbWNuejNWZ01UTTNma3VNWnFNbzQ0aHg2Q20zSktqd281TTcxbHJqcU8zSEdfeklqUHdBM1Azcmk0YVFXcGl2Y3Vsb3Rhc0RVb3QtQzJHQWIzVm80QkJXV1JXN3dIaENfVWdJNF9JeTZub20wTkpVZjJZcWNxRWo2QmNCcFVyM0ZJQVdkOUpBaDBxWEtNRGpTWHVwa3c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPazhHVUVDZW5vUEJpbGQwT0pVSjdxZW54eTREbWNuejNWZ01UTTNma3VNWnFNbzQ0aHg2Q20zSktqd281TTcxbHJqcU8zSEdfeklqUHdBM1Azcmk0YVFXcGl2Y3Vsb3Rhc0RVb3QtQzJHQWIzVm80QkJXV1JXN3dIaENfVWdJNF9JeTZub20wTkpVZjJZcWNxRWo2QmNCcFVyM0ZJQVdkOUpBaDBxWEtNRGpTWHVwa3c?oc=5\" target=\"_blank\">A Challenge for Microsoft Office: Amazon to Launch AI Apps for Working with Documents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Oninvest</font>",
-      "published": "2026-11-30T11:28:47+00:00",
-      "source": "Oninvest"
+      "title": "Microsoft and NVIDIA launch Frontier Launchpad to boost next wave of AI-focused software firms across UK & Ireland - Microsoft UK Stories",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU29BNnZZV19UdXU2dlFtUElSc1F6cFQ0SWJrWHJmNWFia0FraVN3YlRjY255LVc0ejE3T2NfX2ZJazBjTXNqbmdJR05KN3Q5dEhJWl8tOG80MXpLQkNLYjdDaE85djd4RzYzdHgxLXFCSk5yTG5YeVdPTGlYdjRKdlJwcmxMX19rLTB4S0FNV2hmNlYtMHVQTE9wczJqbkdIUTJkYm5PcmdzUXlOTHJmaWRya1hKeHZxTHZ2MEFrdkREd0NTTE5pLW0yN1NGSUE5R1FvRmpKc1NlZmtyQmJiMGU2akhjbkhvSWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNU29BNnZZV19UdXU2dlFtUElSc1F6cFQ0SWJrWHJmNWFia0FraVN3YlRjY255LVc0ejE3T2NfX2ZJazBjTXNqbmdJR05KN3Q5dEhJWl8tOG80MXpLQkNLYjdDaE85djd4RzYzdHgxLXFCSk5yTG5YeVdPTGlYdjRKdlJwcmxMX19rLTB4S0FNV2hmNlYtMHVQTE9wczJqbkdIUTJkYm5PcmdzUXlOTHJmaWRya1hKeHZxTHZ2MEFrdkREd0NTTE5pLW0yN1NGSUE5R1FvRmpKc1NlZmtyQmJiMGU2akhjbkhvSWc?oc=5\" target=\"_blank\">Microsoft and NVIDIA launch Frontier Launchpad to boost next wave of AI-focused software firms across UK & Ireland</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft UK Stories</font>",
+      "published": "2026-11-03T08:00:00+00:00",
+      "source": "Microsoft UK Stories"
+    },
+    {
+      "title": "Introducing new Surface devices built for business and AI acceleration - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc29kRjJrWWM4MTdxTDROYVV1Y3dvdVZndXAwejVGSFVLakpJbFluR0pYRlMzM2d4NWlQOE5QUkJMMWhLbkV4SEw0d01HN0F1c0xpUlN3YlRobnlIYlVNUWFkLUhiYUtORHhGSlRVdG8waHMwcV9EUUdLcG9sSTZsOGtDREJHY002bldiQzhrQnBYOEhNNGE5MjE4WXB0XzFXc1k5aHZRUGt1NXk3UEV2NTdhZWFieU0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQc29kRjJrWWM4MTdxTDROYVV1Y3dvdVZndXAwejVGSFVLakpJbFluR0pYRlMzM2d4NWlQOE5QUkJMMWhLbkV4SEw0d01HN0F1c0xpUlN3YlRobnlIYlVNUWFkLUhiYUtORHhGSlRVdG8waHMwcV9EUUdLcG9sSTZsOGtDREJHY002bldiQzhrQnBYOEhNNGE5MjE4WXB0XzFXc1k5aHZRUGt1NXk3UEV2NTdhZWFieU0?oc=5\" target=\"_blank\">Introducing new Surface devices built for business and AI acceleration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Blog</font>",
+      "published": "2026-05-19T07:00:00+00:00",
+      "source": "Windows Blog"
     }
   ],
   "stock": {
     "ticker": "MSFT",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-02",
-      "close": 476.5400085449219
+      "date": "2026-12-04",
+      "close": 448.92498779296875
     },
     "history": [
-      {
-        "date": "2026-11-23",
-        "close": 492.5
-      },
-      {
-        "date": "2026-11-24",
-        "close": 496.1300048828125
-      },
       {
         "date": "2026-11-25",
         "close": 489.92999267578125
@@ -133,6 +125,14 @@
       {
         "date": "2026-12-02",
         "close": 476.5400085449219
+      },
+      {
+        "date": "2026-12-03",
+        "close": 467.1099853515625
+      },
+      {
+        "date": "2026-12-04",
+        "close": 448.92498779296875
       }
     ],
     "name": "Microsoft Corporation"
