@@ -2,72 +2,15 @@
   "name": "Insilico Medicine",
   "slug": "insilico-medicine",
   "ticker": null,
-  "fetched_at": "2026-12-04T20:04:37.424650+00:00",
-  "news": [
-    {
-      "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration - Pharmaceutical Executive",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5\" target=\"_blank\">Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pharmaceutical Executive</font>",
-      "published": "2026-12-04T14:53:12+00:00",
-      "source": "Pharmaceutical Executive"
-    },
-    {
-      "title": "This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjhoMktnYllxeGNONFRyVEczd3pCYVk4d3VsbjlSSjlLemEwVkp6UVJsMDFqdzk0cVBDWDBPcm51aTNoUmE5Tms0RjRPQzVzVU5oa3BrM09wOWdNRXBGWDhza0VmUkxnNUFaOVN4cXFQR2RJZ0JyUmNWazJaVFlaUnloeWc5YllOZ1loLThSaEJFcVpFTWFqVWdWUjViRGhOeGZtVGhfR2dESGtUalI1NWhhMnM0UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjhoMktnYllxeGNONFRyVEczd3pCYVk4d3VsbjlSSjlLemEwVkp6UVJsMDFqdzk0cVBDWDBPcm51aTNoUmE5Tms0RjRPQzVzVU5oa3BrM09wOWdNRXBGWDhza0VmUkxnNUFaOVN4cXFQR2RJZ0JyUmNWazJaVFlaUnloeWc5YllOZ1loLThSaEJFcVpFTWFqVWdWUjViRGhOeGZtVGhfR2dESGtUalI1NWhhMnM0UQ?oc=5\" target=\"_blank\">This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "published": "2026-12-02T01:00:00+00:00",
-      "source": "WSJ"
-    },
-    {
-      "title": "Hansa Biopharma and Insilico Medicine to create novel AI-designed enzymes - Manufacturing Chemist",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenJyR2dBdGNScEdabnVyMnJRcnpUSmg0akxKQWg4QS1kNWVvVTIyTlhoOFM5MW5lTW0taDJlTEFZMGtYZjMyTXZpY0dsczRYbm9pek52a29JaU52ZVRWTEVLNjVfWTVHQ0ZkdnZGcTB2Z3daQmxLYkJreHhudWMzdldwZDE2Q0tDRWlN?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQenJyR2dBdGNScEdabnVyMnJRcnpUSmg0akxKQWg4QS1kNWVvVTIyTlhoOFM5MW5lTW0taDJlTEFZMGtYZjMyTXZpY0dsczRYbm9pek52a29JaU52ZVRWTEVLNjVfWTVHQ0ZkdnZGcTB2Z3daQmxLYkJreHhudWMzdldwZDE2Q0tDRWlN?oc=5\" target=\"_blank\">Hansa Biopharma and Insilico Medicine to create novel AI-designed enzymes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Manufacturing Chemist</font>",
-      "published": "2026-12-04T10:12:39+00:00",
-      "source": "Manufacturing Chemist"
-    },
-    {
-      "title": "Insilico, Hansa Biopharma Team on AI Enzyme Design - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0dmdkRnTHUwaXRnTm1CVHduLXMwdVk4VG1uelNtSklYbG1ValczdUp5R0tiV2FQWndEUjJDcEM2YlU3a3ZzZzkwbkc0bUk5M0NQUlRYMkF6aTNIOGxwSXVtMVBUYlNxQnlWZHBIWE9DUnRJUVVnRGl6MHViYWdxdF9mR19qUHFvRWZHUy1fbVdLUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPS0dmdkRnTHUwaXRnTm1CVHduLXMwdVk4VG1uelNtSklYbG1ValczdUp5R0tiV2FQWndEUjJDcEM2YlU3a3ZzZzkwbkc0bUk5M0NQUlRYMkF6aTNIOGxwSXVtMVBUYlNxQnlWZHBIWE9DUnRJUVVnRGl6MHViYWdxdF9mR19qUHFvRWZHUy1fbVdLUQ?oc=5\" target=\"_blank\">Insilico, Hansa Biopharma Team on AI Enzyme Design</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Briefs Finance</font>",
-      "published": "2026-12-04T10:54:00+00:00",
-      "source": "Briefs Finance"
-    },
-    {
-      "title": "Hansa Biopharma taps Insilico's AI to design therapeutic enzymes for autoimmune disease - AllSci",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOck8xcHdONzl0WFVtRGp3OG10VnFDZ1Myd0JpSUpqM0lTOVNDZm1LNFVNVGdHaXlNMWdEcFVFZ2YtUkMzendUVi0yY1NUUXhpeHNnNHlLTGR1amMzSFZ2enNEYkdzZUpqckJvc1RqM3JMcWdra1hCN0xUMklraFlDOEFn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOck8xcHdONzl0WFVtRGp3OG10VnFDZ1Myd0JpSUpqM0lTOVNDZm1LNFVNVGdHaXlNMWdEcFVFZ2YtUkMzendUVi0yY1NUUXhpeHNnNHlLTGR1amMzSFZ2enNEYkdzZUpqckJvc1RqM3JMcWdra1hCN0xUMklraFlDOEFn?oc=5\" target=\"_blank\">Hansa Biopharma taps Insilico's AI to design therapeutic enzymes for autoimmune disease</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AllSci</font>",
-      "published": "2026-12-04T16:34:19+00:00",
-      "source": "AllSci"
-    },
-    {
-      "title": "Hansa, Insilico Team Up on AI‑Designed Enzymes - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkZzQ1NlUHh6OHdHdnJ5MWl3Y05kU0dacFRJNGM2ZDNSRFFMQzc4aG5oZU9VdW9wa1ZCWlhuWmZPQjZfd1dDSVpWN0Y0QkYyMVFqNEc3RkVtLXFHRkFfcnYtU0ZpMTc4blNaRHphT2xoU1JyY3AyaU5YTXNldWc2Ym9IZlZFSF9iMnZINkNCTFZXZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQRkZzQ1NlUHh6OHdHdnJ5MWl3Y05kU0dacFRJNGM2ZDNSRFFMQzc4aG5oZU9VdW9wa1ZCWlhuWmZPQjZfd1dDSVpWN0Y0QkYyMVFqNEc3RkVtLXFHRkFfcnYtU0ZpMTc4blNaRHphT2xoU1JyY3AyaU5YTXNldWc2Ym9IZlZFSF9iMnZINkNCTFZXZw?oc=5\" target=\"_blank\">Hansa, Insilico Team Up on AI‑Designed Enzymes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Briefs Finance</font>",
-      "published": "2026-12-04T11:48:00+00:00",
-      "source": "Briefs Finance"
-    },
-    {
-      "title": "Insilico, Hansa Team Up on AI Therapeutic Enzymes - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2VRY0FOeWJqRGc5RjR3SkpaVEkxeXJuWHJqZnRZcXFzQ1IteVp3VllxVlNrTUhGdDI0SnVmWDB4NHBUeHpkc2prT0Z1bW55WnZXTVJnaXZvc0gwNGZFNnNVMk9FYnNxM0tPcHhGRjFVTUpLWGdUaHBEYkZ2d3drZm9Ud0tMbk9BUTRvS3dDVGc0Zw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOM2VRY0FOeWJqRGc5RjR3SkpaVEkxeXJuWHJqZnRZcXFzQ1IteVp3VllxVlNrTUhGdDI0SnVmWDB4NHBUeHpkc2prT0Z1bW55WnZXTVJnaXZvc0gwNGZFNnNVMk9FYnNxM0tPcHhGRjFVTUpLWGdUaHBEYkZ2d3drZm9Ud0tMbk9BUTRvS3dDVGc0Zw?oc=5\" target=\"_blank\">Insilico, Hansa Team Up on AI Therapeutic Enzymes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Briefs Finance</font>",
-      "published": "2026-12-04T14:51:54+00:00",
-      "source": "Briefs Finance"
-    },
-    {
-      "title": "Insilico Medicine and Hansa Biopharma Announce AI-Driven Enzyme Discovery Collaboration - The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanlkN2F6Q2tzVXBMdGd5RVFYVEJKRW1iN215VkNkX1VRbXp5V0RnQWkxc1VmVjNYSzVlTlVnV3BXVFZ3ZFFaN1k2UVltRGdFQ3F1Yk9MNm81dG1jeUNTUFNfbnN2SktxS2U3OGFKNnJtaUlSaVUxVUZ0eEJBcndQSU5nTjZhR0ZNZGhobDJtOUVOaXRNMC1JT0dQaFR2Zk1vdnVYamUtZnN4VW1YNGF1OHl2VDZSeUR2bWxsaHBsblRiQVpsYXVpdDdEdnBVN05mZ0ZHV3poSi0xLVlLQmFhVXVTcnZaN0M5amVPLXh1OE7SAfYBQVVfeXFMTl9HUzJJbjZKUmNCVnRXNnFWdEVWMS00N2tTWUlqY0UyZ0pjcHZJLXpLTld4TGFfczJvRHI1bVBFUi0xUm9INm0xcUVYLXRYajA5Z0JOeEFyZmZOa3V1Z2g2NFdaOUk0YTVGcWZQM09EcldtSlZIbWg3b3hmeU81TlZ1b0xYRm54VkFjZFk3UTlWRVRUeWZtQkhHSFZCdmZCd3JiSk1MbHB5dnNZU1V2ODhlZmlna1pBRWxNT1FjYkdzT1hycjlTZV9EOFlSeU5kNDU2QmhGaHJhQ0g4SnhJeHpoREctMF9ObFh4dVN3ZmhZRlZpVUVB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanlkN2F6Q2tzVXBMdGd5RVFYVEJKRW1iN215VkNkX1VRbXp5V0RnQWkxc1VmVjNYSzVlTlVnV3BXVFZ3ZFFaN1k2UVltRGdFQ3F1Yk9MNm81dG1jeUNTUFNfbnN2SktxS2U3OGFKNnJtaUlSaVUxVUZ0eEJBcndQSU5nTjZhR0ZNZGhobDJtOUVOaXRNMC1JT0dQaFR2Zk1vdnVYamUtZnN4VW1YNGF1OHl2VDZSeUR2bWxsaHBsblRiQVpsYXVpdDdEdnBVN05mZ0ZHV3poSi0xLVlLQmFhVXVTcnZaN0M5amVPLXh1OE7SAfYBQVVfeXFMTl9HUzJJbjZKUmNCVnRXNnFWdEVWMS00N2tTWUlqY0UyZ0pjcHZJLXpLTld4TGFfczJvRHI1bVBFUi0xUm9INm0xcUVYLXRYajA5Z0JOeEFyZmZOa3V1Z2g2NFdaOUk0YTVGcWZQM09EcldtSlZIbWg3b3hmeU81TlZ1b0xYRm54VkFjZFk3UTlWRVRUeWZtQkhHSFZCdmZCd3JiSk1MbHB5dnNZU1V2ODhlZmlna1pBRWxNT1FjYkdzT1hycjlTZV9EOFlSeU5kNDU2QmhGaHJhQ0g4SnhJeHpoREctMF9ObFh4dVN3ZmhZRlZpVUVB?oc=5\" target=\"_blank\">Insilico Medicine and Hansa Biopharma Announce AI-Driven Enzyme Discovery Collaboration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Manila Times</font>",
-      "published": "2026-12-04T13:30:37+00:00",
-      "source": "The Manila Times"
-    }
-  ],
+  "fetched_at": "2026-12-05T19:41:01.600676+00:00",
+  "news": [],
   "product_launches": [
     {
-      "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration - Pharmaceutical Executive",
+      "title": "Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration - PharmExec.com",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5\" target=\"_blank\">Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pharmaceutical Executive</font>",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlE5R2RDLXdHLUh6VnUzd3NOVkRiRXhYbGJkVlhtVGRPMzg4TERoRFI3M2lQbWlZaW9VYThYXzNPMzYyeFo1RkRwRnpQMnp2bko1Z2xKTUNjOUt5WWw0bWJ1SWVsRnZ3UEZmcHF0dlJyQVhsbS0xb2U0NFhiWUdDZVYwaUhIakxHZm1XTXI1czFldzlTZFltLUhLbw?oc=5\" target=\"_blank\">Insilico Medicine and Hansa Biopharma Launch AI Enzyme Discovery Collaboration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PharmExec.com</font>",
       "published": "2026-12-04T14:53:12+00:00",
-      "source": "Pharmaceutical Executive"
+      "source": "PharmExec.com"
     },
     {
       "title": "Human Longevity launches newco, teams with Insilico for AI-powered longevity research - Fierce Biotech",
