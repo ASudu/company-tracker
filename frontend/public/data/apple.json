@@ -2,72 +2,86 @@
   "name": "Apple",
   "slug": "apple",
   "ticker": "AAPL",
-  "fetched_at": "2026-12-08T00:57:49.218069+00:00",
+  "fetched_at": "2026-12-08T22:47:45.136589+00:00",
   "news": [
     {
-      "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOcWo5Nm41OVY3UzE2bU9zbUxUOVRWeUlCQUlldzkxaDRZanZnN3poeHFRcU9mTFptb3RTdDVaQ3N6WTM3dGM1aFF4YjF5eExnWC1zajdXTEV1MEctVlRHLThPZFpyeWJDRmRUNXJMektkMGJaci1uZFBVLUFObVRNZlRxeVREY3lUejNENVJobHJNX09pcl9KU01qeDJMZlExOWNyaGNTNDBnd29mUGlVVTNZTkZmblpKRVgwamtpM1d2OGYtd1J1WHJtQ0JlUQ?oc=5\" target=\"_blank\">Apple Needs to Reinvent iOS for AI, Not Replace the iPhone</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "published": "2026-12-06T15:00:01+00:00",
-      "source": "Bloomberg.com"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQcVF2V3VGc2tSMFgtRnRyN3hzdzZPOFR3aGdBY3V6Zk83VkVoX091SzltM3lCR1VQU0hzTEN1dkVlbG9pWmxYTmtEblZXQ0VqcmRjWmk4Nm5TQTJwQWJxcHR2a3pxSTdKLXRvcUMxQVBSZTBCSmJBQjBiSTMtMnh6ZHlSRWNYZWlEZm1aaQ?oc=5\" target=\"_blank\">Apple could build an App Store for AI agents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
-      "published": "2026-12-06T19:11:59+00:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "iOS 27.3 adds brand new app icon in RC for unreleased Apple app - 9to5Mac",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdV9sRXdwRl9adnFnT0x0V216TEJwdEZmZ1Uwa2VOdWYxMS1zak1qQnNLYk14R3RnWjE4OU13cWdJZHV0NFZNNWdzcjExSU5iQldFS0xCVEpwcERGbVlOTlJBbFRFVG05VjRoWnNfcVVGWk5vdE1UUWZqQkpwR0x3dHJXS3NNNWxGMV84OWdxUFFDOEw5dy1mN2g5SQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPdV9sRXdwRl9adnFnT0x0V216TEJwdEZmZ1Uwa2VOdWYxMS1zak1qQnNLYk14R3RnWjE4OU13cWdJZHV0NFZNNWdzcjExSU5iQldFS0xCVEpwcERGbVlOTlJBbFRFVG05VjRoWnNfcVVGWk5vdE1UUWZqQkpwR0x3dHJXS3NNNWxGMV84OWdxUFFDOEw5dy1mN2g5SQ?oc=5\" target=\"_blank\">iOS 27.3 adds brand new app icon in RC for unreleased Apple app</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
-      "published": "2026-12-07T19:38:00+00:00",
-      "source": "9to5Mac"
-    },
-    {
-      "title": "Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1RQNnVocG4zOVpsUlVTOEJWTDROWFpfM0RFdnRPX1F0QWUybTNfcTZjd04yRERzSmdiZ01wcG13RU5kbkpUeU5zN1l6T1psVnR3N2hMSmxTMTM2bE5Yekp2TkduUVh6MXNxN0hlcDJYcUJyRDFHbkE0Vm1NQWlfNVZtZTFzSldVYjlRMGJGb0M5SnVlaXhyY0JibThiNFpEMUpsMQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPY1RQNnVocG4zOVpsUlVTOEJWTDROWFpfM0RFdnRPX1F0QWUybTNfcTZjd04yRERzSmdiZ01wcG13RU5kbkpUeU5zN1l6T1psVnR3N2hMSmxTMTM2bE5Yekp2TkduUVh6MXNxN0hlcDJYcUJyRDFHbkE0Vm1NQWlfNVZtZTFzSldVYjlRMGJGb0M5SnVlaXhyY0JibThiNFpEMUpsMQ?oc=5\" target=\"_blank\">Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-07T17:20:02+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label. - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeEM0OTFvQ3c1RnhaNG1wU1B4QnJsVlNqMjhwU3dTejg1TVZOVi1EamdoQ0JPVjBoa0ZuVlR2bTdFV0k3eDY1dzZPQ00wZ2l2YWJwZUhkY2J3emtwRnZLMUZxUERPdU4xZ1M1US1zMnhDODlpTWpHZ1hxN0lhbnNsb2NYcnE5NlRHdGhZSmgzMUd5RlptLVcycmpETlJrdzd6ckNQTndkZ0RTVmw5V0s2Uzljdy15U1RJaGNfMTZTdGtGZkdsU3J1QTRrN21xVGxaUDBOa2JyOXRMUFNVYUVBSVZINnA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeEM0OTFvQ3c1RnhaNG1wU1B4QnJsVlNqMjhwU3dTejg1TVZOVi1EamdoQ0JPVjBoa0ZuVlR2bTdFV0k3eDY1dzZPQ00wZ2l2YWJwZUhkY2J3emtwRnZLMUZxUERPdU4xZ1M1US1zMnhDODlpTWpHZ1hxN0lhbnNsb2NYcnE5NlRHdGhZSmgzMUd5RlptLVcycmpETlJrdzd6ckNQTndkZ0RTVmw5V0s2Uzljdy15U1RJaGNfMTZTdGtGZkdsU3J1QTRrN21xVGxaUDBOa2JyOXRMUFNVYUVBSVZINnA?oc=5\" target=\"_blank\">Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-07T12:22:50+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Apple Stock Is Expensive. Don’t Sell It. - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rVDl2NkpGNXZSQXZubWk0S1p3SnB2VzN6T0NEYXFTSEhuR0R6WEZCRV85YUxadTJhVzdUWmItRW8wZE10LTc5N1ZQdmx1V0xVOV9wc0JTUmJSZ2hndFpTNlhNTEhlY3NLdl9QM05aS0QzUXVob2ExNHRBT1lPdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5rVDl2NkpGNXZSQXZubWk0S1p3SnB2VzN6T0NEYXFTSEhuR0R6WEZCRV85YUxadTJhVzdUWmItRW8wZE10LTc5N1ZQdmx1V0xVOV9wc0JTUmJSZ2hndFpTNlhNTEhlY3NLdl9QM05aS0QzUXVob2ExNHRBT1lPdw?oc=5\" target=\"_blank\">Apple Stock Is Expensive. Don’t Sell It.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
-      "published": "2026-12-07T21:24:00+00:00",
-      "source": "Barron's"
-    },
-    {
-      "title": "Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQakgwdk9KSFpacG5MNjdWRFFXcm1YU1ZzcUZ1a2FyUEZzeGtNYWpwc2JHZXl3NVJlQzAyclhJdmVlSWJGWTZvSU13NS1xTEFIMDY2SWxiSmRqMHhPLVBRYXVSS0ZwaWNseHlPbmtzTFlvck9IMndhWnpXTzlOMWFENkZKYXY5R3JOTWVxeHpNNTZpb0tWbkt4VUs5OHU?oc=5\" target=\"_blank\">Apple Heir Laurene Powell Jobs to Spend Billions to Fight Global Warming</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
-      "published": "2026-12-07T10:02:54+00:00",
+      "title": "Opinion | Europe Forced Apple to Use Just One Charger — and the World Didn’t End - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTZwcE1LRElsUldfZUU5M3Z2Q1BKTF9DWWh6Y2x1M1pEUDY3MmRRWHdhRFBpQWJfRHZWQkI5NkVmTENGTnlhOXZjX1l3OEY4N3htZ3NVbFBqTGxJZFYtelQ1NkdyeU5kSk5HMVFxWkdLN1RlNjlwa0ViQVBfSTQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9JQTZwcE1LRElsUldfZUU5M3Z2Q1BKTF9DWWh6Y2x1M1pEUDY3MmRRWHdhRFBpQWJfRHZWQkI5NkVmTENGTnlhOXZjX1l3OEY4N3htZ3NVbFBqTGxJZFYtelQ1NkdyeU5kSk5HMVFxWkdLN1RlNjlwa0ViQVBfSTQ?oc=5\" target=\"_blank\">Opinion | Europe Forced Apple to Use Just One Charger — and the World Didn’t End</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "published": "2026-12-08T10:02:16+00:00",
       "source": "The New York Times"
     },
     {
-      "title": "Apple’s AirPods 5 skipped out on Black Friday. Now they’re $40 off for the first time - CNN",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pRjVoMGwwcEx1eTYxTHA0QldlMHhTdkZsSWN4YnVCSXpoTnRiVFo4UHlkSV9TaE9oSHZsLW9WRE96VkNnYVVMT2RpdkRScXJTQWhNV1VKQmFxaTYzUnVhYkUxWkgzTnBxNjh1dzM0UTJKMDFwSmhaQm1nbS1Xdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE9pRjVoMGwwcEx1eTYxTHA0QldlMHhTdkZsSWN4YnVCSXpoTnRiVFo4UHlkSV9TaE9oSHZsLW9WRE96VkNnYVVMT2RpdkRScXJTQWhNV1VKQmFxaTYzUnVhYkUxWkgzTnBxNjh1dzM0UTJKMDFwSmhaQm1nbS1Xdw?oc=5\" target=\"_blank\">Apple’s AirPods 5 skipped out on Black Friday. Now they’re $40 off for the first time</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
-      "published": "2026-12-07T16:35:00+00:00",
-      "source": "CNN"
+      "title": "What is the Apple Siri settlement? Here's who qualifies for a payout and how to claim it before Dec. 21 - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVGJMdzNDejQ1WWJoa2w4OFFrUVkyb0FvODd4MGhwLVpkcEdYNWcyNFlncHc0THZzRjJPNzZlVXlMYklOUzRrRFhMdWpoWnBnVFVmeTQzQzhHd3pyNXdDQWFfVzVrbjlTSV9FNS1EV2dOb05XaGRxaWdBcGF0MGZYeGRDX2oyOGlVVWdIaG4yMTVFX0M0TWJudmI2Yw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQVGJMdzNDejQ1WWJoa2w4OFFrUVkyb0FvODd4MGhwLVpkcEdYNWcyNFlncHc0THZzRjJPNzZlVXlMYklOUzRrRFhMdWpoWnBnVFVmeTQzQzhHd3pyNXdDQWFfVzVrbjlTSV9FNS1EV2dOb05XaGRxaWdBcGF0MGZYeGRDX2oyOGlVVWdIaG4yMTVFX0M0TWJudmI2Yw?oc=5\" target=\"_blank\">What is the Apple Siri settlement? Here's who qualifies for a payout and how to claim it before Dec. 21</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
+      "published": "2026-12-07T20:38:00+00:00",
+      "source": "Fortune"
+    },
+    {
+      "title": "Apple wants to know why people are getting sick from the MacBook Pro - Macworld",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG85eWViT3U5S1B4Q1lRNU5ZLXV2c016MGVMd3paalVfTklTcE5WOHlzLU04NE1pa1dUbHh5TTMzYmxDOHdHTUVPY1dpa29KTVh1SFNNS2FsbGdXcVRXMUplMlZhUVlsb2xqbVk1RFo1aXl6M0lsUFZDVUVsXzFfaWljWXBtc1UyV3loV2dTZkZIZjYyTGN4SkcydkpsbVpxNEVseVVXTlBHZ3gteUVxWW1WRE0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPcG85eWViT3U5S1B4Q1lRNU5ZLXV2c016MGVMd3paalVfTklTcE5WOHlzLU04NE1pa1dUbHh5TTMzYmxDOHdHTUVPY1dpa29KTVh1SFNNS2FsbGdXcVRXMUplMlZhUVlsb2xqbVk1RFo1aXl6M0lsUFZDVUVsXzFfaWljWXBtc1UyV3loV2dTZkZIZjYyTGN4SkcydkpsbVpxNEVseVVXTlBHZ3gteUVxWW1WRE0?oc=5\" target=\"_blank\">Apple wants to know why people are getting sick from the MacBook Pro</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Macworld</font>",
+      "published": "2026-12-08T14:57:02+00:00",
+      "source": "Macworld"
+    },
+    {
+      "title": "Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW8zdEp0TkRoenFNUkpCZm1SNjYxa3h6Y0hhbUFBd3RiZHF0dHNmMnVEZ1pqOTNCXzBfVE42N1hVekNBb2hWMHNvZEZTdmh0UWZBZmQ1V3gyUXJhUTJ5LVRtM0swT0IxeWF0VTRJdEN6MkVVV1c2c1g4V2ktMWYwb1lQdEN6R1Q1RFZhYi1GXzYybGliY1FfcjRzRWtucUFJdFhPa1plYlVkbVBhaG9xU1cwcw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQUW8zdEp0TkRoenFNUkpCZm1SNjYxa3h6Y0hhbUFBd3RiZHF0dHNmMnVEZ1pqOTNCXzBfVE42N1hVekNBb2hWMHNvZEZTdmh0UWZBZmQ1V3gyUXJhUTJ5LVRtM0swT0IxeWF0VTRJdEN6MkVVV1c2c1g4V2ktMWYwb1lQdEN6R1Q1RFZhYi1GXzYybGliY1FfcjRzRWtucUFJdFhPa1plYlVkbVBhaG9xU1cwcw?oc=5\" target=\"_blank\">Apple expands Self Service Repair to Mac peripherals, touchscreen MacBook Pro, more</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
+      "published": "2026-12-08T15:44:00+00:00",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Apple’s First Touchscreen MacBook Pro is Impressive—And It Has Nothing to do with the Touchscreen - Popular Mechanics",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOME5rR0xxYTdnWnJ5a3RJRTlaaUI1eVRpY3hNcG13TE1jVDdMTVVrb3NJQXZRTDRrbXZfR3hxOVdkVlBEd2ZOVlhJRldpLVpsMlNMS21LcXhzYzlkSWFZbmY4RXV4Z1M5cC1HTm83N2YtX2QzLTRBRjN4MHdZTmswek1pa2ZOTEpvU0JYNHJEdTZTMWR3a1ROWHlxMUVVblRN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOME5rR0xxYTdnWnJ5a3RJRTlaaUI1eVRpY3hNcG13TE1jVDdMTVVrb3NJQXZRTDRrbXZfR3hxOVdkVlBEd2ZOVlhJRldpLVpsMlNMS21LcXhzYzlkSWFZbmY4RXV4Z1M5cC1HTm83N2YtX2QzLTRBRjN4MHdZTmswek1pa2ZOTEpvU0JYNHJEdTZTMWR3a1ROWHlxMUVVblRN?oc=5\" target=\"_blank\">Apple’s First Touchscreen MacBook Pro is Impressive—And It Has Nothing to do with the Touchscreen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Popular Mechanics</font>",
+      "published": "2026-12-08T21:52:00+00:00",
+      "source": "Popular Mechanics"
+    },
+    {
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5\" target=\"_blank\">Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "published": "2026-12-08T20:12:46+00:00",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Apple’s robot HomeView may launch next year - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJQmlaM2I3VWJNa2lsMUlWa0tac01mVGVPenFrMXlGbTVFUEFmVnhPaHRaeFMzZ3lvUkhvWFVZZWQ4bXFYUUZnREVDVHlFaUN2TjF5SUlwWTFMbTViV2ZMU3lMM09MMm9udHc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBJQmlaM2I3VWJNa2lsMUlWa0tac01mVGVPenFrMXlGbTVFUEFmVnhPaHRaeFMzZ3lvUkhvWFVZZWQ4bXFYUUZnREVDVHlFaUN2TjF5SUlwWTFMbTViV2ZMU3lMM09MMm9udHc?oc=5\" target=\"_blank\">Apple’s robot HomeView may launch next year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
+      "published": "2026-12-08T21:25:51+00:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Apple’s New HomeView Puts CarPlay on Your Kitchen Counter - New York Magazine",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSGFTRUE5Z3dUYjVLVFgwU29RV0ZjMmVVeWQ1LTZUaEJPX0t4Q0pjdEhCRmhDc2xuSUpyVkZVMGRtLVVSQW1wM2hGcWZ3WFg2VVIzUWRiV3p1US1GOHRBRXZsaVoyLUhjN2dVb3BRNmk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5MSGFTRUE5Z3dUYjVLVFgwU29RV0ZjMmVVeWQ1LTZUaEJPX0t4Q0pjdEhCRmhDc2xuSUpyVkZVMGRtLVVSQW1wM2hGcWZ3WFg2VVIzUWRiV3p1US1GOHRBRXZsaVoyLUhjN2dVb3BRNmk?oc=5\" target=\"_blank\">Apple’s New HomeView Puts CarPlay on Your Kitchen Counter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Magazine</font>",
+      "published": "2026-12-08T05:50:00+00:00",
+      "source": "New York Magazine"
     }
   ],
   "product_launches": [
     {
-      "title": "Eight new Apple products are launching soon, per report - 9to5Mac",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONldoaDZ0bVpUeU1kY0NTcGVxei1wQVpPYUNoN2JBS1ZQT0VmSXNpY3RERDYwV1FaR1h0OGNXWHg3OXhnMzdoTHY3MWowS3NIbUEwalBqejQ0YnhWVWpXaUpobnoybW5IOV9xRmRJTHdiWDRkbUhJZk9BbXBWQkFUekFB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxONldoaDZ0bVpUeU1kY0NTcGVxei1wQVpPYUNoN2JBS1ZQT0VmSXNpY3RERDYwV1FaR1h0OGNXWHg3OXhnMzdoTHY3MWowS3NIbUEwalBqejQ0YnhWVWpXaUpobnoybW5IOV9xRmRJTHdiWDRkbUhJZk9BbXBWQkFUekFB?oc=5\" target=\"_blank\">Eight new Apple products are launching soon, per report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
-      "published": "2026-12-07T14:09:00+00:00",
-      "source": "9to5Mac"
+      "title": "Apple set to launch a flurry of ‘budget-minded products’ to kick off 2027 - Macworld",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTBYY2o3YmNwWDZFSUVxYTgxc0RlOHNOTHQyYlNEcG5Ea19PZk1QLWlJdGd0NFRlR0RqSEx4SnRPLXhsY005cmdwS180LTRMM2IwZmVTVmFjS2VDTHFRZ1lXMjFwajJIREZDRGI5T1h4WElJMXFRVE5iaDkxbGVzZnI3TnhIemtIX3puQjhCU0lKaUpMbVNMY3hCWFFPMlREbDlKWGh5VW82eVVpT194aFhHVmtwWXV3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTBYY2o3YmNwWDZFSUVxYTgxc0RlOHNOTHQyYlNEcG5Ea19PZk1QLWlJdGd0NFRlR0RqSEx4SnRPLXhsY005cmdwS180LTRMM2IwZmVTVmFjS2VDTHFRZ1lXMjFwajJIREZDRGI5T1h4WElJMXFRVE5iaDkxbGVzZnI3TnhIemtIX3puQjhCU0lKaUpMbVNMY3hCWFFPMlREbDlKWGh5VW82eVVpT194aFhHVmtwWXV3?oc=5\" target=\"_blank\">Apple set to launch a flurry of ‘budget-minded products’ to kick off 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Macworld</font>",
+      "published": "2026-12-08T12:15:48+00:00",
+      "source": "Macworld"
+    },
+    {
+      "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXBrVGFfTmRTOWJsWFJtX1ZsQlF6WTFiVGhZVVQzZ1lnSzNIUEJucjk2Zm1wZkJDeXFXTi1kUE5KU2tGbTRhTWp5S3NESDlnelltZmNWeEU2UTA4clVLUVBXeTM3bkNhbTNLYVh2ZVpWZzRyVmNPTTRHdmFMQnBXUHBhbTZYWVN2OFpTMmF3b3BpVndwZ2Z6RGtPelMxUGNUZEMtLTBVTHgtWUwxVWozb1M4NU9odW9mY0k4SlJDQ0NJMnRUTGFBaW9n?oc=5\" target=\"_blank\">Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "published": "2026-12-08T20:12:46+00:00",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "8 rumored new Apple product launches I can't wait to see in 2027 - Pocket-lint",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF96UTJ2ZGlCRDhSWTlDWjFzRzd4SGMwWDJBbXZUYmphOEo0NDc3cWYyN2Zwamd2bHVGNzZhLXdTdHpzQzNXdjFnV1RhdGtnN2JZRDJrNDFQNDBjd3MtUmk5VHZjemxrclNBUlN1NDZ2WUxwS1FUSTFsV3Rzbkk2bkR0dUU1VHNacTRiSnBrU1BMWnB5?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNRF96UTJ2ZGlCRDhSWTlDWjFzRzd4SGMwWDJBbXZUYmphOEo0NDc3cWYyN2Zwamd2bHVGNzZhLXdTdHpzQzNXdjFnV1RhdGtnN2JZRDJrNDFQNDBjd3MtUmk5VHZjemxrclNBUlN1NDZ2WUxwS1FUSTFsV3Rzbkk2bkR0dUU1VHNacTRiSnBrU1BMWnB5?oc=5\" target=\"_blank\">8 rumored new Apple product launches I can't wait to see in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pocket-lint</font>",
+      "published": "2026-12-08T14:53:10+00:00",
+      "source": "Pocket-lint"
     },
     {
       "title": "Budget product line launches will be early 2027 priorities for Apple - AppleInsider",
@@ -77,39 +91,21 @@
       "source": "AppleInsider"
     },
     {
-      "title": "Apple reportedly preparing five major product launches for early 2027 - The Apple Post",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzVXRHQySTBEN1c3Z2VwUlVOenh1RW5MSkpQSTRJQzFLdTMyM3ROc2FGVko4RHdwb0ZMSGxZYlUtWlllbHN2bHpjTXJaa1lLQW1MUUhDUHB5Rk93Si16WExlZDVUdi1PaHVuZDIyVWxoRzJCY2JoNGhJZGVfWVFnUTZaQTdEMTBUS3N1SHVPeXRqRWtQYXp4TzBoTXpldlJ6WlZ6N3ZJWUduQldtZm9ESTY4WDNqYUXSAbwBQVVfeXFMTkNnZDI5M0U2czlteXNTLWMzaHFpNTl5QVppZTBNTXhyOWhJckg0QmcyM3dvd1Y0QnN6UGhyUUVBdGtFeGdoa1lHMzdfNm9zSFJMMExLRmloa0puRk95dFBIdDkxOVVocHVIYkdiTk5mYy0xN2NsY3h3VjhCa0V3Mm9OX081TmpGWi0wSmRXQXh6OUI0LVFSaEdrTV9EeWtmWS1nY00xNjk5TlZhVGFZSHVCQ1dBbjB2cU5udlc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzVXRHQySTBEN1c3Z2VwUlVOenh1RW5MSkpQSTRJQzFLdTMyM3ROc2FGVko4RHdwb0ZMSGxZYlUtWlllbHN2bHpjTXJaa1lLQW1MUUhDUHB5Rk93Si16WExlZDVUdi1PaHVuZDIyVWxoRzJCY2JoNGhJZGVfWVFnUTZaQTdEMTBUS3N1SHVPeXRqRWtQYXp4TzBoTXpldlJ6WlZ6N3ZJWUduQldtZm9ESTY4WDNqYUXSAbwBQVVfeXFMTkNnZDI5M0U2czlteXNTLWMzaHFpNTl5QVppZTBNTXhyOWhJckg0QmcyM3dvd1Y0QnN6UGhyUUVBdGtFeGdoa1lHMzdfNm9zSFJMMExLRmloa0puRk95dFBIdDkxOVVocHVIYkdiTk5mYy0xN2NsY3h3VjhCa0V3Mm9OX081TmpGWi0wSmRXQXh6OUI0LVFSaEdrTV9EeWtmWS1nY00xNjk5TlZhVGFZSHVCQ1dBbjB2cU5udlc?oc=5\" target=\"_blank\">Apple reportedly preparing five major product launches for early 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Apple Post</font>",
-      "published": "2026-12-07T16:57:46+00:00",
-      "source": "The Apple Post"
-    },
-    {
-      "title": "Apple might launch as many as 5 Product(Red) gadgets on December 1 - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Bc09GN2VLbkFndnNXMFdpdFA1YmRkZUxpOThEaHVqMFg5U19PQ1U4dkUtMEpPQlhjS0N2R0pSMUFPNTBxU0lhbVRkbGUtUEU0REJVRVpR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Bc09GN2VLbkFndnNXMFdpdFA1YmRkZUxpOThEaHVqMFg5U19PQ1U4dkUtMEpPQlhjS0N2R0pSMUFPNTBxU0lhbVRkbGUtUEU0REJVRVpR?oc=5\" target=\"_blank\">Apple might launch as many as 5 Product(Red) gadgets on December 1</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-      "published": "2026-11-25T10:29:52+00:00",
-      "source": "Mashable"
-    },
-    {
-      "title": "Apple Fans Wish Company Went Further With New Product(RED) Line - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkliejMxNGEtRzhmSkw4WERJYzFqTWtxejlYOVpDbDBIWld5WnFBM0JXMVpJYlR2NFA1VDl2UlZ6Q1JLbUJpbEN5VUtLd1VLdVhMUG1RbzN0N3JnWklhY2xwdTZua0JiYWt1LWZmQ1U3UV92V1J6Rm8xSzQ4REk3em9hLVNna3BqOFpnY0NBcW10cGRRN2FCNk9BMG5wQVVEYVFkd183VTFqeG93M3NsT18zcHFBYkhCeFRTRzlqb2VfNEw3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNUkliejMxNGEtRzhmSkw4WERJYzFqTWtxejlYOVpDbDBIWld5WnFBM0JXMVpJYlR2NFA1VDl2UlZ6Q1JLbUJpbEN5VUtLd1VLdVhMUG1RbzN0N3JnWklhY2xwdTZua0JiYWt1LWZmQ1U3UV92V1J6Rm8xSzQ4REk3em9hLVNna3BqOFpnY0NBcW10cGRRN2FCNk9BMG5wQVVEYVFkd183VTFqeG93M3NsT18zcHFBYkhCeFRTRzlqb2VfNEw3?oc=5\" target=\"_blank\">Apple Fans Wish Company Went Further With New Product(RED) Line</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "published": "2026-12-05T15:00:37+00:00",
-      "source": "Bloomberg"
+      "title": "Eight new Apple products are launching soon, per report - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONldoaDZ0bVpUeU1kY0NTcGVxei1wQVpPYUNoN2JBS1ZQT0VmSXNpY3RERDYwV1FaR1h0OGNXWHg3OXhnMzdoTHY3MWowS3NIbUEwalBqejQ0YnhWVWpXaUpobnoybW5IOV9xRmRJTHdiWDRkbUhJZk9BbXBWQkFUekFB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxONldoaDZ0bVpUeU1kY0NTcGVxei1wQVpPYUNoN2JBS1ZQT0VmSXNpY3RERDYwV1FaR1h0OGNXWHg3OXhnMzdoTHY3MWowS3NIbUEwalBqejQ0YnhWVWpXaUpobnoybW5IOV9xRmRJTHdiWDRkbUhJZk9BbXBWQkFUekFB?oc=5\" target=\"_blank\">Eight new Apple products are launching soon, per report</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
+      "published": "2026-12-07T14:09:00+00:00",
+      "source": "9to5Mac"
     }
   ],
   "stock": {
     "ticker": "AAPL",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-07",
-      "close": 349.4599914550781
+      "date": "2026-12-08",
+      "close": 354.04998779296875
     },
     "history": [
-      {
-        "date": "2026-11-27",
-        "close": 358.5400085449219
-      },
       {
         "date": "2026-11-30",
         "close": 354.0
@@ -133,6 +129,10 @@
       {
         "date": "2026-12-07",
         "close": 349.4599914550781
+      },
+      {
+        "date": "2026-12-08",
+        "close": 354.04998779296875
       }
     ],
     "name": "Apple Inc."
