@@ -2,66 +2,73 @@
   "name": "Johnson & Johnson",
   "slug": "johnson-and-johnson",
   "ticker": "JNJ",
-  "fetched_at": "2026-12-08T22:47:58.624364+00:00",
+  "fetched_at": "2026-12-10T01:57:22.206674+00:00",
   "news": [
-    {
-      "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0lENTZwQ0EtSjVoTG1UTklrWmxEX2JKMW5XTVFGa1F3QVNLLXFYV3dYTExzemN0UUxVLTkxOTljMXBEa2tEUE1BYnFqakpaRDlqbUljVGc1SG1uSWVFaGV4Uk9zYnRQRGgyeXROV2lhWVhZNVNFYnIwV0pzdTRIZThpT09BNG9BR0h0MlJfVjFfb1RXeHJ1SmNWYlg1azZ6LW52VnVzd2FXdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM0lENTZwQ0EtSjVoTG1UTklrWmxEX2JKMW5XTVFGa1F3QVNLLXFYV3dYTExzemN0UUxVLTkxOTljMXBEa2tEUE1BYnFqakpaRDlqbUljVGc1SG1uSWVFaGV4Uk9zYnRQRGgyeXROV2lhWVhZNVNFYnIwV0pzdTRIZThpT09BNG9BR0h0MlJfVjFfb1RXeHJ1SmNWYlg1azZ6LW52VnVzd2FXdw?oc=5\" target=\"_blank\">Why we're raising our J&amp;J price target — plus, Boeing's latest deliveries</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "published": "2026-12-08T20:22:21+00:00",
-      "source": "CNBC"
-    },
     {
       "title": "Johnson & Johnson Raises Long-Term Sales Growth View - WSJ",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5\" target=\"_blank\">Johnson & Johnson Raises Long-Term Sales Growth View</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5\" target=\"_blank\">J&amp;J Sees Newer Medicines Driving Revenue Growth Through 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxObklucm43czd4S3ZfQ01tdUNsbkNZSlVZeXNzSDBHM1RBQjZLcGtLQWF0dXVwUVczNEJCc2cwTlMtU2RVZ3hnMXNSN19nQU1WaVcyZjhoR05mei1wdDhub09vTVZGVWdTUGhOamMyblhRLU9xekxMdDNWZW1LZEZqU211RnpQdmZfekZaS3NMTWx6eTFUNFVVMzB2a0V0RVBvNUlSenpKMkktQ21lblBj?oc=5\" target=\"_blank\">Johnson & Johnson sets bold $100B pharma sales target by 2032 as growth accelerates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fierce Pharma</font></li></ol>",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbDR3dnZMR2YyeFFOZEJtWTZzVmxIQTFBdVdldGxGWFV3Ymd3TW5xbFFGWFhwT0dvTW8wYTc0Tmt3STdudTg1RXVpU1FqNzVUQ0h6cEZTVTdvdnBoT3paREtmZlJyTXlyVFA0dXZiQzRPZVFfRjlKcGlrVGlGVndSTTZmWFZRVkJIcEYxSWQxZzlyZ3VETnFRN0xFN2ZnQQ?oc=5\" target=\"_blank\">Johnson & Johnson Raises Long-Term Sales Growth View</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxObklucm43czd4S3ZfQ01tdUNsbkNZSlVZeXNzSDBHM1RBQjZLcGtLQWF0dXVwUVczNEJCc2cwTlMtU2RVZ3hnMXNSN19nQU1WaVcyZjhoR05mei1wdDhub09vTVZGVWdTUGhOamMyblhRLU9xekxMdDNWZW1LZEZqU211RnpQdmZfekZaS3NMTWx6eTFUNFVVMzB2a0V0RVBvNUlSenpKMkktQ21lblBj?oc=5\" target=\"_blank\">Johnson & Johnson sets bold $100B pharma sales target by 2032 as growth accelerates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fierce Pharma</font></li><li><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOcm1VY0g1WlFIVW9UMmIyWjR6MzRSdXI5RmJmWE1tQlRySGNiNWJuNGxSTEp6UUtscHZ3T2dfaEx0LXp5a0tiT0oxcUwxYkZaWmxpWWVoUFFpXzlKMlNlUUdGaERIZHV0emFsR0djaDlwa1lLUGctcHBObGZkN3ZuYWZPSWVvTHpqMFJxUURrSEU4NXZC?oc=5\" target=\"_blank\">J&amp;J targets 9 medtech platforms bringing in $2B annually by 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MassDevice</font></li><li><a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcjdQMU5WMEJMRVV3ZVMtcDlmRmtmd3MybUU0ak1MQjNxVmRWN1dfTENmUXc3NTFGVlN3SFJWZVN0Z08xUEpocUktZFpnZjFRSnJJT3piNHFrMjdCLUxyeG1WMEZNLVlmeWJSanp5cnQxQXhoQXFQcHhQdmttQ05DcVdPdUNFalNZTHZkMFpHdjFkTkxPMkNwazBOOXAxLVBpb3RCczJ0RGZGdHMxWDMweElYb2JzanBzQk1hbWs1amxLbUtLcVJUQnd0ZFhCY29tcTVJ?oc=5\" target=\"_blank\">J&amp;J sees faster sales growth in 2029, near-term profit outlook falls short</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li><li><a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9WRW1jVGZhazNsM1ZFMnpuYlV3UC1XeHBiSlhRZmlLQ2g5X3RtemtXaDQwSVFqcXJ3UzY5eVRIRzFNTURsRnZWNU5CcS1tamJWa3Z1ZzYxQTVLTVE1UERBZFB6SDctN01nNzl4LUZPbHRuTFQwMHNIWHZITzk?oc=5\" target=\"_blank\">J&amp;J Issues Mixed Profit View, But Eyes Four $15-Billion Drugs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investor's Business Daily</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOGY2NmpaeUdXLTRnUHNLZEZWX3VWWGFybzVVQXNGUjNCZWpUMnVVOWNLdjhmMnpCaS15eWRXcy1QNUlSVk9RY2Rmb05UMEgzdFRsS0tFeFQ3OERvVHBYRHloVDl5YW9leGIzUDVibTBDQWFuaUgybnpOV2NvazQzOHYyS1B3cHplS0tDUkxMQUdjOVZmUG1CX0RfVmpxR0F5b3A5cHZnTXEwaWk1emtKWXFyYTlaSVhKTnJZ?oc=5\" target=\"_blank\">J&amp;J Sees Newer Medicines Driving Revenue Growth Through 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font></li><li><a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNYlNHOGpYMk9OS3ZxTkZRbnhFZk92SHIzdXlNLWZWTF9pbWpwTHpnejU1aFNuWjVLZElxSGtjTklPVVY0Qnl6NlJBNmJueVFSR3ZsLURsQmZxamwxY21EbjFnNzFZLWlHZ21kelVyR0hUeHBOOUk5WURqSk5SUGRmcFU2WUkzQjNVTDM5Wg?oc=5\" target=\"_blank\">J&amp;J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkZjNktUVk9UbkxLUGotcjcydVprY3Nsb1NhNVFtSjRtQl9Wc0VHRURBYzhGcGRxTF9lZVMyNnVwM3VhWmJONWVlaXVfWkp5V21ZclZwX0stdF9CY1prcEMxNWhVMzNWZkkybHE1c1R4YmxOdmpiaUJGNDl1d3BnZkRKT0RRcjNLUEFVVkhfazd5WHJFRnVjR2ctcXR2ak5QdnZXWVVUelNoRnVTSkhzamxaZEw4N1Vza1VkeEk1ZWM?oc=5\" target=\"_blank\">Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYjE3WkhoTzd0UC1JVzJqdUNMSF9hZFJUTjdkMkdJdmdXbEhYcF80U2VPXzY5a0E4TGtDVjZ2QkxrQ09rcjRZQVhBcDZTcUNxSnFjZklBbUs3RHJpZHVMMVRZSTFmdHNURzZOY3FlQmdLc24wX0lITXl2bF9BVGhHVWFjT0EtS3JiaDBwcmZ3eG1sT3BWdVZ0RkFvQm1kWmFOamRKLXNrRThLTGNESllSS2RCU0hlS2FtRWlGdndXcE1jUQ?oc=5\" target=\"_blank\">Johnson & Johnson’s 2026 Enterprise Business Review: CEO and CFO opening remarks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Johnson & Johnson</font></li></ol>",
       "published": "2026-12-08T11:38:00+00:00",
       "source": "WSJ"
     },
     {
-      "title": "Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years? - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWUdOMVVCMDV3c3NuMW15ODVJS2lVZk1EN3FDdlN6TG40WFR2cXdyU0xqRmV5OUJUNUZKVHc4SUpJSFByNmNQS0g4SGF5aklQX2VYc29odEJ3STZYWFl3b3RXQ01HRjRMcFA0QlBkM3pLeVVwY0VZYmNvVjBnWmpIRkNleE9JMXhja25Hd3Z3MVNPWlB1Rk5wVkpMY2ZhNmhJclB2b1FQME5scnpSRmNraVVPYVZfZWk4U2VJZFo5cklVblVVRzlsVDBGMnRlSWF0N2pma21ndnJkYjlEZWY2T295bzcxcmxGeTdvZFdpSE1mczkt?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWUdOMVVCMDV3c3NuMW15ODVJS2lVZk1EN3FDdlN6TG40WFR2cXdyU0xqRmV5OUJUNUZKVHc4SUpJSFByNmNQS0g4SGF5aklQX2VYc29odEJ3STZYWFl3b3RXQ01HRjRMcFA0QlBkM3pLeVVwY0VZYmNvVjBnWmpIRkNleE9JMXhja25Hd3Z3MVNPWlB1Rk5wVkpMY2ZhNmhJclB2b1FQME5scnpSRmNraVVPYVZfZWk4U2VJZFo5cklVblVVRzlsVDBGMnRlSWF0N2pma21ndnJkYjlEZWY2T295bzcxcmxGeTdvZFdpSE1mczkt?oc=5\" target=\"_blank\">Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
-      "published": "2026-12-08T16:08:02+00:00",
-      "source": "The Motley Fool"
-    },
-    {
-      "title": "J&J launches Monarch robotic surgery platform for urology in US - MedTech Dive",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3oxQmExUjZLdnEySXYwUjA4dUMtdzVwWnV0X08xRFNZdXk5aXBIMjdCSW1veGZwRjcwZEZiVzZJU2w4REc1U1FQaW8zVTRKZFRYMmYyQWJyUjcyeE1ubGs0NXdyNkN1U3R1LThsYjR4SHlkVFdlcUx5d2c1c0RYMGpNX0lES2NEU2VCWjB2Z1NCRklfMGJyLWtuYVk4NHF5WTFFdXZn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3oxQmExUjZLdnEySXYwUjA4dUMtdzVwWnV0X08xRFNZdXk5aXBIMjdCSW1veGZwRjcwZEZiVzZJU2w4REc1U1FQaW8zVTRKZFRYMmYyQWJyUjcyeE1ubGs0NXdyNkN1U3R1LThsYjR4SHlkVFdlcUx5d2c1c0RYMGpNX0lES2NEU2VCWjB2Z1NCRklfMGJyLWtuYVk4NHF5WTFFdXZn?oc=5\" target=\"_blank\">J&amp;J launches Monarch robotic surgery platform for urology in US</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MedTech Dive</font>",
-      "published": "2026-12-07T15:39:24+00:00",
-      "source": "MedTech Dive"
-    },
-    {
-      "title": "Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHFrV3ZlRlV2S19iX1JEWGZzb2xvQ3lHdU1QRXdFVHlZY2JrUVFMS0FuVVYwQ2twVUZPMHRIMERhbHZJaS15ZDNzRXFsM2Z1STIwTFg3dGcxS3ZLUjZ3MDJCUlU4aUFESE55T2IzMW5TaEkzdGR3ZkFweWlVc1ZLTnFsS3ZjbnRZV0JJSml4QU5iR2QyXzliVlpR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQRHFrV3ZlRlV2S19iX1JEWGZzb2xvQ3lHdU1QRXdFVHlZY2JrUVFMS0FuVVYwQ2twVUZPMHRIMERhbHZJaS15ZDNzRXFsM2Z1STIwTFg3dGcxS3ZLUjZ3MDJCUlU4aUFESE55T2IzMW5TaEkzdGR3ZkFweWlVc1ZLTnFsS3ZjbnRZV0JJSml4QU5iR2QyXzliVlpR?oc=5\" target=\"_blank\">Can Johnson & Johnson (JNJ) Keep Up With Its Cash Flow Story?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-08T21:09:52+00:00",
+      "title": "Johnson & Johnson (JNJ) Stock Forecasts - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTMtbkN4TmVwbDRQamZnRUphLTVCM3p6VmxTcTFKQjRFOXlrWkR0X3hTM0ZuNjF4UnlfbmtDWjB3MWt2TWp4ejlCYjZVbkFVOUhOLXQxc053M1VKV3lfRGZMd1gzYjhLems5SVFpNDAwYXo1R1hWUmNqSm96RVgtOTFSWUNob0E3OU9PSw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTMtbkN4TmVwbDRQamZnRUphLTVCM3p6VmxTcTFKQjRFOXlrWkR0X3hTM0ZuNjF4UnlfbmtDWjB3MWt2TWp4ejlCYjZVbkFVOUhOLXQxc053M1VKV3lfRGZMd1gzYjhLems5SVFpNDAwYXo1R1hWUmNqSm96RVgtOTFSWUNob0E3OU9PSw?oc=5\" target=\"_blank\">Johnson & Johnson (JNJ) Stock Forecasts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-10T01:38:11+00:00",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Advancing Innovation in Johnson & Johnson’s Hometown - TAPinto",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHlrZWtDUTVvRFlTTnBUU3hEc3NmdmRFdV94S0RxelJkbXJDaEJ3QmRJaG5jbFpoNUQ0Sm0xTkJSU25NNjk4b0U2eXRoQUJjVENoNEwyeUk3WDJzUU5BemVYdE1ORW9FS01IQUp6R01UWlhnYkd0SWdBM2szYlYyTjdsbkpuajhmTEVEeDQyWEhCdm9od3NZMzJZaXQxT3kzNnlkV1JzM0FEcnl5WVQwelJWY1U3dUpqcGtDTjBXNXlSSnRpVGh0ZlJESGRsS3BraGdPU05haXJjTWdxTjNnY2lB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOHlrZWtDUTVvRFlTTnBUU3hEc3NmdmRFdV94S0RxelJkbXJDaEJ3QmRJaG5jbFpoNUQ0Sm0xTkJSU25NNjk4b0U2eXRoQUJjVENoNEwyeUk3WDJzUU5BemVYdE1ORW9FS01IQUp6R01UWlhnYkd0SWdBM2szYlYyTjdsbkpuajhmTEVEeDQyWEhCdm9od3NZMzJZaXQxT3kzNnlkV1JzM0FEcnl5WVQwelJWY1U3dUpqcGtDTjBXNXlSSnRpVGh0ZlJESGRsS3BraGdPU05haXJjTWdxTjNnY2lB?oc=5\" target=\"_blank\">Advancing Innovation in Johnson & Johnson’s Hometown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TAPinto</font>",
-      "published": "2026-12-07T21:50:42+00:00",
-      "source": "TAPinto"
+      "title": "Johnson & Johnson Just Raised Its Growth Target Through 2032 - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEpvTWUyemo1X0pUN1Bjd3FPaERTRERXdldCbGdEUjZOUkE1c3JSZFNobnBQcWd1a3F3dl9WbTltRXpJZ29CVzFGQU81a2VlNW1hb2tXSDVwSEcySEQ0enlLS3Rhbjd0alVtQnc1ZzdhOXZBMC1SZkh5U0tvUzJBUmN6X3BYb3dhNHZkU3VQcGZ4VTR1b2lLSDhSd2NkQTcwMXZ6Zw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQVEpvTWUyemo1X0pUN1Bjd3FPaERTRERXdldCbGdEUjZOUkE1c3JSZFNobnBQcWd1a3F3dl9WbTltRXpJZ29CVzFGQU81a2VlNW1hb2tXSDVwSEcySEQ0enlLS3Rhbjd0alVtQnc1ZzdhOXZBMC1SZkh5U0tvUzJBUmN6X3BYb3dhNHZkU3VQcGZ4VTR1b2lLSDhSd2NkQTcwMXZ6Zw?oc=5\" target=\"_blank\">Johnson & Johnson Just Raised Its Growth Target Through 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
+      "published": "2026-12-09T17:42:00+00:00",
+      "source": "24/7 Wall St."
     },
     {
-      "title": "Construction on target at J&J facility in Wilson - Spring Hope Enterprise",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUJhYjR4YVVPS1FVbU55SGROalRhdWp0SW9sa2tDa0dsUWtKX1NTTlp3bGIwbnphaERLNkRFcVZDdkdkTVNPdGU5dGN2b3lqV3p1RDNnUE9mbUFvYmN1ejdoWnJlMHh2V3oyMG5TQUlUVVhOSl9CV21pRi1ncWRWWFJVcmd3SzNucWZXVTlaTzRaOTBfWjJldVNpMUFST1E?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOOUJhYjR4YVVPS1FVbU55SGROalRhdWp0SW9sa2tDa0dsUWtKX1NTTlp3bGIwbnphaERLNkRFcVZDdkdkTVNPdGU5dGN2b3lqV3p1RDNnUE9mbUFvYmN1ejdoWnJlMHh2V3oyMG5TQUlUVVhOSl9CV21pRi1ncWRWWFJVcmd3SzNucWZXVTlaTzRaOTBfWjJldVNpMUFST1E?oc=5\" target=\"_blank\">Construction on target at J&amp;J facility in Wilson</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spring Hope Enterprise</font>",
-      "published": "2026-12-08T18:37:55+00:00",
-      "source": "Spring Hope Enterprise"
+      "title": "Johnson and Johnson Lays Out Growth and Innovation Strategy Heading into 2027 - Pharmaceutical Executive",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2xvZnZQX2hqNTZxSXN6eUJGQkNnRlFYUFhjUUtvOGpJWUtqOWhGRkJPb1RIOHZmd2xHd1ItdG0yNXZyeUpGTmpPUkNwN3JqRTFOS2FTZUhNdk95S2U2UHFtM045QTJRMUtvTTNidWxMbTFmclVMTXVFbk11d1EzTUNQSFk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2xvZnZQX2hqNTZxSXN6eUJGQkNnRlFYUFhjUUtvOGpJWUtqOWhGRkJPb1RIOHZmd2xHd1ItdG0yNXZyeUpGTmpPUkNwN3JqRTFOS2FTZUhNdk95S2U2UHFtM045QTJRMUtvTTNidWxMbTFmclVMTXVFbk11d1EzTUNQSFk?oc=5\" target=\"_blank\">Johnson and Johnson Lays Out Growth and Innovation Strategy Heading into 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pharmaceutical Executive</font>",
+      "published": "2026-12-08T16:14:42+00:00",
+      "source": "Pharmaceutical Executive"
     },
     {
-      "title": "Johnson & Johnson Stock (JNJ) Sinks as 2027 Guidance Disappoints - TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdmYnNWd0ZyZ0pabk0yVHg4OTB1SXQxNHcwMlFXZElVV0owdmhKcHQ4WFlmOVUzQTJMTmFiMGJFeDNzM1BsaXV1Vi1EODNtXzctYkVQRU5mYUFkTi00UmZZdFNFRGNqMUxQblhpYXBBWVhJVFVYQjY2S3lpa1RUVnVSWlpfaWxzSDJjX3AwaGQ0c3JS?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjdmYnNWd0ZyZ0pabk0yVHg4OTB1SXQxNHcwMlFXZElVV0owdmhKcHQ4WFlmOVUzQTJMTmFiMGJFeDNzM1BsaXV1Vi1EODNtXzctYkVQRU5mYUFkTi00UmZZdFNFRGNqMUxQblhpYXBBWVhJVFVYQjY2S3lpa1RUVnVSWlpfaWxzSDJjX3AwaGQ0c3JS?oc=5\" target=\"_blank\">Johnson & Johnson Stock (JNJ) Sinks as 2027 Guidance Disappoints</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TipRanks</font>",
-      "published": "2026-12-08T15:35:07+00:00",
-      "source": "TipRanks"
+      "title": "J&J sets lofty $100bn target for its pharma division in 2032 - pharmaphorum",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzlOTGNFYzNQck5naXlsVlF6em53bWZKdzhXb2ctUjY5X3VvRXVBUnhEWVlnQ2haYmltWVlmQ0ZZdVl3Q00ydHhUZjlZb3NjakhYajdNQlVSSU9YM1ZCQllZTEljcFFTc3luYTNxWWJoSGFLNV9HdEk0eFh1VHRxeFVZRm1FMnpZ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQzlOTGNFYzNQck5naXlsVlF6em53bWZKdzhXb2ctUjY5X3VvRXVBUnhEWVlnQ2haYmltWVlmQ0ZZdVl3Q00ydHhUZjlZb3NjakhYajdNQlVSSU9YM1ZCQllZTEljcFFTc3luYTNxWWJoSGFLNV9HdEk0eFh1VHRxeFVZRm1FMnpZ?oc=5\" target=\"_blank\">J&amp;J sets lofty $100bn target for its pharma division in 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">pharmaphorum</font>",
+      "published": "2026-12-09T12:28:36+00:00",
+      "source": "pharmaphorum"
+    },
+    {
+      "title": "Johnson & Johnson targets 5-6% sales growth in 2027 - MedWatch",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ncGZwMV9sbjBybi00X0VRVy1hYU45bFNFR0FuUUpNenNaTWxFak5CdTNHT1lxYy05X1RPaW0tUFJKMXN6S014eXgyQTRhTDVWeXZndFJic0p5MXUwSHZJM2lKbmRESjlMSGk3V0hHaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9ncGZwMV9sbjBybi00X0VRVy1hYU45bFNFR0FuUUpNenNaTWxFak5CdTNHT1lxYy05X1RPaW0tUFJKMXN6S014eXgyQTRhTDVWeXZndFJic0p5MXUwSHZJM2lKbmRESjlMSGk3V0hHaw?oc=5\" target=\"_blank\">Johnson & Johnson targets 5-6% sales growth in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MedWatch</font>",
+      "published": "2026-12-09T08:42:03+00:00",
+      "source": "MedWatch"
+    },
+    {
+      "title": "Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTNCU2ljcVNQOHY1ZDZhbmVHcUlNUldocUVySjl2aTdndWY2Smc5dUp6SEFMeGpfNXdVMmV3Zi15clJ5QWlIbU9NQlFHYnNDcTZSeEhFcUhnR0o5bW9Ob2szTElnbS01b0tfa0pTVEptekRRZk5zTGc1cmV5aENSY25icjA4RWI3bEVTNFNrZkJqX0p3Y3dzVUIzU0VmRHhJa1pVeGpTSEhoQ1hkeHpUSjRnWGFrWDFl?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdTNCU2ljcVNQOHY1ZDZhbmVHcUlNUldocUVySjl2aTdndWY2Smc5dUp6SEFMeGpfNXdVMmV3Zi15clJ5QWlIbU9NQlFHYnNDcTZSeEhFcUhnR0o5bW9Ob2szTElnbS01b0tfa0pTVEptekRRZk5zTGc1cmV5aENSY25icjA4RWI3bEVTNFNrZkJqX0p3Y3dzVUIzU0VmRHhJa1pVeGpTSEhoQ1hkeHpUSjRnWGFrWDFl?oc=5\" target=\"_blank\">Pfizer at $29 or Johnson & Johnson at $268: Which Healthcare Stock Could Turn $1,000 Into More Money in 10 Years?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nasdaq</font>",
+      "published": "2026-12-08T16:28:00+00:00",
+      "source": "Nasdaq"
+    },
+    {
+      "title": "JP Morgan maintains Johnson & Johnson at Neutral, raises price target to $305 from $300 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZV95aVhaNG5kZ2FwMlRGbkRXcmJFeHFKYTBSdk1IQ2RzcVJ1M19xOFdJMThicmY1MEt2X0NsaG5EZHhDdk9ZeVNQenNDOGFGRTZYeFlpdEI5VFREMGwycWtFaTlUR1puX2FDbE04dTFwTGR6M2JqZndGM2FQN3RveEVVR1YyNVVBNzdPd0Yzc3dEVDFCXzBEU3EtelhXdkU0OElhWXl2ekkxbWhrRjd4MThDVXRHS0ZRWlZmT3lOMWxjclFPaTRMVEV4d3ZycUlLeW5NQVdJNUlrUzBj?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZV95aVhaNG5kZ2FwMlRGbkRXcmJFeHFKYTBSdk1IQ2RzcVJ1M19xOFdJMThicmY1MEt2X0NsaG5EZHhDdk9ZeVNQenNDOGFGRTZYeFlpdEI5VFREMGwycWtFaTlUR1puX2FDbE04dTFwTGR6M2JqZndGM2FQN3RveEVVR1YyNVVBNzdPd0Yzc3dEVDFCXzBEU3EtelhXdkU0OElhWXl2ekkxbWhrRjd4MThDVXRHS0ZRWlZmT3lOMWxjclFPaTRMVEV4d3ZycUlLeW5NQVdJNUlrUzBj?oc=5\" target=\"_blank\">JP Morgan maintains Johnson & Johnson at Neutral, raises price target to $305 from $300</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "published": "2026-12-09T19:40:14+00:00",
+      "source": "TradingView"
     }
   ],
   "product_launches": [
+    {
+      "title": "J&J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032 - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3hEYjFwVTFIQjE2MDlISk54b3ctYUI3R3A4VjQzaFlnSUtUcFltNmF6X2VtdElmdUU1cVVTZTJITkN3RHI0N2UxeWxvMVN3aTJUbHhlQ2Z2N0NWSU1GRlo4T2x2Vi12aWVVT3FTR01oM0Y2WVBFeXk4b2JDcl9mWEIxbW1ZUU9FOE5aZDJrdkMtTkVvVlJBZUNwTFN0UF90S3dXMnpwQkFVS0R4RjRBQUgwQmN6NDhNdjBMSkRHdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOS3hEYjFwVTFIQjE2MDlISk54b3ctYUI3R3A4VjQzaFlnSUtUcFltNmF6X2VtdElmdUU1cVVTZTJITkN3RHI0N2UxeWxvMVN3aTJUbHhlQ2Z2N0NWSU1GRlo4T2x2Vi12aWVVT3FTR01oM0Y2WVBFeXk4b2JDcl9mWEIxbW1ZUU9FOE5aZDJrdkMtTkVvVlJBZUNwTFN0UF90S3dXMnpwQkFVS0R4RjRBQUgwQmN6NDhNdjBMSkRHdw?oc=5\" target=\"_blank\">J&amp;J Issues 2027 Outlook, Expects Drug Sales to Surpass $100B by 2032</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "published": "2026-12-09T15:18:00+00:00",
+      "source": "TradingView"
+    },
     {
       "title": "Johnson & Johnson Launches MONARCH™ Platform for Urology in the U.S.; First Commercial Cases Completed - Johnson & Johnson",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcnl1NmpPU1BVYnRBRHRtR2lobTUyaVZBbFJOSWZ3TEFEcUN2bGZIcklWY0JDc0Z1Zlhzc1dUT3lRQ3hQSEV4SkFucXFrX2UyU0h1TENYWjdSVGpMdVNESHBmQzRpQ3czZUl4WUV4REhlTjkyZWNNMk5DZzNEZ0VFVzlzODBzUWxCaFlwWklxNHYzU0ZTOEVkZE5DOFFSOHNpcDRmSTEyX1BGaldGZU9NS2k2ZUNBeWpiRmMzeDI4cFNOa2Y4VXhhZG9QejhxYkRhYWJhcmJrb1JocDY1U1E?oc=5",
@@ -70,46 +77,35 @@
       "source": "Johnson & Johnson"
     },
     {
+      "title": "LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027? - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEtXQ2pmc2ZPSGc2OE5STlFPSnNmQVBPelFnanctUnVDSE9MdERzNHNUZDh3ZGp4Vno0Q1VUTDdGN0JMS1dKazlwSlZnbk03Sk5TU3FkbC1kaExCSncxSkFnanplMEl1SnhEUHR2RzRMeGFTMDdGSmlTbHJjcFJ0amJIZGhfWmJfX0Y1NnNCSUlJLVJzMDViY3VYOENBLXFOYk05VnZaX0Vqa3RFLWlOcEZTMA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEtXQ2pmc2ZPSGc2OE5STlFPSnNmQVBPelFnanctUnVDSE9MdERzNHNUZDh3ZGp4Vno0Q1VUTDdGN0JMS1dKazlwSlZnbk03Sk5TU3FkbC1kaExCSncxSkFnanplMEl1SnhEUHR2RzRMeGFTMDdGSmlTbHJjcFJ0amJIZGhfWmJfX0Y1NnNCSUlJLVJzMDViY3VYOENBLXFOYk05VnZaX0Vqa3RFLWlOcEZTMA?oc=5\" target=\"_blank\">LLY vs. JNJ: Which Healthcare Giant is Worth Buying in 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "published": "2026-12-09T11:17:00+00:00",
+      "source": "TradingView"
+    },
+    {
+      "title": "JNJ Q3 Earnings Call Highlights Growth Outlook and MedTech Challenges - The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcU9CVE5QbGsza1NVdWFEUl9FSzZvQmk4WklzR0FDQ0czWllITWs2aTZfdGUtZ3U5a1hHMnBnOXF1aDFsWDFLLTRYa3p0TXNIZG1pVW9UZFlxUERPQ2laQ0lqZVB2ckRuUzVrb3BNU0VMX3JHZVRGdzZnZ3U1SWFaaHF0MXU1akJ3dzVHc3E0ZEVwMzRNbXNoUUs3aUt0Wlpjc1Fxdlh6Tkxya2ZneFd4ODBZYlI0aHVIRmswRThsZVNHZklCOVk0cndGUmF0QWZDTmlPaUplSHBMVlZKSjZJV0pWZ21zSzJ4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcU9CVE5QbGsza1NVdWFEUl9FSzZvQmk4WklzR0FDQ0czWllITWs2aTZfdGUtZ3U5a1hHMnBnOXF1aDFsWDFLLTRYa3p0TXNIZG1pVW9UZFlxUERPQ2laQ0lqZVB2ckRuUzVrb3BNU0VMX3JHZVRGdzZnZ3U1SWFaaHF0MXU1akJ3dzVHc3E0ZEVwMzRNbXNoUUs3aUt0Wlpjc1Fxdlh6Tkxya2ZneFd4ODBZYlI0aHVIRmswRThsZVNHZklCOVk0cndGUmF0QWZDTmlPaUplSHBMVlZKSjZJV0pWZ21zSzJ4?oc=5\" target=\"_blank\">JNJ Q3 Earnings Call Highlights Growth Outlook and MedTech Challenges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Globe and Mail</font>",
+      "published": "2026-10-14T07:00:00+00:00",
+      "source": "The Globe and Mail"
+    },
+    {
       "title": "Tremfya surges, Icotyde gains ground as J&J raises bar for 2026 - FirstWord Pharma",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IbzdQSmZQdTNmTUt6ZlBBZHhPaEZVd2k2cDljWlVhZENzUHBmNFNOYTVYdVRtYl9RT3NXM0psSU85ODR0Q3FpbGl6N3ptT1NVTHQ0?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IbzdQSmZQdTNmTUt6ZlBBZHhPaEZVd2k2cDljWlVhZENzUHBmNFNOYTVYdVRtYl9RT3NXM0psSU85ODR0Q3FpbGl6N3ptT1NVTHQ0?oc=5\" target=\"_blank\">Tremfya surges, Icotyde gains ground as J&amp;J raises bar for 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">FirstWord Pharma</font>",
       "published": "2026-07-15T07:00:00+00:00",
       "source": "FirstWord Pharma"
-    },
-    {
-      "title": "Johnson & Johnson Says Product Launches, Regulatory Approvals Drive Growth - PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTNWTmFzWVRfczZFNHg4TWk0cVlpb1p0bzd3Z0tRQ3JfcC1Qa3lQWG1BZUxNcGNoaG0tMTBkcjJOdVVheFFLbDhrSURnMks3dlBWQmttODR1Zm1xX0J3d0VUTHplUVdkNFRyVXZWc0RuYUtJVlZ4UVpXNzI1SjkzVVNfNTJYLWN1bXJGOXNQbDc4RzIwbUZIOG5palVNblFFMjNFSkFKcmk5WWY5c2ZZVw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTNWTmFzWVRfczZFNHg4TWk0cVlpb1p0bzd3Z0tRQ3JfcC1Qa3lQWG1BZUxNcGNoaG0tMTBkcjJOdVVheFFLbDhrSURnMks3dlBWQmttODR1Zm1xX0J3d0VUTHplUVdkNFRyVXZWc0RuYUtJVlZ4UVpXNzI1SjkzVVNfNTJYLWN1bXJGOXNQbDc4RzIwbUZIOG5palVNblFFMjNFSkFKcmk5WWY5c2ZZVw?oc=5\" target=\"_blank\">Johnson & Johnson Says Product Launches, Regulatory Approvals Drive Growth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PYMNTS.com</font>",
-      "published": "2026-01-21T08:00:00+00:00",
-      "source": "PYMNTS.com"
-    },
-    {
-      "title": "Johnson & Johnson to launch expanded parameters for ACUVUE OASYS 1-Day for Astigmatism - Glance by Eyes On Eyecare",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU2pFLXJremlGZGhFUTIybXQwRGVlQ2dnZVczc2ZEVHpRVjlqSEJYWHBlSE9sX2xJaTBYS3RvMXNEcnRkSU9waVlXZkNLODc2TVF1anExbUowdFUtTFpWeDJVYm85U1VZVzJEaTM2a1VJem5vZGVwTkV3NEZGRjNsRURGa01EeDBkWFR2VXhRWWlZTmQtVDVwd0VFaEtZZVd6cTdNdTBqS3NsTGZUckxhNjhMY182dmZvZnhZb0kzWElXbWgzTmNnS3lxbkVGaE9ScU15RHFobng?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNU2pFLXJremlGZGhFUTIybXQwRGVlQ2dnZVczc2ZEVHpRVjlqSEJYWHBlSE9sX2xJaTBYS3RvMXNEcnRkSU9waVlXZkNLODc2TVF1anExbUowdFUtTFpWeDJVYm85U1VZVzJEaTM2a1VJem5vZGVwTkV3NEZGRjNsRURGa01EeDBkWFR2VXhRWWlZTmQtVDVwd0VFaEtZZVd6cTdNdTBqS3NsTGZUckxhNjhMY182dmZvZnhZb0kzWElXbWgzTmNnS3lxbkVGaE9ScU15RHFobng?oc=5\" target=\"_blank\">Johnson & Johnson to launch expanded parameters for ACUVUE OASYS 1-Day for Astigmatism</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Glance by Eyes On Eyecare</font>",
-      "published": "2026-06-18T07:00:00+00:00",
-      "source": "Glance by Eyes On Eyecare"
-    },
-    {
-      "title": "Johnson & Johnson reports Q2 2026 results, raises 2026 outlook - BioSpace",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm5QeklUQ19HSEVHRW5YY19EYzBaR0txU05RMF9TSDJiX1I1SXVVTms5OXJ2dnpsbm1LODhDV1p1T2s0U0txdk5PVnloQlQ0ZVdvSFFWLUdVT01WVzhjdjB0ZHZtYkpzTERDa2laTkNRcnBfNDQ2ZEp6Q2FjbXh4RTJDX0dtaWE3bll0aGZneGNkaXVTNGcxQ2xzeUlKSXNO?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQTm5QeklUQ19HSEVHRW5YY19EYzBaR0txU05RMF9TSDJiX1I1SXVVTms5OXJ2dnpsbm1LODhDV1p1T2s0U0txdk5PVnloQlQ0ZVdvSFFWLUdVT01WVzhjdjB0ZHZtYkpzTERDa2laTkNRcnBfNDQ2ZEp6Q2FjbXh4RTJDX0dtaWE3bll0aGZneGNkaXVTNGcxQ2xzeUlKSXNO?oc=5\" target=\"_blank\">Johnson & Johnson reports Q2 2026 results, raises 2026 outlook</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BioSpace</font>",
-      "published": "2026-07-15T07:00:00+00:00",
-      "source": "BioSpace"
     }
   ],
   "stock": {
     "ticker": "JNJ",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-08",
-      "close": 267.8399963378906
+      "date": "2026-12-09",
+      "close": NaN
     },
     "history": [
-      {
-        "date": "2026-11-30",
-        "close": 270.9599914550781
-      },
       {
         "date": "2026-12-01",
         "close": 265.80999755859375
@@ -133,6 +129,10 @@
       {
         "date": "2026-12-08",
         "close": 267.8399963378906
+      },
+      {
+        "date": "2026-12-09",
+        "close": NaN
       }
     ],
     "name": "Johnson & Johnson"
