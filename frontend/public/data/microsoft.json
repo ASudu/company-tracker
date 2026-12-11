@@ -2,14 +2,28 @@
   "name": "Microsoft",
   "slug": "microsoft",
   "ticker": "MSFT",
-  "fetched_at": "2026-12-10T01:57:09.787973+00:00",
+  "fetched_at": "2026-12-11T04:58:47.390528+00:00",
   "news": [
     {
-      "title": "NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework - Rapid7",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1BnNlozWVJ4am1mU28tdHg4T000Rk16eGFOd1NFWjdRMXZLaFAyQTVScF9QNENJdjlaSUFwenlFNXYwS2RIdFg3cXBmbkQ4WFdsQjNYMEFfeFd0Mm9XeGV6Y0VUUzNWWkpZU3l1cnRGRV9RNFM4aE0zcTEtTHNSNnhuTms2X3MzMVNXUkRxZUpfcFhJTzJTZkxQX1NwSVBnOTl2NEhZMy04SGM1aHNURUNzUkRtUDNqeDI2VXlUSXlhZkVydHlJZ0VkdHZid0VzclE?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX1BnNlozWVJ4am1mU28tdHg4T000Rk16eGFOd1NFWjdRMXZLaFAyQTVScF9QNENJdjlaSUFwenlFNXYwS2RIdFg3cXBmbkQ4WFdsQjNYMEFfeFd0Mm9XeGV6Y0VUUzNWWkpZU3l1cnRGRV9RNFM4aE0zcTEtTHNSNnhuTms2X3MzMVNXUkRxZUpfcFhJTzJTZkxQX1NwSVBnOTl2NEhZMy04SGM1aHNURUNzUkRtUDNqeDI2VXlUSXlhZkVydHlJZ0VkdHZid0VzclE?oc=5\" target=\"_blank\">NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rapid7</font></li><li><a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmJjM0JKS09HZFo2aDBsbEI4bnVxSkxTNWdqa012SWo4bTFiSHlMNVRlTzJnUzJNUDY4aXNTa21GUmdvNGhlMWpHdk1oQ2ZIcGk2SkZBcWR1WDY1NTYtUWpJbWRIS3hoenVxSTVEVExjcmdJVkZrRERab09UTk5xQm5kbWNWUzRlV1dNeTZJcmxGRUNGQkE2NFFOZFZVeGMz0gGmAUFVX3lxTE54R2FqNmd1TXlvakZZNHNIaXV2NWxFcFdnSllkTVdYTlJfaVRhcFYxTEFDVGU1U3BINmZ6Njd5ZzY0ekh1UjdQQXluWW16T3phYkhNN21yNlpMdFZRQm9rX3E3QnlJQlJOZ0ZubS1rbkFMODh2aXNMbWNJRjZjU2hlZDlkU2R1bmVwamg2UjBsdEJxTnBqQUNxZmlwV0ZWaGxVR240cmc?oc=5\" target=\"_blank\">Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SecurityWeek</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5\" target=\"_blank\">Businesses told to patch systems over vulnerability in Microsoft software</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font></li></ol>",
-      "published": "2026-12-09T11:03:43+00:00",
-      "source": "Rapid7"
+      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748) - Securelist",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5\" target=\"_blank\">Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Securelist</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUt5QXdSbmN3ektJTGhqeUdsWUdyRGNmNVFXQi1GX2t2R3pHOU9hOGplNG1WZzJHWDVkNGJHaDhJT1puY1F5VVdJNVpMLTYwcGY3c0YyMGctVnowejJzMkg3cHpYaWdCX3lxQWJIYWlVRlBCY2c1WkZCcTNBcVNIS2lIdkljMEpHemtFSE9wZGxvR19VLURzaTNhWE85Xy1TZ3dSNGJqZkVWaEJ5Vm9lSjVLTzMtVDN4T1V2U2h6TmZGZw?oc=5\" target=\"_blank\">Microsoft releases emergency patch for new IIS zero-day exploited in attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5\" target=\"_blank\">Microsoft issues emergency fix for critical flaw under active attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li></ol>",
+      "published": "2026-12-10T14:00:31+00:00",
+      "source": "Securelist"
+    },
+    {
+      "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5\" target=\"_blank\">Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5\" target=\"_blank\">Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM?oc=5\" target=\"_blank\">‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font></li></ol>",
+      "published": "2026-12-08T19:47:46+00:00",
+      "source": "Forbes"
+    },
+    {
+      "title": "Personal Trainer’s Alleged Tip Fueled $2.7M Microsoft Insider Trading Case - Newsweek",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnB5LW1zYWxYVDNwS1lVVXMxenJQTUJpWHZQQ3BnaE5MN29PRktld2pfcDE3UlFYRGdVb0hGSkxXRmlMZHlfd3ZUaFQ1N0xESEYwN2M2cEktYnhPM3o0MGl1QUZNLVVMeU5sTU5ZSk1ELVowWlpjWEFJeXJfNmlJTXJ1QVNQMEtJTFJKSmU3OXhXQ25sREU0V29zeGRhcFZoVFdvRlBvTm1qZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnB5LW1zYWxYVDNwS1lVVXMxenJQTUJpWHZQQ3BnaE5MN29PRktld2pfcDE3UlFYRGdVb0hGSkxXRmlMZHlfd3ZUaFQ1N0xESEYwN2M2cEktYnhPM3o0MGl1QUZNLVVMeU5sTU5ZSk1ELVowWlpjWEFJeXJfNmlJTXJ1QVNQMEtJTFJKSmU3OXhXQ25sREU0V29zeGRhcFZoVFdvRlBvTm1qZw?oc=5\" target=\"_blank\">Personal Trainer’s Alleged Tip Fueled $2.7M Microsoft Insider Trading Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
+      "published": "2026-12-11T04:48:00+00:00",
+      "source": "Newsweek"
     },
     {
       "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout - Yahoo Finance",
@@ -19,13 +33,6 @@
       "source": "Yahoo Finance"
     },
     {
-      "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5\" target=\"_blank\">Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5\" target=\"_blank\">Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNRVlGd1RBWjVOQ1lPUURhZURvbUc3cmlkTVNkQUt6bTRKamluQ1Nydk0xa0k5WWVjaF9vVnZVcTg5cmJ2ckVVdG9sRTd6MWs2ay1WdFA5RF91TWZLRU5HcjcxNGlrc3JCNU1Td0xwWWZ1SFFlWEhwamhSM09MRGFBakJkbkZsM29HVE44YkktTmZLMEZMUmdNMDlhUnczZ0ZZblZRc2tjdw?oc=5\" target=\"_blank\">Microsoft Says Large Copilot Deployments Rose Eightfold as Companies Embrace AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li></ol>",
-      "published": "2026-12-08T19:47:46+00:00",
-      "source": "Forbes"
-    },
-    {
       "title": "Microsoft finally addresses years of complaints about Windows Search - Ars Technica",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5\" target=\"_blank\">Microsoft finally addresses years of complaints about Windows Search</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
@@ -33,32 +40,25 @@
       "source": "Ars Technica"
     },
     {
-      "title": "Microsoft's big US job buyout deadline has arrived. Here's what we're hearing about who signed up. - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNalRyNjRlTk5FRjJRb2duaERGN2hXRmNWX3BVVWRGa2Jwa2d0RjFpc1dqVm1YS1hwMnZoaHNYMHBMamZGZ1dWanFheERaUFl6cERVQTc3QVhuNm0yNVhEQi1TUU0wN2hJWnR5a3ZRZHpyUVo4YXFUcE1hMFVKckU3NXUyV0R5dmFwdTBnTnluTlBUby1pZXJvVVd5VGFSX01ZOGdJYmxB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNalRyNjRlTk5FRjJRb2duaERGN2hXRmNWX3BVVWRGa2Jwa2d0RjFpc1dqVm1YS1hwMnZoaHNYMHBMamZGZ1dWanFheERaUFl6cERVQTc3QVhuNm0yNVhEQi1TUU0wN2hJWnR5a3ZRZHpyUVo4YXFUcE1hMFVKckU3NXUyV0R5dmFwdTBnTnluTlBUby1pZXJvVVd5VGFSX01ZOGdJYmxB?oc=5\" target=\"_blank\">Microsoft's big US job buyout deadline has arrived. Here's what we're hearing about who signed up.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-      "published": "2026-12-09T21:31:00+00:00",
-      "source": "Business Insider"
+      "title": "Microsoft fixes printing issues triggered by security updates - BleepingComputer",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREo5dHpIMzZId2tYUEI2anVoRDRac1dpdkp2NnpBeHBUMlNJQVhvc2RTQ09wV1VyNERzWUNyNWFpd1VqTEdEX3VnT1NtVVpkZHlNaHhZTjJSWFJnRWlRc0FXdWxlS1gxRldIWlVSbzNPQjVlWV9jZGVmMUJYNDBlS2VfaGRCdFVCTlR3Nl9CZmZjS0hQN3RPeEp4VzRWa3U4YlAtc1BLcXBSREFiZjVhZF9iYmxUSk0zRThqc2R6QllwZ9IBxwFBVV95cUxQTEJQM3FhVkRaRGNJNVkzaWJOUWVyMmJVQXBoSzl1NnJ5dmREZFFSYnVJVWQ1R2dvNGRyOURUaDNucnYwd09Nb2VKUVQtZk91aWROXzBsOFlOVVJSQkVlajU1YlJHc2YwRGtJc3BsQVQ5TTJpYmlDUEozNzdpekdRbm9QVTZQdDBlWmRRWjVyMlkwOXNma01EMFoxbVBVZ0I0WFZQa1hfdFdPc2twN25aZlhQMVdIaEdDMTNpOGJiNDBIVkc5TmpN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREo5dHpIMzZId2tYUEI2anVoRDRac1dpdkp2NnpBeHBUMlNJQVhvc2RTQ09wV1VyNERzWUNyNWFpd1VqTEdEX3VnT1NtVVpkZHlNaHhZTjJSWFJnRWlRc0FXdWxlS1gxRldIWlVSbzNPQjVlWV9jZGVmMUJYNDBlS2VfaGRCdFVCTlR3Nl9CZmZjS0hQN3RPeEp4VzRWa3U4YlAtc1BLcXBSREFiZjVhZF9iYmxUSk0zRThqc2R6QllwZ9IBxwFBVV95cUxQTEJQM3FhVkRaRGNJNVkzaWJOUWVyMmJVQXBoSzl1NnJ5dmREZFFSYnVJVWQ1R2dvNGRyOURUaDNucnYwd09Nb2VKUVQtZk91aWROXzBsOFlOVVJSQkVlajU1YlJHc2YwRGtJc3BsQVQ5TTJpYmlDUEozNzdpekdRbm9QVTZQdDBlWmRRWjVyMlkwOXNma01EMFoxbVBVZ0I0WFZQa1hfdFdPc2twN25aZlhQMVdIaEdDMTNpOGJiNDBIVkc5TmpN?oc=5\" target=\"_blank\">Microsoft fixes printing issues triggered by security updates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font>",
+      "published": "2026-12-10T10:52:26+00:00",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft Shares Slump on Wednesday - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUVYc0JLMVd2a2ZuTnRHaV9acDlaY3FYSzJNVHo2bUdsMHpTb08wazBMejlYQW81MnhyWlViQ0VQaXhOZXhWUmFURE04bW16cHQ1eXFta1htYzQ3R2xndGRMYnM5TzRTTm9xT2tQb3dwRlVScUtOZkN4YjVMaWVtdjJ2SFJuWGRKM1ZFY0ZNNWZ3RTYxMEhMcDVn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUVYc0JLMVd2a2ZuTnRHaV9acDlaY3FYSzJNVHo2bUdsMHpTb08wazBMejlYQW81MnhyWlViQ0VQaXhOZXhWUmFURE04bW16cHQ1eXFta1htYzQ3R2xndGRMYnM5TzRTTm9xT2tQb3dwRlVScUtOZkN4YjVMaWVtdjJ2SFJuWGRKM1ZFY0ZNNWZ3RTYxMEhMcDVn?oc=5\" target=\"_blank\">Microsoft Shares Slump on Wednesday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
-      "published": "2026-12-09T18:17:10+00:00",
-      "source": "Forbes"
+      "title": "Microsoft confirms Windows 11 version 26H2 is now being automatically installed on eligible PCs running version 24H2 and 25H2 - Windows Central",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcnFFZnRMMlZ1a1Y1a0FDaXhPQkEtZFZVbHk4d1Npa21KcWkxek84ZEF2Z1JsVk9VX08xdkVFX0RhSkRuLVpMU3dya0ZjWTNCOWJxZmlhU2FUa0pSdGh3UlpXYlVGWmYzNEFZU1I3Y0U1cXFIaGpPajdZM2dsbjBkT0gwOUh2bW9YbWpkeUJfNThsbkttZUFNOVhZRWxQZEs3Y29IeVM0bEFPOHIzMnUxSG5ZUVl5QVhPaTJnR2JqcjJidUs2QjdfY250OGxKSmxOVDBEWTg5TDZmODlyeVFCeTdNcFk5bXBDMmM0WkF5b3RydU9VRFU1aUZBZGxHa19ZenJ3RnlfSXM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcnFFZnRMMlZ1a1Y1a0FDaXhPQkEtZFZVbHk4d1Npa21KcWkxek84ZEF2Z1JsVk9VX08xdkVFX0RhSkRuLVpMU3dya0ZjWTNCOWJxZmlhU2FUa0pSdGh3UlpXYlVGWmYzNEFZU1I3Y0U1cXFIaGpPajdZM2dsbjBkT0gwOUh2bW9YbWpkeUJfNThsbkttZUFNOVhZRWxQZEs3Y29IeVM0bEFPOHIzMnUxSG5ZUVl5QVhPaTJnR2JqcjJidUs2QjdfY250OGxKSmxOVDBEWTg5TDZmODlyeVFCeTdNcFk5bXBDMmM0WkF5b3RydU9VRFU1aUZBZGxHa19ZenJ3RnlfSXM?oc=5\" target=\"_blank\">Microsoft confirms Windows 11 version 26H2 is now being automatically installed on eligible PCs running version 24H2 and 25H2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Central</font>",
+      "published": "2026-12-10T12:39:10+00:00",
+      "source": "Windows Central"
     },
     {
-      "title": "Microsoft (MSFT) Stock Dips While Market Gains: Key Facts - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkFMUURWU1NkRHQtT3lpM0N5bF9jQWs4QkxiS2hyRUVoU21RdFEtS1lCQkdXUnNrUlVYRkhhbFVPMV9OREduSUQ3UGF3RWdOYzlTczBteGl1U3NPTXhMOEtXeWhXdmVxQS1lQTZZN1I4c2l3WUVRdW9hNGdMTTBGck5DaUV5a0UtR2tucWFyelpINmtLZG9qMG5DRFM?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkFMUURWU1NkRHQtT3lpM0N5bF9jQWs4QkxiS2hyRUVoU21RdFEtS1lCQkdXUnNrUlVYRkhhbFVPMV9OREduSUQ3UGF3RWdOYzlTczBteGl1U3NPTXhMOEtXeWhXdmVxQS1lQTZZN1I4c2l3WUVRdW9hNGdMTTBGck5DaUV5a0UtR2tucWFyelpINmtLZG9qMG5DRFM?oc=5\" target=\"_blank\">Microsoft (MSFT) Stock Dips While Market Gains: Key Facts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-09T21:45:05+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTZiUndhWk8wVWZLanQ4VllqTjVob2dYQ3E4V2dRUUlUamQxUGFkLTZpeHhrZk4ybkF5Ykl2Nkh0SVY3eVFGcmxMWGZfX3pCQzhjOXZ4LUxpZ19IaGJ6dU5NUFlJU0pzZXV3UHRVVE9udF9OdWUwcnhZQXRMNk00Uk53SmZINDZ3dGFwRlMycGl0eWFZYUtn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOOTZiUndhWk8wVWZLanQ4VllqTjVob2dYQ3E4V2dRUUlUamQxUGFkLTZpeHhrZk4ybkF5Ykl2Nkh0SVY3eVFGcmxMWGZfX3pCQzhjOXZ4LUxpZ19IaGJ6dU5NUFlJU0pzZXV3UHRVVE9udF9OdWUwcnhZQXRMNk00Uk53SmZINDZ3dGFwRlMycGl0eWFZYUtn?oc=5\" target=\"_blank\">Microsoft shares fall as Cleveland Research highlights Microsoft 365, Copilot concerns (MSFT:NASDAQ)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "published": "2026-12-09T16:36:18+00:00",
-      "source": "Seeking Alpha"
+      "title": "Making the web a better place to discover and install apps - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmQ3aWhOZDZUMU9kOEN4T2haSG5sNndEMGJxV2ppNTd3TUZzUndDakFScDNOU1lIODVNZWZLb2ZqV0RfZDBZYzlhSENrUzZIR0hhNlVsOGh4b0NxUnhsbGNvdnFGME5RaVVnWWNieERjU3Jkd0F1TmIxMGZaTWFZdEpYa09RU3VsMDQxc1ZWUEtRZDRlTERPWHNZY2ExUmk3a0NGaWdveW1wdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmQ3aWhOZDZUMU9kOEN4T2haSG5sNndEMGJxV2ppNTd3TUZzUndDakFScDNOU1lIODVNZWZLb2ZqV0RfZDBZYzlhSENrUzZIR0hhNlVsOGh4b0NxUnhsbGNvdnFGME5RaVVnWWNieERjU3Jkd0F1TmIxMGZaTWFZdEpYa09RU3VsMDQxc1ZWUEtRZDRlTERPWHNZY2ExUmk3a0NGaWdveW1wdw?oc=5\" target=\"_blank\">Making the web a better place to discover and install apps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Blog</font>",
+      "published": "2026-12-10T19:56:18+00:00",
+      "source": "Windows Blog"
     }
   ],
   "product_launches": [
@@ -84,32 +84,28 @@
       "source": "Windows Blog"
     },
     {
-      "title": "AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace - TechRadar",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMl9TUDVyRzlZSENyc0ZHSlhGNkNseF9GRUREdkUtUkxEOVZHSm4xV29vNWZHTXZYOGVVeDhBNFRKYUNhMVp0bUVwWXJkM3lxUmk4RkpTbHhFbkk0M1B5emUwVnNBc0xoRThLMlJoYld5cXF0VzFqTWNLTFNsOXYyaWRHM0s4aGk3aFk2Uk9kX3o5ams5WmZ0Ni02bzJ3eUp2RVhRdjhOaGVZWEFGRnVzandCWXBHb0FOdHlDYjNqemxkQl8tQUE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPMl9TUDVyRzlZSENyc0ZHSlhGNkNseF9GRUREdkUtUkxEOVZHSm4xV29vNWZHTXZYOGVVeDhBNFRKYUNhMVp0bUVwWXJkM3lxUmk4RkpTbHhFbkk0M1B5emUwVnNBc0xoRThLMlJoYld5cXF0VzFqTWNLTFNsOXYyaWRHM0s4aGk3aFk2Uk9kX3o5ams5WmZ0Ni02bzJ3eUp2RVhRdjhOaGVZWEFGRnVzandCWXBHb0FOdHlDYjNqemxkQl8tQUE?oc=5\" target=\"_blank\">AWS launches its rival office software to topple Microsoft and Google in the AI-boosted workplace</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
-      "published": "2026-11-30T08:00:00+00:00",
-      "source": "TechRadar"
+      "title": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBaaERLNnd3eVJ3ODN5a2w4V0JDb1Q4MmJhbEJqaENlUnVZNmRxbkRpeldiZDZOZDkxdFBzUVJEUE5STG12Y3ozV0lYb3dOdXRfdFQ2NHM3ajZ5OW05bW5SMUw1eTVLZ2JTQ3BuZnh5Q3dGNldmd1E3VHRQZk5TVVM2aDFHdWxPOWdERUtwZnpiRVQ5M0ZJMjhMS1l2ZFRGVzZUTA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBaaERLNnd3eVJ3ODN5a2w4V0JDb1Q4MmJhbEJqaENlUnVZNmRxbkRpeldiZDZOZDkxdFBzUVJEUE5STG12Y3ozV0lYb3dOdXRfdFQ2NHM3ajZ5OW05bW5SMUw1eTVLZ2JTQ3BuZnh5Q3dGNldmd1E3VHRQZk5TVVM2aDFHdWxPOWdERUtwZnpiRVQ5M0ZJMjhMS1l2ZFRGVzZUTA?oc=5\" target=\"_blank\">“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-09-22T07:00:00+00:00",
+      "source": "Yahoo Finance"
     },
     {
-      "title": "Amazon’s AWS Launches Quick Office Apps to Challenge Microsoft 365 - PrimeXBT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTRCMGxBLWRpOWNDX1NmTDlIQWpHa1lwT2JySHg3QlUwakh2NXZFREdYeDBla0ZkeGFfaDJSOW5SM1hhNXBQaDlDYjVxYWlhNW55V256Zkp2andYdFh3R0JyY0tQODVadTRBWVZndDFYOG4xVGtJZERhWDlFM1VreG9rbFlRRndIQl9BNDdYOWdxLV9LYnhr?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTRCMGxBLWRpOWNDX1NmTDlIQWpHa1lwT2JySHg3QlUwakh2NXZFREdYeDBla0ZkeGFfaDJSOW5SM1hhNXBQaDlDYjVxYWlhNW55V256Zkp2andYdFh3R0JyY0tQODVadTRBWVZndDFYOG4xVGtJZERhWDlFM1VreG9rbFlRRndIQl9BNDdYOWdxLV9LYnhr?oc=5\" target=\"_blank\">Amazon’s AWS Launches Quick Office Apps to Challenge Microsoft 365</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PrimeXBT</font>",
-      "published": "2026-12-04T13:02:47+00:00",
-      "source": "PrimeXBT"
+      "title": "OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMThVYXNHdk44dXhHc1F0NHZ5SzJYd2FBN3BWSHJ3R1pXMjMySWlfbTQwaVRxc2l3QkFGUDJLamZ2Yk1zVlBFekl6SVRlbF9kc0lpWEdjQVBHUzhETUNMQm0waVdPSmlOLTh6MlhNZ2pmbFZBR0hpQnYtQUhVX2tiTzBtbEp0YkRuQjViX0Z2eGFpTzVwMFlOd010STAyeVRKVHhlWVNnZ0xpYTcxVDlxM3dha2tjbXp3SE9QRGhfTkdNNlJLQm9sOTh4dHdpQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPMThVYXNHdk44dXhHc1F0NHZ5SzJYd2FBN3BWSHJ3R1pXMjMySWlfbTQwaVRxc2l3QkFGUDJLamZ2Yk1zVlBFekl6SVRlbF9kc0lpWEdjQVBHUzhETUNMQm0waVdPSmlOLTh6MlhNZ2pmbFZBR0hpQnYtQUhVX2tiTzBtbEp0YkRuQjViX0Z2eGFpTzVwMFlOd010STAyeVRKVHhlWVNnZ0xpYTcxVDlxM3dha2tjbXp3SE9QRGhfTkdNNlJLQm9sOTh4dHdpQQ?oc=5\" target=\"_blank\">OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+      "published": "2026-09-29T07:00:00+00:00",
+      "source": "TechCrunch"
     }
   ],
   "stock": {
     "ticker": "MSFT",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-09",
-      "close": NaN
+      "date": "2026-12-10",
+      "close": 441.6000061035156
     },
     "history": [
-      {
-        "date": "2026-12-01",
-        "close": 475.4599914550781
-      },
       {
         "date": "2026-12-02",
         "close": 476.5400085449219
@@ -132,7 +128,11 @@
       },
       {
         "date": "2026-12-09",
-        "close": NaN
+        "close": 457.8900146484375
+      },
+      {
+        "date": "2026-12-10",
+        "close": 441.6000061035156
       }
     ],
     "name": "Microsoft Corporation"
