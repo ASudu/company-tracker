@@ -2,66 +2,73 @@
   "name": "Microsoft",
   "slug": "microsoft",
   "ticker": "MSFT",
-  "fetched_at": "2026-12-11T04:58:47.390528+00:00",
+  "fetched_at": "2026-12-12T04:46:37.817328+00:00",
   "news": [
     {
-      "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748) - Securelist",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBTOUJJZXlpaEp5WWgtMlh5UjdGdkZSZG9qODdEcmlYZHRfZkZmU2pBRFhyTXRwSU9RMzFub21jTWpSVlJrOWRPRFFGRm5jNkh2S2czZ0RwWF9ZMGl2akdWN25pZGVOQVItT2c?oc=5\" target=\"_blank\">Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Securelist</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSUt5QXdSbmN3ektJTGhqeUdsWUdyRGNmNVFXQi1GX2t2R3pHOU9hOGplNG1WZzJHWDVkNGJHaDhJT1puY1F5VVdJNVpMLTYwcGY3c0YyMGctVnowejJzMkg3cHpYaWdCX3lxQWJIYWlVRlBCY2c1WkZCcTNBcVNIS2lIdkljMEpHemtFSE9wZGxvR19VLURzaTNhWE85Xy1TZ3dSNGJqZkVWaEJ5Vm9lSjVLTzMtVDN4T1V2U2h6TmZGZw?oc=5\" target=\"_blank\">Microsoft releases emergency patch for new IIS zero-day exploited in attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5\" target=\"_blank\">Microsoft issues emergency fix for critical flaw under active attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li></ol>",
-      "published": "2026-12-10T14:00:31+00:00",
-      "source": "Securelist"
+      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’ - Variety",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5\" target=\"_blank\">Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Variety</font>",
+      "published": "2026-12-11T05:53:00+00:00",
+      "source": "Variety"
     },
     {
-      "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5\" target=\"_blank\">Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5\" target=\"_blank\">Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2ltTGpWWjRQeV8xSlhYaHNfbmJFbkdobHhNS3RlUkdzamRxU1VkUFBBR3lhOG5keDVyMk1SSWxKajgzdFRuZUM1MmxnV2hNalJWMVhUR1hzYTNoRTlYMHZqemhScUtEUWtfOFc2TGxaaWhnd3k5eWkyWlZrQ21YOE44SE0xY0dNZ1lZQnl4V3pvUW5sX0NiTFdrVzE5NGM?oc=5\" target=\"_blank\">‘Too much money on the line’: Inside Nvidia and Microsoft’s fight against open-weight AI rules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font></li></ol>",
-      "published": "2026-12-08T19:47:46+00:00",
-      "source": "Forbes"
+      "title": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5\" target=\"_blank\">Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+      "published": "2026-12-11T21:08:00+00:00",
+      "source": "Business Insider"
     },
     {
-      "title": "Personal Trainer’s Alleged Tip Fueled $2.7M Microsoft Insider Trading Case - Newsweek",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnB5LW1zYWxYVDNwS1lVVXMxenJQTUJpWHZQQ3BnaE5MN29PRktld2pfcDE3UlFYRGdVb0hGSkxXRmlMZHlfd3ZUaFQ1N0xESEYwN2M2cEktYnhPM3o0MGl1QUZNLVVMeU5sTU5ZSk1ELVowWlpjWEFJeXJfNmlJTXJ1QVNQMEtJTFJKSmU3OXhXQ25sREU0V29zeGRhcFZoVFdvRlBvTm1qZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZnB5LW1zYWxYVDNwS1lVVXMxenJQTUJpWHZQQ3BnaE5MN29PRktld2pfcDE3UlFYRGdVb0hGSkxXRmlMZHlfd3ZUaFQ1N0xESEYwN2M2cEktYnhPM3o0MGl1QUZNLVVMeU5sTU5ZSk1ELVowWlpjWEFJeXJfNmlJTXJ1QVNQMEtJTFJKSmU3OXhXQ25sREU0V29zeGRhcFZoVFdvRlBvTm1qZw?oc=5\" target=\"_blank\">Personal Trainer’s Alleged Tip Fueled $2.7M Microsoft Insider Trading Case</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsweek</font>",
-      "published": "2026-12-11T04:48:00+00:00",
-      "source": "Newsweek"
+      "title": "Microsoft Responds To Big Walk Dev's Call To Cancel Game Pass And Boycott Xbox: 'We Take Human Rights Seriously' - Kotaku",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcG81NXZKZWM4RXRreUNId0tzc2owYkFEci1BT2hlc01EWGk2ZUVqcjJmMWNaYi02MjRjNGFoWG1UQ0M4LXpENU44MnZnQkF3RENON2JOSzBlSFJzbVFva2VYdlo1bnRCUFdBeU5uMjJRVVVnWW41YUcxV3NrUTM3VkRxdUt2OFlDVDlaVW9IUThxVkxSUTFucXlMRWpNMllhbVl4b3NtSk1sZW5mZGZ1UU1wYUUwZ3YydEZuUzBra3dxN0E1TWxUcGhNUXpaSzN3RHhnRQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcG81NXZKZWM4RXRreUNId0tzc2owYkFEci1BT2hlc01EWGk2ZUVqcjJmMWNaYi02MjRjNGFoWG1UQ0M4LXpENU44MnZnQkF3RENON2JOSzBlSFJzbVFva2VYdlo1bnRCUFdBeU5uMjJRVVVnWW41YUcxV3NrUTM3VkRxdUt2OFlDVDlaVW9IUThxVkxSUTFucXlMRWpNMllhbVl4b3NtSk1sZW5mZGZ1UU1wYUUwZ3YydEZuUzBra3dxN0E1TWxUcGhNUXpaSzN3RHhnRQ?oc=5\" target=\"_blank\">Microsoft Responds To Big Walk Dev's Call To Cancel Game Pass And Boycott Xbox: 'We Take Human Rights Seriously'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kotaku</font>",
+      "published": "2026-12-11T07:11:17+00:00",
+      "source": "Kotaku"
     },
     {
-      "title": "Microsoft's new workplace reality: Give 1,000% or take a buyout - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNeE9HOGE4TXZ5RDdpNUlVZHloVEx1S1pnTFZ5XzMzdjlkcFBidlFYMUFYQWxWQUNEaVFzOFdHTncwSW9JNm5FWFZ5dG9paEwxT2ZoMk04MVdnTHA0dUtZY3pGNW9pdEROcU03RXF2NDFEU01XVkU0ZzRZMFpQRU5QeHRhcmFseFB2bUNZYUZuZ09weUxLNDVCanZBdFpRVzJvVjRJVWJ2TkdVaUxqb0xQYnFFcTlzOU0?oc=5\" target=\"_blank\">Microsoft's new workplace reality: Give 1,000% or take a buyout</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-09T12:49:44+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Microsoft finally addresses years of complaints about Windows Search - Ars Technica",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQNUlualZKV2MtTjM3UF8zRS16cFdxZXJteUNHLWphcGctMW1HY252Z0hpRHoxVFZsOUNpd2lZRXcwQ2o2R19PYVlfYVdWTGF5eXc1T0hUUjd5MlVsMXdIUVkxQnlucDJhck9vNV9BenR6RExJQWVEcDQ4MmNOT001SHRNTUFLUjZBX2lSRmRiSzBjQXNCSkpyblJsQkVsQ2RPdmVwdGEzS0dzUEFIcXc?oc=5\" target=\"_blank\">Microsoft finally addresses years of complaints about Windows Search</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ars Technica</font>",
-      "published": "2026-12-09T22:18:23+00:00",
-      "source": "Ars Technica"
-    },
-    {
-      "title": "Microsoft fixes printing issues triggered by security updates - BleepingComputer",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREo5dHpIMzZId2tYUEI2anVoRDRac1dpdkp2NnpBeHBUMlNJQVhvc2RTQ09wV1VyNERzWUNyNWFpd1VqTEdEX3VnT1NtVVpkZHlNaHhZTjJSWFJnRWlRc0FXdWxlS1gxRldIWlVSbzNPQjVlWV9jZGVmMUJYNDBlS2VfaGRCdFVCTlR3Nl9CZmZjS0hQN3RPeEp4VzRWa3U4YlAtc1BLcXBSREFiZjVhZF9iYmxUSk0zRThqc2R6QllwZ9IBxwFBVV95cUxQTEJQM3FhVkRaRGNJNVkzaWJOUWVyMmJVQXBoSzl1NnJ5dmREZFFSYnVJVWQ1R2dvNGRyOURUaDNucnYwd09Nb2VKUVQtZk91aWROXzBsOFlOVVJSQkVlajU1YlJHc2YwRGtJc3BsQVQ5TTJpYmlDUEozNzdpekdRbm9QVTZQdDBlWmRRWjVyMlkwOXNma01EMFoxbVBVZ0I0WFZQa1hfdFdPc2twN25aZlhQMVdIaEdDMTNpOGJiNDBIVkc5TmpN?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREo5dHpIMzZId2tYUEI2anVoRDRac1dpdkp2NnpBeHBUMlNJQVhvc2RTQ09wV1VyNERzWUNyNWFpd1VqTEdEX3VnT1NtVVpkZHlNaHhZTjJSWFJnRWlRc0FXdWxlS1gxRldIWlVSbzNPQjVlWV9jZGVmMUJYNDBlS2VfaGRCdFVCTlR3Nl9CZmZjS0hQN3RPeEp4VzRWa3U4YlAtc1BLcXBSREFiZjVhZF9iYmxUSk0zRThqc2R6QllwZ9IBxwFBVV95cUxQTEJQM3FhVkRaRGNJNVkzaWJOUWVyMmJVQXBoSzl1NnJ5dmREZFFSYnVJVWQ1R2dvNGRyOURUaDNucnYwd09Nb2VKUVQtZk91aWROXzBsOFlOVVJSQkVlajU1YlJHc2YwRGtJc3BsQVQ5TTJpYmlDUEozNzdpekdRbm9QVTZQdDBlWmRRWjVyMlkwOXNma01EMFoxbVBVZ0I0WFZQa1hfdFdPc2twN25aZlhQMVdIaEdDMTNpOGJiNDBIVkc5TmpN?oc=5\" target=\"_blank\">Microsoft fixes printing issues triggered by security updates</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font>",
-      "published": "2026-12-10T10:52:26+00:00",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Microsoft confirms Windows 11 version 26H2 is now being automatically installed on eligible PCs running version 24H2 and 25H2 - Windows Central",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcnFFZnRMMlZ1a1Y1a0FDaXhPQkEtZFZVbHk4d1Npa21KcWkxek84ZEF2Z1JsVk9VX08xdkVFX0RhSkRuLVpMU3dya0ZjWTNCOWJxZmlhU2FUa0pSdGh3UlpXYlVGWmYzNEFZU1I3Y0U1cXFIaGpPajdZM2dsbjBkT0gwOUh2bW9YbWpkeUJfNThsbkttZUFNOVhZRWxQZEs3Y29IeVM0bEFPOHIzMnUxSG5ZUVl5QVhPaTJnR2JqcjJidUs2QjdfY250OGxKSmxOVDBEWTg5TDZmODlyeVFCeTdNcFk5bXBDMmM0WkF5b3RydU9VRFU1aUZBZGxHa19ZenJ3RnlfSXM?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcnFFZnRMMlZ1a1Y1a0FDaXhPQkEtZFZVbHk4d1Npa21KcWkxek84ZEF2Z1JsVk9VX08xdkVFX0RhSkRuLVpMU3dya0ZjWTNCOWJxZmlhU2FUa0pSdGh3UlpXYlVGWmYzNEFZU1I3Y0U1cXFIaGpPajdZM2dsbjBkT0gwOUh2bW9YbWpkeUJfNThsbkttZUFNOVhZRWxQZEs3Y29IeVM0bEFPOHIzMnUxSG5ZUVl5QVhPaTJnR2JqcjJidUs2QjdfY250OGxKSmxOVDBEWTg5TDZmODlyeVFCeTdNcFk5bXBDMmM0WkF5b3RydU9VRFU1aUZBZGxHa19ZenJ3RnlfSXM?oc=5\" target=\"_blank\">Microsoft confirms Windows 11 version 26H2 is now being automatically installed on eligible PCs running version 24H2 and 25H2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Central</font>",
-      "published": "2026-12-10T12:39:10+00:00",
-      "source": "Windows Central"
-    },
-    {
-      "title": "Making the web a better place to discover and install apps - Windows Blog",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmQ3aWhOZDZUMU9kOEN4T2haSG5sNndEMGJxV2ppNTd3TUZzUndDakFScDNOU1lIODVNZWZLb2ZqV0RfZDBZYzlhSENrUzZIR0hhNlVsOGh4b0NxUnhsbGNvdnFGME5RaVVnWWNieERjU3Jkd0F1TmIxMGZaTWFZdEpYa09RU3VsMDQxc1ZWUEtRZDRlTERPWHNZY2ExUmk3a0NGaWdveW1wdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYmQ3aWhOZDZUMU9kOEN4T2haSG5sNndEMGJxV2ppNTd3TUZzUndDakFScDNOU1lIODVNZWZLb2ZqV0RfZDBZYzlhSENrUzZIR0hhNlVsOGh4b0NxUnhsbGNvdnFGME5RaVVnWWNieERjU3Jkd0F1TmIxMGZaTWFZdEpYa09RU3VsMDQxc1ZWUEtRZDRlTERPWHNZY2ExUmk3a0NGaWdveW1wdw?oc=5\" target=\"_blank\">Making the web a better place to discover and install apps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Blog</font>",
-      "published": "2026-12-10T19:56:18+00:00",
+      "title": "A new collection of Windows wallpapers, designed for you - Windows Blog",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmwwX1VIZ1h3ajU2ZjBOYWFJWS1NWndNc0lyNXZGYXEyRElKYkxyUWpaNGhiaUR2OG9NSGQ0RFJlR3drX1RaZXFxWmtMWUpCUmthSnRObnlWcFlyeW10SUtxYU1hbGlBcHdFU3VINlpYdXNVSnRhWXBHUno3SmpmUzA0d3B0bl9WMUt5VU96UFpMU2JNUTh1OGZXWExLMjMtb0RCN3NrbXNCRmtaNGJNNA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmwwX1VIZ1h3ajU2ZjBOYWFJWS1NWndNc0lyNXZGYXEyRElKYkxyUWpaNGhiaUR2OG9NSGQ0RFJlR3drX1RaZXFxWmtMWUpCUmthSnRObnlWcFlyeW10SUtxYU1hbGlBcHdFU3VINlpYdXNVSnRhWXBHUno3SmpmUzA0d3B0bl9WMUt5VU96UFpMU2JNUTh1OGZXWExLMjMtb0RCN3NrbXNCRmtaNGJNNA?oc=5\" target=\"_blank\">A new collection of Windows wallpapers, designed for you</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Blog</font>",
+      "published": "2026-12-11T17:36:19+00:00",
       "source": "Windows Blog"
+    },
+    {
+      "title": "This is Microsoft’s new Windows 11 wallpaper - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE9JVUVTVy1TNmRTb0Z4ZG95NGFtcVJuMU5idG85SFo2WTlESTlBVFZIemhsZ3VnNEFlTzc2ZUtHUnhNVGRJQklpckFSb05RUkFVWGhGTWxtVUtRZVQ4ZU5Fc2hKc3FqU3c4emN3UXNnLUg1cE96cjloUU1EbnE?oc=5\" target=\"_blank\">This is Microsoft’s new Windows 11 wallpaper</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
+      "published": "2026-12-11T18:10:38+00:00",
+      "source": "The Verge"
+    },
+    {
+      "title": "Microsoft New Windows 11 wallpapers - Thurrott.com",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR29WOWhJZVJVSXJPY0NmQjZWUjgwVU9MZnRiWTdjVjNjb3VzVDhRdEEyUnlrTmcwNy1OdVNYTFcwdWxoZXh5S1M4b3pZVFpyel8xRnZxYUtOQjBNZGw0NFpUbjBiZHI2eTFwaTlzTHBXbmtBLU1Fam4xUUJmZnM3aEVhSjJPLU9oNkhfeTcyYzFFTTk5ZWJrdmh1OEY0bXNpTWJUdFlqZ3JXM1VBVUNQeEZmZFN0bmprRVdVdWR3Rk5uRkNqQ2VJM3k3ZWJ6MXg5OHNyUlBBaDR4Z1lnZ0VCSUdBb1pnZHNlTl9wbHM3VHEteEVPWVlmaA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNR29WOWhJZVJVSXJPY0NmQjZWUjgwVU9MZnRiWTdjVjNjb3VzVDhRdEEyUnlrTmcwNy1OdVNYTFcwdWxoZXh5S1M4b3pZVFpyel8xRnZxYUtOQjBNZGw0NFpUbjBiZHI2eTFwaTlzTHBXbmtBLU1Fam4xUUJmZnM3aEVhSjJPLU9oNkhfeTcyYzFFTTk5ZWJrdmh1OEY0bXNpTWJUdFlqZ3JXM1VBVUNQeEZmZFN0bmprRVdVdWR3Rk5uRkNqQ2VJM3k3ZWJ6MXg5OHNyUlBBaDR4Z1lnZ0VCSUdBb1pnZHNlTl9wbHM3VHEteEVPWVlmaA?oc=5\" target=\"_blank\">Microsoft New Windows 11 wallpapers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Thurrott.com</font>",
+      "published": "2026-12-12T04:03:22+00:00",
+      "source": "Thurrott.com"
+    },
+    {
+      "title": "Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business - CNN",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5\" target=\"_blank\">Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font>",
+      "published": "2026-12-12T03:06:00+00:00",
+      "source": "CNN"
+    },
+    {
+      "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’ - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTZsdC1BSTM0elZWV0VrVzluZGVsaGR0SHp0MnA4T3JXOHFnX1lZalhBU0w1blY3elUxeXZrRFo4dlAwZWNBMDdYWkZNalVYclpEalROWkdhd2NIWGtpYzZRUnRNM09pY00wRUNsTldoSHY1UUwtM3VXdlNTZlZUODUyNWo2TWZKNGM4TmVycnhWZms?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTZsdC1BSTM0elZWV0VrVzluZGVsaGR0SHp0MnA4T3JXOHFnX1lZalhBU0w1blY3elUxeXZrRFo4dlAwZWNBMDdYWkZNalVYclpEalROWkdhd2NIWGtpYzZRUnRNM09pY00wRUNsTldoSHY1UUwtM3VXdlNTZlZUODUyNWo2TWZKNGM4TmVycnhWZms?oc=5\" target=\"_blank\">Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-11T12:15:00+00:00",
+      "source": "Yahoo Finance"
     }
   ],
   "product_launches": [
+    {
+      "title": "4 Anthropic Office Tools Beat Microsoft 365 [2026] - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0t5bGxIX2NKV2Q0ckN1cXU3US13N1l5RXhOUVRTQ2RiSFZHb0JxYnRuZ3BUYmlwcUdqQ1REQlJFcW9jalgwQkk3UUhDd2F4dmt6QXlQYzVvTjJSY2c1YWJTSTB1d2pqakI4Mno4R0I4VjZSdjBJRXEyV2pFa3U4SF9jWTE5RlFJbEc0NDdTZGVyVlViemllcg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ0t5bGxIX2NKV2Q0ckN1cXU3US13N1l5RXhOUVRTQ2RiSFZHb0JxYnRuZ3BUYmlwcUdqQ1REQlJFcW9jalgwQkk3UUhDd2F4dmt6QXlQYzVvTjJSY2c1YWJTSTB1d2pqakI4Mno4R0I4VjZSdjBJRXEyV2pFa3U4SF9jWTE5RlFJbEc0NDdTZGVyVlViemllcg?oc=5\" target=\"_blank\">4 Anthropic Office Tools Beat Microsoft 365 [2026]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "published": "2026-12-09T12:06:41+00:00",
+      "source": "shattered.io"
+    },
     {
       "title": "Microsoft Contact Center Intelligence now generally available: Transform customer interactions - Microsoft",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5",
@@ -77,11 +84,11 @@
       "source": "The Verge"
     },
     {
-      "title": "Introducing new Surface devices built for business and AI acceleration - Windows Blog",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc29kRjJrWWM4MTdxTDROYVV1Y3dvdVZndXAwejVGSFVLakpJbFluR0pYRlMzM2d4NWlQOE5QUkJMMWhLbkV4SEw0d01HN0F1c0xpUlN3YlRobnlIYlVNUWFkLUhiYUtORHhGSlRVdG8waHMwcV9EUUdLcG9sSTZsOGtDREJHY002bldiQzhrQnBYOEhNNGE5MjE4WXB0XzFXc1k5aHZRUGt1NXk3UEV2NTdhZWFieU0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQc29kRjJrWWM4MTdxTDROYVV1Y3dvdVZndXAwejVGSFVLakpJbFluR0pYRlMzM2d4NWlQOE5QUkJMMWhLbkV4SEw0d01HN0F1c0xpUlN3YlRobnlIYlVNUWFkLUhiYUtORHhGSlRVdG8waHMwcV9EUUdLcG9sSTZsOGtDREJHY002bldiQzhrQnBYOEhNNGE5MjE4WXB0XzFXc1k5aHZRUGt1NXk3UEV2NTdhZWFieU0?oc=5\" target=\"_blank\">Introducing new Surface devices built for business and AI acceleration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Blog</font>",
-      "published": "2026-05-19T07:00:00+00:00",
-      "source": "Windows Blog"
+      "title": "Microsoft Advertising Launches Product Explorer - Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczlkYm5PT2IzT3RiWVFfY0FET1l2V1FTSm92clFMaEl6YlJtVVA0NHJhYWE2YUNTaEFzQTJRNTJkdkpOUmdqSzdrR3ZtLXRMOFZHTlVkMDI0akdHak5ZYWUxRThXdVpsSVRFOVdCaG9uNWh2RzQ4VGotdjBIWHlBSGwxRWlCWGd6UlhLU0pRbkRZeTRrOEE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQczlkYm5PT2IzT3RiWVFfY0FET1l2V1FTSm92clFMaEl6YlJtVVA0NHJhYWE2YUNTaEFzQTJRNTJkdkpOUmdqSzdrR3ZtLXRMOFZHTlVkMDI0akdHak5ZYWUxRThXdVpsSVRFOVdCaG9uNWh2RzQ4VGotdjBIWHlBSGwxRWlCWGd6UlhLU0pRbkRZeTRrOEE?oc=5\" target=\"_blank\">Microsoft Advertising Launches Product Explorer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Search Engine Journal</font>",
+      "published": "2026-06-15T07:00:00+00:00",
+      "source": "Search Engine Journal"
     },
     {
       "title": "“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft - Yahoo Finance",
@@ -89,27 +96,16 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBaaERLNnd3eVJ3ODN5a2w4V0JDb1Q4MmJhbEJqaENlUnVZNmRxbkRpeldiZDZOZDkxdFBzUVJEUE5STG12Y3ozV0lYb3dOdXRfdFQ2NHM3ajZ5OW05bW5SMUw1eTVLZ2JTQ3BuZnh5Q3dGNldmd1E3VHRQZk5TVVM2aDFHdWxPOWdERUtwZnpiRVQ5M0ZJMjhMS1l2ZFRGVzZUTA?oc=5\" target=\"_blank\">“The New Clippy”: Benioff Uses Salesforce’s Biggest Product Launch in Years to Challenge Microsoft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
       "published": "2026-09-22T07:00:00+00:00",
       "source": "Yahoo Finance"
-    },
-    {
-      "title": "OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMThVYXNHdk44dXhHc1F0NHZ5SzJYd2FBN3BWSHJ3R1pXMjMySWlfbTQwaVRxc2l3QkFGUDJLamZ2Yk1zVlBFekl6SVRlbF9kc0lpWEdjQVBHUzhETUNMQm0waVdPSmlOLTh6MlhNZ2pmbFZBR0hpQnYtQUhVX2tiTzBtbEp0YkRuQjViX0Z2eGFpTzVwMFlOd010STAyeVRKVHhlWVNnZ0xpYTcxVDlxM3dha2tjbXp3SE9QRGhfTkdNNlJLQm9sOTh4dHdpQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPMThVYXNHdk44dXhHc1F0NHZ5SzJYd2FBN3BWSHJ3R1pXMjMySWlfbTQwaVRxc2l3QkFGUDJLamZ2Yk1zVlBFekl6SVRlbF9kc0lpWEdjQVBHUzhETUNMQm0waVdPSmlOLTh6MlhNZ2pmbFZBR0hpQnYtQUhVX2tiTzBtbEp0YkRuQjViX0Z2eGFpTzVwMFlOd010STAyeVRKVHhlWVNnZ0xpYTcxVDlxM3dha2tjbXp3SE9QRGhfTkdNNlJLQm9sOTh4dHdpQQ?oc=5\" target=\"_blank\">OpenAI takes on Microsoft with the launch of what feels a whole lot like ChatGPT's own office suite</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-      "published": "2026-09-29T07:00:00+00:00",
-      "source": "TechCrunch"
     }
   ],
   "stock": {
     "ticker": "MSFT",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-10",
-      "close": 441.6000061035156
+      "date": "2026-12-11",
+      "close": 439.9100036621094
     },
     "history": [
-      {
-        "date": "2026-12-02",
-        "close": 476.5400085449219
-      },
       {
         "date": "2026-12-03",
         "close": 467.1099853515625
@@ -133,6 +129,10 @@
       {
         "date": "2026-12-10",
         "close": 441.6000061035156
+      },
+      {
+        "date": "2026-12-11",
+        "close": 439.9100036621094
       }
     ],
     "name": "Microsoft Corporation"
