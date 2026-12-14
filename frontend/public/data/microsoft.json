@@ -2,72 +2,72 @@
   "name": "Microsoft",
   "slug": "microsoft",
   "ticker": "MSFT",
-  "fetched_at": "2026-12-13T03:32:07.709494+00:00",
+  "fetched_at": "2026-12-14T02:54:47.880947+00:00",
   "news": [
     {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5\" target=\"_blank\">Microsoft issues emergency fix for critical flaw under active attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li><li><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNUdlpmV3RBUVFpYUVkV1ZXTWlOaGt4ZG1QR3BGcXpVby1fejdfeVVoNXFXSndNV01rRjBPcnZ6OWJjc21zb0JJY0tYalUzVHlUakFoQ2hVMGpNdjBBd3lYVUloeS02Q0lBRnVhc1pVWW1FZWNwaS1DOWh4LWxMU3Nfaw?oc=5\" target=\"_blank\">Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE9pTUVIdDMteVNXbTFlZkNkV1VGUmNWRi1BdDJOUmVoWXhQdW9tdHk2TE1vdVUtMjg2MzVFbnp3Qmt6U3BjdHEtZHBIUmhBSDd0V1U0bThTd2NUdlpGWjZFSm55eVdmTE1hQ0ZsWEZ3?oc=5\" target=\"_blank\">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Unit 42</font></li></ol>",
-      "published": "2026-12-11T00:32:36+00:00",
-      "source": "Reuters"
-    },
-    {
-      "title": "'Safety needs to catch up': Microsoft president urges action on AI risks - PBS",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5\" target=\"_blank\">'Safety needs to catch up': Microsoft president urges action on AI risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PBS</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamZWZk5oaTQwTFhLTkdxVDdWcWQtWVpGZ21rYWh0NE9hY0RRc2hfOTV4UXZMYVJWYS0tM2l4aTNNWGdUb3pETXhDZ3JMRDJZU2NXdFNiekI5SzRQajhCS3djV01SVTllX0JDdjJnXzlCNkZidmcyNzdDWlN0cW10bHJzdzB0N3ZYR0NHbWx3Tnlrc29JX1VGOGVmU3A5d3ZZemxKcEhZYlJZMzjSAbABQVVfeXFMUGNjbHVCNHNsUzZadkZRcjBJVS1xT25HM0Y3bTU3TV9DQXctYlFJMjhJZ0pCdDc2cmZ0TExtMkhIZ3BHaE9nWnlKci1hWWhFejA2LWlKaVY0UTU2c08tdThROVM2N19hSC02V1VYd1hZb0UyanhhSUNIU3pkbFpPUWdfNlBOWUU1WFA3WFdNNVc2NjZ5c0FrTWIzLWJuZ2JVVzNVMXNURW1OUWtpQkNRdng?oc=5\" target=\"_blank\">Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNX0Z0Y3YyWHRVU1pDbXpZWnpsUm5fckY4WGFybjFDeHZDTUp3VnRvQkVsbndzWWZyZWY0VU5MYWVDaERiTmRzUzJ1SXI5Qk9EMlRaT0JTMzgxaGJ2cTJTaUhEWmY2S05DSjZ5c2lVWXk1cHVLRzJEeXBycTljWUttVmZ6b0hyd3NwSnlxNGl3ZUNNVmY5cjlESnZSWXFjRFZH?oc=5\" target=\"_blank\">Microsoft executive issues alarm on possible cyberattack in 60 days | CNN Business</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font></li></ol>",
-      "published": "2026-12-11T23:50:54+00:00",
-      "source": "PBS"
-    },
-    {
-      "title": "Xbox Responds to Big Walk Creator's Boycott Call During Game Awards - Variety",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5\" target=\"_blank\">Xbox Responds to Big Walk Creator's Boycott Call During Game Awards</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Variety</font>",
-      "published": "2026-12-11T05:53:00+00:00",
-      "source": "Variety"
-    },
-    {
-      "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’ - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTZsdC1BSTM0elZWV0VrVzluZGVsaGR0SHp0MnA4T3JXOHFnX1lZalhBU0w1blY3elUxeXZrRFo4dlAwZWNBMDdYWkZNalVYclpEalROWkdhd2NIWGtpYzZRUnRNM09pY00wRUNsTldoSHY1UUwtM3VXdlNTZlZUODUyNWo2TWZKNGM4TmVycnhWZms?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOMTZsdC1BSTM0elZWV0VrVzluZGVsaGR0SHp0MnA4T3JXOHFnX1lZalhBU0w1blY3elUxeXZrRFo4dlAwZWNBMDdYWkZNalVYclpEalROWkdhd2NIWGtpYzZRUnRNM09pY00wRUNsTldoSHY1UUwtM3VXdlNTZlZUODUyNWo2TWZKNGM4TmVycnhWZms?oc=5\" target=\"_blank\">Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-11T12:15:00+00:00",
+      "title": "Microsoft President Calls on Congress to Move Faster on AI Rules - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRKV2ZEN3g5cm04TE0xZHVSR3VBMGdsSFJxWlFybmJFTW5rYjlENlhhSXNCVTB6ck5aYzlJRzc3SnZuMzJpaWtLMEVCdW5ua3RzUG9YZjBXWGhUS0Mtb29QSzVjYVRYbl9HRE0wdnVDRVRwV2EtUm9HeG1jRnNqb2VnNlY2YVZESndJdURVVXYwZUJYSmFyamFnOVQ2ZmQ5bDZielV3?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRKV2ZEN3g5cm04TE0xZHVSR3VBMGdsSFJxWlFybmJFTW5rYjlENlhhSXNCVTB6ck5aYzlJRzc3SnZuMzJpaWtLMEVCdW5ua3RzUG9YZjBXWGhUS0Mtb29QSzVjYVRYbl9HRE0wdnVDRVRwV2EtUm9HeG1jRnNqb2VnNlY2YVZESndJdURVVXYwZUJYSmFyamFnOVQ2ZmQ5bDZielV3?oc=5\" target=\"_blank\">Microsoft President Calls on Congress to Move Faster on AI Rules</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmZYUW5OeU5UWFczTG1vTW95dGg0NUN6dU9PdC1ucUVKS0puZWJLNno2b29DeFF0NjFhU1VZM3BPTXQwc3JHSGh2TDBfY09YdXRLVFBidUJ1T3NJQ1JMVGZ3OWNEWTJVWmdZYWxQVGRWaV9hU3pqeG5kYldtRnAtYjVHM1R6dWZRa3VKZWc1dUJIWllZZkdYNXVTdWRWb1ZFbC1KT3k5QVo3RGVLX1M5OWFXTVVZaEVONEVYXw?oc=5\" target=\"_blank\">As AI changes jobs, Microsoft sees a cautionary tale in a legendary tech industry flameout</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GeekWire</font></li><li><a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBxME5jWUVFR2lKSURvSGZLNllmTnh6YmxTbUdpR3ZHeko2N0gtbWZYVzBWcHZwUlNkdkFBajRkeVJqODhLd09nTlBLUWZyQW5YblBjRmpab3NqWjVVS2tpWk1xaHV4cFZZUUtfTHIzcUlnSTE5c2NDeUZtX29keTDSAYQBQVVfeXFMUHkzd0FOemcwczRQRDljd2JQOTNXSW9iRVFCR09TMWw0TFdvb2hoTUg2cVhzWm5VblV1cmgyd3pQdndQOHNqeFlZb1dITEU3M1FvWExlQ185WTRsQ1pBcUZ1OGRkNFNFbVE2bXlMZFQ3ay1OMXVNVGx6elZZWVpkYllMNDFB?oc=5\" target=\"_blank\">What is neuralese? Why Microsoft is worried about how AI agents communicate</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li></ol>",
+      "published": "2026-12-13T18:25:35+00:00",
       "source": "Yahoo Finance"
     },
     {
-      "title": "Tech Moves: Impinj names CCO; Microsoft leader returns; Unify taps new CEO after SeekOut departure - GeekWire",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1FnT0psOXN2WFB4cWQ3U2ZtR3RKdndISzlXYUlXR3d2cVVKS1NJaFFxb01Ha0wwakdUS2cwbG1CbFhqbEhUTDd6eUNGSTVWMGJkbjBxYUR1RDlxME1MRW1rZE1LREQ0OXpqd1l0QXVDQ01FcDdLWVhxd2Uxa1NSTE1STmYtOVNOVk1xRGhYUDNFaFMzWEJiQlVuSmRvcnp6dGdIQ3pNcWkxYi1pSFBvd0FrZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ1FnT0psOXN2WFB4cWQ3U2ZtR3RKdndISzlXYUlXR3d2cVVKS1NJaFFxb01Ha0wwakdUS2cwbG1CbFhqbEhUTDd6eUNGSTVWMGJkbjBxYUR1RDlxME1MRW1rZE1LREQ0OXpqd1l0QXVDQ01FcDdLWVhxd2Uxa1NSTE1STmYtOVNOVk1xRGhYUDNFaFMzWEJiQlVuSmRvcnp6dGdIQ3pNcWkxYi1pSFBvd0FrZw?oc=5\" target=\"_blank\">Tech Moves: Impinj names CCO; Microsoft leader returns; Unify taps new CEO after SeekOut departure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GeekWire</font>",
-      "published": "2026-12-12T05:17:10+00:00",
-      "source": "GeekWire"
+      "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmtNd2ZLR0lIODNudnlabmZWSmo5akkxaklfa1pEbU9zaDd4TUhwUVRiN2lGZ0NMOGtrS1loeFB5b3c1azgyeE5HdW9iYXNVekU5TldPaGU3ZVRDQUVGMjgyZmczMTZkS0xaUU1fV1NmNHRFN0JQTDZqV3AyeWFfQnduaDJyNkZDM2VKV1NNa2V3b2xZejgyRThJU0s2aHBDNG05M2pVRlUzWGNO?oc=5\" target=\"_blank\">Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQd0RZZkVmV2k1TUdvVEJDc1JuN2dmZ2plSjlJWDAwNVR2TlhaY2g5bHJ3TjFyemY3X192TUVyN2hOVkt4UjJFWnR4Nkl3aU53eHlDZWtrOFUtelF4OHJCcEtGYmYydmUtQ3FGWkhHZFhCeEZLTGowVVhjaE9aejlVZHlTMk1LbW5HZWJDNEh0SUFEZ21ScDZmQ0FoYw?oc=5\" target=\"_blank\">Microsoft Azure outage disrupts cloud services across six continents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Beinsure</font></li><li><a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPRjI3U0xkSndRY2tCVDUwaHFHWnJZTlJsRXlqMExuNXVsSVRKSmgzamk3bV9XdGJENnZrNkNBR1dKcWNiTGhDQ0x3akYtVkVBRVpiZEwzYm1YLWdnMEJLTEdYa3lsaG1qS3NqLVFaZ0JQMlhhalU5X1NsUmh4UTZOY29HZHZsSlpGOEVQQ1RwZXJKSDNIQTZYLWY1UlFIc2c2a015M2VIQ2E2bG1OMlVKTU1R?oc=5\" target=\"_blank\">India’s IndiGo Cancels Flights Amid Microsoft Services Outage</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font></li></ol>",
+      "published": "2026-12-14T02:31:00+00:00",
+      "source": "WSJ"
     },
     {
-      "title": "Microsoft 365's weekend outage is resolved now - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmpMZnNYTGE4Z3BmeUVudVp5Z0pZMmdoTURRNEpORExsdldzYVhQWTBtdWF0ekgya1YxM28ybHI3ekpwS0o3UTJjMjU2RWFod0xyVFNPQlRhWXcxY01NLTMtSUJKUzAyTFNJNUVTX0Y4M1pqV0Q3NXBjdGxfUWVwZUZPcw?oc=5\" target=\"_blank\">Microsoft 365's weekend outage is resolved now</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-      "published": "2026-12-12T18:58:50+00:00",
-      "source": "Mashable"
+      "title": "Microsoft Finds Second IIS Vulnerability Affecting 2,724 Organizations - THE ELEC, Korea Electronics Industry Media",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PLTFjRVRTYzlMTjBrTW5IQTQ4VnVjd3FscEtHUDRTZ2k2aFU5RWZkUHpzVkNpNkdVYXRGelNucHdGY1Vod1JUREVEY3k2NlBYUnYxUFhic2Y2REh3bk8zZ1FQVnE5RUk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PLTFjRVRTYzlMTjBrTW5IQTQ4VnVjd3FscEtHUDRTZ2k2aFU5RWZkUHpzVkNpNkdVYXRGelNucHdGY1Vod1JUREVEY3k2NlBYUnYxUFhic2Y2REh3bk8zZ1FQVnE5RUk?oc=5\" target=\"_blank\">Microsoft Finds Second IIS Vulnerability Affecting 2,724 Organizations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">THE ELEC, Korea Electronics Industry Media</font>",
+      "published": "2026-12-14T01:10:21+00:00",
+      "source": "THE ELEC, Korea Electronics Industry Media"
     },
     {
-      "title": "Microsoft 365 outage hits desktop clients, company says - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnVoUVRveXlwNWY2YUhDekg0X1I5S2QwVkFCdEJhakhKRUoyLWFZMzMxREZFRl9kajBtdUFCUzg3T0pmdHBHaEludVZzRDBpOFFSY3lJSnBIQ2NOV3V6cmVqX0FhMlJpMVVCeENKNTZIdTN5RVhpdS1RTGtIdDdISmJFcXBidw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPYnVoUVRveXlwNWY2YUhDekg0X1I5S2QwVkFCdEJhakhKRUoyLWFZMzMxREZFRl9kajBtdUFCUzg3T0pmdHBHaEludVZzRDBpOFFSY3lJSnBIQ2NOV3V6cmVqX0FhMlJpMVVCeENKNTZIdTN5RVhpdS1RTGtIdDdISmJFcXBidw?oc=5\" target=\"_blank\">Microsoft 365 outage hits desktop clients, company says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "published": "2026-12-12T17:01:42+00:00",
-      "source": "Seeking Alpha"
+      "title": "Microsoft To Do is shutting down in 2027. I tried 3 free replacements and stuck with one - Windows Central",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaVFGRi1JZThHbnNDcG9YazVBVnBZS1pMOGRBekEwV0NSZzRnM1A1bEtMVHRfVFhBS0dZVnIyMmlSWlc5U0VudmRwcGlYVmdaU0dJdzFHcjRtaGo3MExwWkthRDk5TGxrVlpTTnZIRTl3YjRTV0cxajRVNVlqQzdNQk5PbEhMb25zT3VobUh3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPaVFGRi1JZThHbnNDcG9YazVBVnBZS1pMOGRBekEwV0NSZzRnM1A1bEtMVHRfVFhBS0dZVnIyMmlSWlc5U0VudmRwcGlYVmdaU0dJdzFHcjRtaGo3MExwWkthRDk5TGxrVlpTTnZIRTl3YjRTV0cxajRVNVlqQzdNQk5PbEhMb25zT3VobUh3?oc=5\" target=\"_blank\">Microsoft To Do is shutting down in 2027. I tried 3 free replacements and stuck with one</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Windows Central</font>",
+      "published": "2026-12-13T14:00:00+00:00",
+      "source": "Windows Central"
     },
     {
-      "title": "Users report Microsoft 365 desktop sign-in issues - Breakingthenews.net",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNczZteF9xY0k0Xzd1bTQ4WmVNTEpaMXAyY2N1LVNfWDBUMk4wWklzS3VQdGFCNjFaN3I1RmF5V3E2TGFxWEE2UWRuZ2VEWGRQbVlnV0ZNZVdnLWMzN3dPM2tPTlR2eHFTVlptVFIzMTRLbnhhQUQ3RFE3cEdNOTBLYV9xelFKT0gzdnRSQWtnNlkzUU5tYThpM253?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNczZteF9xY0k0Xzd1bTQ4WmVNTEpaMXAyY2N1LVNfWDBUMk4wWklzS3VQdGFCNjFaN3I1RmF5V3E2TGFxWEE2UWRuZ2VEWGRQbVlnV0ZNZVdnLWMzN3dPM2tPTlR2eHFTVlptVFIzMTRLbnhhQUQ3RFE3cEdNOTBLYV9xelFKT0gzdnRSQWtnNlkzUU5tYThpM253?oc=5\" target=\"_blank\">Users report Microsoft 365 desktop sign-in issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Breakingthenews.net</font>",
-      "published": "2026-12-12T15:25:00+00:00",
-      "source": "Breakingthenews.net"
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNUdlpmV3RBUVFpYUVkV1ZXTWlOaGt4ZG1QR3BGcXpVby1fejdfeVVoNXFXSndNV01rRjBPcnZ6OWJjc21zb0JJY0tYalUzVHlUakFoQ2hVMGpNdjBBd3lYVUloeS02Q0lBRnVhc1pVWW1FZWNwaS1DOWh4LWxMU3Nfaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNYzNUdlpmV3RBUVFpYUVkV1ZXTWlOaGt4ZG1QR3BGcXpVby1fejdfeVVoNXFXSndNV01rRjBPcnZ6OWJjc21zb0JJY0tYalUzVHlUakFoQ2hVMGpNdjBBd3lYVUloeS02Q0lBRnVhc1pVWW1FZWNwaS1DOWh4LWxMU3Nfaw?oc=5\" target=\"_blank\">Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>",
+      "published": "2026-12-12T09:44:00+00:00",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOeGtGN2lpcHhRQ0N2ZEl3MzYzbXNsQnJRLVJrRVRtQ1hoUmJZYzVNVEdLSUxMY3VCNjhvWWhvUTYwa29XQXJuWWxnZ0ZSN3dLWUNFMTFTaGFjZXpsTV80UGUwUk5WOHdIQS15ZjA5QVRmSUtoSDF0NVhMUkZ1NmZMQklTenhMbUVYVDRKdHpWckR5SER0MXVWSy02TEdiTVJXOFNoVGNCUFE4WlpGcUJuSk43SVl2QkRzaldyQ3RTUEF1MXNkcVVhSi1BOUhTOHhKNUtCd0FmcE1yNGtESnlrWHY5NXd5RlNfN0hqUlNaWHgxZ2xTSHMtcUkySWhoTFNqS0YtVDZwYmFIVmhkSk01aE1xZUNLWHFHb2pYbHZqSGVaLTQ3RGhiVE1GQ2VuUGYwaUp0Q1M4NmJpLUV1anRUYjUyTHZBWmxrN2dN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywJBVV95cUxOeGtGN2lpcHhRQ0N2ZEl3MzYzbXNsQnJRLVJrRVRtQ1hoUmJZYzVNVEdLSUxMY3VCNjhvWWhvUTYwa29XQXJuWWxnZ0ZSN3dLWUNFMTFTaGFjZXpsTV80UGUwUk5WOHdIQS15ZjA5QVRmSUtoSDF0NVhMUkZ1NmZMQklTenhMbUVYVDRKdHpWckR5SER0MXVWSy02TEdiTVJXOFNoVGNCUFE4WlpGcUJuSk43SVl2QkRzaldyQ3RTUEF1MXNkcVVhSi1BOUhTOHhKNUtCd0FmcE1yNGtESnlrWHY5NXd5RlNfN0hqUlNaWHgxZ2xTSHMtcUkySWhoTFNqS0YtVDZwYmFIVmhkSk01aE1xZUNLWHFHb2pYbHZqSGVaLTQ3RGhiVE1GQ2VuUGYwaUp0Q1M4NmJpLUV1anRUYjUyTHZBWmxrN2dN?oc=5\" target=\"_blank\">Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
+      "published": "2026-12-13T22:23:00+00:00",
+      "source": "24/7 Wall St."
+    },
+    {
+      "title": "Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader — late 1980s word processor for Windows runs in any WebGPU-capable browser - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNWg3NWRSY2JzWEVMTTk5REFuckszWGZ2MFd6UFRvOXBfV3lRTVpnVWxsYUV5S19ZQlk0X1N2T0xMaGM5OWtLMnpRWWxxeC1CRlU5NnY1WkNaTEU4eG1nZkR1ejFiRU5TdGhFVlREckZ2d2xlUXkxQnhEd2k4cjJOSEZ0ZlAyeU1iUnJ2a1otc0pBb2t0Mjk0dnl2REI1X1BCcUNySkRkbk1GY2NpbXUzblZldU1kYVdfTUNNY1FiLVc5MVViZ2lUVjhFVTZLa2pubHd3dWwzZjJfWUlIem5SLUFIOEljRVU2Znh5S3J1YTdmdUdjZnVzNUwtcTNMMW0xYXZVWlotZzdQeEVKSnppaWtFWjFrUDMxYjNUT2NvbHd5cy1wenNyNzNBSnVza1QwQ0R3OVU3MV81OEJ5c0xn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwJBVV95cUxNNWg3NWRSY2JzWEVMTTk5REFuckszWGZ2MFd6UFRvOXBfV3lRTVpnVWxsYUV5S19ZQlk0X1N2T0xMaGM5OWtLMnpRWWxxeC1CRlU5NnY1WkNaTEU4eG1nZkR1ejFiRU5TdGhFVlREckZ2d2xlUXkxQnhEd2k4cjJOSEZ0ZlAyeU1iUnJ2a1otc0pBb2t0Mjk0dnl2REI1X1BCcUNySkRkbk1GY2NpbXUzblZldU1kYVdfTUNNY1FiLVc5MVViZ2lUVjhFVTZLa2pubHd3dWwzZjJfWUlIem5SLUFIOEljRVU2Znh5S3J1YTdmdUdjZnVzNUwtcTNMMW0xYXZVWlotZzdQeEVKSnppaWtFWjFrUDMxYjNUT2NvbHd5cy1wenNyNzNBSnVza1QwQ0R3OVU3MV81OEJ5c0xn?oc=5\" target=\"_blank\">Intrepid developer releases version of Microsoft Word 1.0 running entirely on a GPU shader — late 1980s word processor for Windows runs in any WebGPU-capable browser</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
+      "published": "2026-12-13T11:35:00+00:00",
+      "source": "Tom's Hardware"
+    },
+    {
+      "title": "Microsoft issues emergency fix for critical flaw under active attack - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5\" target=\"_blank\">Microsoft issues emergency fix for critical flaw under active attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-11T00:32:36+00:00",
+      "source": "Reuters"
     }
   ],
   "product_launches": [
     {
-      "title": "Introducing the new Copilot with Home, Code and Autopilot - The Official Microsoft Blog",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnBldHlfWlM4TjV6Y2NWTlNMUjFzQ0ZUa2M5MTkwX2pkaHNhbXc0TDJJbUs4bmxHZ3RSXzQ3SlFXd3VuemZFaWJFekFneHRNUDBNb2ZyTmgxVWFqR1BySzZRelo1ZjdTWXhuYjlGc1dOQm9JNTJMWHNlSHY0Z2FxS3hhMnp1OGVqWFdMTGlFYXZoZV9mc29ySDhGdUlZOW1RM3Rv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQdnBldHlfWlM4TjV6Y2NWTlNMUjFzQ0ZUa2M5MTkwX2pkaHNhbXc0TDJJbUs4bmxHZ3RSXzQ3SlFXd3VuemZFaWJFekFneHRNUDBNb2ZyTmgxVWFqR1BySzZRelo1ZjdTWXhuYjlGc1dOQm9JNTJMWHNlSHY0Z2FxS3hhMnp1OGVqWFdMTGlFYXZoZV9mc29ySDhGdUlZOW1RM3Rv?oc=5\" target=\"_blank\">Introducing the new Copilot with Home, Code and Autopilot</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Official Microsoft Blog</font>",
-      "published": "2026-09-25T07:00:00+00:00",
-      "source": "The Official Microsoft Blog"
+      "title": "Microsoft Contact Center Intelligence now generally available: Transform customer interactions - Microsoft",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmlmR1QwZzhzNkZfaWZwYWJQMTQ1QXVrZ2xhN0Iya2NsemxpeG1jdlBQRzNMMmJNTFoyTW5oTUZzWHlZa1dEM3ZyUkh2ME12eXZqQ3dMRTZNQWRzTXlYSy0tSUcwOGtmcUI4dHctMnJ5QkhkYWJKVGxtMnhwejlZTG9reWxKRUtTbkpRc2tWS2NDZ21EZHlvNGx2LWQ2M2d6ODZoOE1wRWlBZ19RTWhROGxRV0lWZzlqdG11dlVDQlk5TmZxXzNMMkJJcmVsOTYwd3VtV3BrcjdoLWIxeHhvbTdiLU9IVjQ3YUtPc0VWZlZ4N005YnIxMkNBNzVFRVdf?oc=5\" target=\"_blank\">Microsoft Contact Center Intelligence now generally available: Transform customer interactions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft</font>",
+      "published": "2026-11-18T08:00:00+00:00",
+      "source": "Microsoft"
     },
     {
       "title": "Amazon launches AI office apps to challenge Microsoft and Google - The Verge",
