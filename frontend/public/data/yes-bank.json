@@ -2,7 +2,7 @@
   "name": "Yes Bank",
   "slug": "yes-bank",
   "ticker": "YESBANK.NS",
-  "fetched_at": "2026-12-16T05:24:12.771870+00:00",
+  "fetched_at": "2026-12-16T20:35:38.900317+00:00",
   "news": [
     {
       "title": "Media Biz Fails to Halt Yes Bank's $52.5M Share Deal Claim - Law360",
@@ -103,7 +103,7 @@
     "currency": "INR",
     "latest": {
       "date": "2026-12-16",
-      "close": 17.809999465942383
+      "close": NaN
     },
     "history": [
       {
@@ -132,7 +132,7 @@
       },
       {
         "date": "2026-12-16",
-        "close": 17.809999465942383
+        "close": NaN
       }
     ],
     "name": "YES BANK LIMITED"
