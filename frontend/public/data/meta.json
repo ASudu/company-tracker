@@ -2,22 +2,8 @@
   "name": "Meta",
   "slug": "meta",
   "ticker": "META",
-  "fetched_at": "2026-12-16T20:35:10.484283+00:00",
+  "fetched_at": "2026-12-17T17:26:50.511486+00:00",
   "news": [
-    {
-      "title": "Meta launches changes for teens in US following $18bn settlement - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KanlVdUdESnhtWHNMOFpoZURWc0NtclR4VjNBT0dHc2hxVjk0WDJ2UXEyX3FLS3Q2NW1XTTNrWFprTFo4ZlhZampCc0tKd3Y0bFg1U3hLVVJadzg?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KanlVdUdESnhtWHNMOFpoZURWc0NtclR4VjNBT0dHc2hxVjk0WDJ2UXEyX3FLS3Q2NW1XTTNrWFprTFo4ZlhZampCc0tKd3Y0bFg1U3hLVVJadzg?oc=5\" target=\"_blank\">Meta launches changes for teens in US following $18bn settlement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQY0hhNndJWWNGZmUxdU9EYnYwaUNMMU1OY2pteERXcGtUQkhBMk5YaHFDN21uV3dlQ1RLZTRqRHluUjFyd3NQeUlseUxuaXI5a2c4UlBDS2tEUXJOZzQ2d2dlTTh4cEJSZWtjMXVLTE1oQVRUSkhTV1p2ZEgtMnFxQzFRMA?oc=5\" target=\"_blank\">Meta is making it harder for teens to endlessly scroll on Instagram</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDY3ek1NbmpaNEd2SmhGNnMzZGd6LW02UmNtMlR2U3ZLcmV6dlY2NmZRdi1zczZRbFRjSkx3ZXQwSmlVM3JCWHhqbUxfRmh0cGxldFJpRjhzZTJVdVNWTkFVR1hjZHY0eENmQ3AxM2RLVUJlVi12al93cmR2eHdhcXpZSUozUmtFWmNWVG4td2hGM2ZQckVhR1hrSDhheE9DUFdCWTRtMA?oc=5\" target=\"_blank\">Meta rolls out child safety changes after $17B settlement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font></li></ol>",
-      "published": "2026-12-16T13:31:55+00:00",
-      "source": "BBC"
-    },
-    {
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start - WIRED",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblllNmFQMXItZ0lYXzU2bjBZbmRHX0lLOXMwZUFETlN0Smt6bmhxV3pWSWdBTkZ3TUFaQUFYLW81Rk95a09fSGZfcHRMczJBSkNWOHlxY3RJeFN4dDBvZ0c3Y3NnNUFGZ2JmMi1ySkQ5NDlQdFRseUVuOXBwZkdSRnlCd0xRVGY1WmVj?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblllNmFQMXItZ0lYXzU2bjBZbmRHX0lLOXMwZUFETlN0Smt6bmhxV3pWSWdBTkZ3TUFaQUFYLW81Rk95a09fSGZfcHRMczJBSkNWOHlxY3RJeFN4dDBvZ0c3Y3NnNUFGZ2JmMi1ySkQ5NDlQdFRseUVuOXBwZkdSRnlCd0xRVGY1WmVj?oc=5\" target=\"_blank\">Meta’s Big Data Center Push Is Off to a Rocky Start</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
-      "published": "2026-12-16T11:45:00+00:00",
-      "source": "WIRED"
-    },
     {
       "title": "Meta planned to scan and destroy books to train AI systems, documents show - The Guardian",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEhpZC1uWm14R2szQVBEMFc2akRadlNTV0NlZURKdGpSWkYyNFFKQTMtTFREb05tb1lXa3Byb3VBLThZaWdMZkJGbzhTZUl3bERuVl9YMV9PVkt1WVZ4Q2diTTZfSVVJUWFodjJwSTF6NHNfTmJteVlPQU9DNzdQRzNrWHVxWjhQTkFyZFpMNFRxQVpwUFRzOUV0SVFQSlBlajZvQmVkV3R5Z1o0RkhEeUVVNFM5c2hkSnRLLXBEWWUzQQ?oc=5",
@@ -26,18 +12,32 @@
       "source": "The Guardian"
     },
     {
-      "title": "‘Project Vellum’: Inside Meta’s effort to train AI on millions of books — without paying the authors - Politico",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTElyTFRiMmhuMzVrVlFtcjV0RFdWZk5PRE93NFVweTU4cGhfUUdFc3FKWUJmZ2dJa1hqWnk1TVlRMTNqcTZrdC1lWnUwMDBvOThjZlF1MmVvdHA0bXJqczdyUENfNzUxaHpHOFdfY2FlY2dxbC1BMENZVDhMTjU4M3RnWllhUGxTWEZnay1XVUlac2xoMXlsZmdXM1h4a2lJNTBpU3NHMGN2ZkIybUdzQ3Y1b2RzRjJIRV9ZaElMV2xRT0RHUFZwaFVmd08?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNTElyTFRiMmhuMzVrVlFtcjV0RFdWZk5PRE93NFVweTU4cGhfUUdFc3FKWUJmZ2dJa1hqWnk1TVlRMTNqcTZrdC1lWnUwMDBvOThjZlF1MmVvdHA0bXJqczdyUENfNzUxaHpHOFdfY2FlY2dxbC1BMENZVDhMTjU4M3RnWllhUGxTWEZnay1XVUlac2xoMXlsZmdXM1h4a2lJNTBpU3NHMGN2ZkIybUdzQ3Y1b2RzRjJIRV9ZaElMV2xRT0RHUFZwaFVmd08?oc=5\" target=\"_blank\">‘Project Vellum’: Inside Meta’s effort to train AI on millions of books — without paying the authors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font>",
-      "published": "2026-12-14T10:00:00+00:00",
-      "source": "Politico"
+      "title": "Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 - VentureBeat",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5\" target=\"_blank\">Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VentureBeat</font>",
+      "published": "2026-12-17T02:57:50+00:00",
+      "source": "VentureBeat"
     },
     {
-      "title": "This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI - 404 Media",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON1NTTHhuTUpQV2ZtNmIwVkhhYy1JNl91S2EzNUhFZGhyY2d0WXk1TkhRaTNzSFVIVXc4d2RDVGZOWVp3MThsSjd5X05Lc0R4THItblVNWV9WSG4zamF5cHczU09YS2duUGI0TUQ3NjVJZEM2M1o1b2w5S2FvZC1melpCX25BemNqX2lRT2lmdHVBLTNCSHMyTVA3cFo0anc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxON1NTTHhuTUpQV2ZtNmIwVkhhYy1JNl91S2EzNUhFZGhyY2d0WXk1TkhRaTNzSFVIVXc4d2RDVGZOWVp3MThsSjd5X05Lc0R4THItblVNWV9WSG4zamF5cHczU09YS2duUGI0TUQ3NjVJZEM2M1o1b2w5S2FvZC1melpCX25BemNqX2lRT2lmdHVBLTNCSHMyTVA3cFo0anc?oc=5\" target=\"_blank\">This Is How Meta Planned to Buy and Destroy Millions of Books to Train AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">404 Media</font>",
-      "published": "2026-12-14T22:08:23+00:00",
-      "source": "404 Media"
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGJCSms5ZEJJMjZqSVJPVmM1YkdhT29yZFhIaEMtWmxYbHRaZDYtRWJLUUM4YWdDMEN6VDBmdzUwVnJoYUlWZk1KQ1FTZzZzckg0YjItWGZSb0I4N1RiQm1vS2o3OWM5cGZSbXJ0WDNuX2t3TE9aRmNxb3pZaXZtWDd4WV9jejRDaGJUcktQNTBHSjN5NVdaS1FCQnRZcmV1QnZwTFYxOTQ?oc=5\" target=\"_blank\">Meta’s Muse can now make images and videos, so brace for holiday AI slop</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+      "published": "2026-12-17T01:09:22+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFp3eEhwUUE0eERxV1JIX1dLVXIzNVdqbm12blowcG1RRVdIWDZ1M2hmZ3NhTWhKSHREMmdXUUJNbC1BUEJRVF8wYWxwNDM3N2twa1oweVYxRFctekpvSzRBYk5FSFhxVUxEc2NNbGdScUlFdmk2VVRPMFk2eUUwdG4tam9YcGZkTkE?oc=5\" target=\"_blank\">Meta’s $300 Muse Charm Is a Fun and Mostly Useless A.I. Device</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The New York Times</font>",
+      "published": "2026-12-17T15:06:14+00:00",
+      "source": "The New York Times"
+    },
+    {
+      "title": "UK Orders WhatsApp to Let Rival AI Agents In. That’s a Dent in Meta’s Muse Strategy - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEVENDM4OEp4bS1YeHFER2RyUTVWV0hPQ0R2RUVFMlh4SDdmS2xfc19iT3NqN3pyczBDTlg2Q05uZ3RZak4wTXVWNUItY3gydGFRZTlHVV9LTXNfOTQ5NFo3aGI1WmpwUlkzbm90aV9Yb1EwaWVVT2lXQzFOWWlMOXFUTHIyLUNpWXVwWThDRWNZYnBTeDJR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQTEVENDM4OEp4bS1YeHFER2RyUTVWV0hPQ0R2RUVFMlh4SDdmS2xfc19iT3NqN3pyczBDTlg2Q05uZ3RZak4wTXVWNUItY3gydGFRZTlHVV9LTXNfOTQ5NFo3aGI1WmpwUlkzbm90aV9Yb1EwaWVVT2lXQzFOWWlMOXFUTHIyLUNpWXVwWThDRWNZYnBTeDJR?oc=5\" target=\"_blank\">UK Orders WhatsApp to Let Rival AI Agents In. That’s a Dent in Meta’s Muse Strategy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-17T14:53:29+00:00",
+      "source": "Yahoo Finance"
     },
     {
       "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks - NPR",
@@ -47,18 +47,18 @@
       "source": "NPR"
     },
     {
-      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNREtjN2pGX3lSX0pwb0JscjRGc3Z0NmZlbDA4b01tR29WSEJ0VWF6N1R1S1JkVE40OUg2SnMxVjVfeTdyelRMQUdTNXo0TDROaTVpSGdRU19PeTdjM3AxQkdqUHd5cjd0SlpIZkxoVm1keEZkS0N3NWQzenBtdFZuUnNaMkgxdUNFc2I4a3VodzJMSTcwRmdabnNLR2FjMTZKZlh5TUpmci1Jd1VBU3FKODFQQ3ZHYURLUGVLVkJfU1BjS1BaSl9EcjVB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNREtjN2pGX3lSX0pwb0JscjRGc3Z0NmZlbDA4b01tR29WSEJ0VWF6N1R1S1JkVE40OUg2SnMxVjVfeTdyelRMQUdTNXo0TDROaTVpSGdRU19PeTdjM3AxQkdqUHd5cjd0SlpIZkxoVm1keEZkS0N3NWQzenBtdFZuUnNaMkgxdUNFc2I4a3VodzJMSTcwRmdabnNLR2FjMTZKZlh5TUpmci1Jd1VBU3FKODFQQ3ZHYURLUGVLVkJfU1BjS1BaSl9EcjVB?oc=5\" target=\"_blank\">The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "published": "2026-12-16T12:36:00+00:00",
-      "source": "WSJ"
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5\" target=\"_blank\">Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "published": "2026-12-16T12:25:32+00:00",
+      "source": "CNBC"
     },
     {
-      "title": "FBI, Meta pull plug on overseas scam compounds targeting Americans in sweeping global crackdown - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZktiTktmVUxQRGZqSGQxUno5WFQ3eG84OG13c0Rmd1Z1RFIwVzVUSlhDMTdXQ0NjRjdXbk1LYnZVSTY4eEtvWEdScmlpX3NfVkdGNFNCMkEtSEdxa3VHYVJFQm40eHlhY2dMaXZjLU43c0lWQk1kallTS29KYnBfVVBiUHQ3RkJoakRtalAwMFFEVktqWU9KcUFhem5lRmYxdjlUSG95YUZLcjJOMUVpYW5faHcxYS1HbHJVNjlaYWhaeHBuV3fSAcsBQVVfeXFMTTJ6ZUNTRExFNnIwQWhNVWticjRNRzBEbmYtOWdLTkFUS1o0SHZJUW1xN0VLQzh6MXJ1b3RMc2NCUGxDQ19lVnc2QTQ2YnB2amxZYUJaekNqdlVFN2k0SlJPczVFaG5pUC1lWFhUcTVnVUNQVmF5MFhyYjJiQ21lMEp6OG15NGpVeVd5aWlvWGhWNmJ0My1xSDd2c3VMMVpKQXBSRWdBTzJiZE4teWJCNlRmUi0zeGdIWVBLZ3J2bFB2OU56Mzh2U2Yta3M?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPZktiTktmVUxQRGZqSGQxUno5WFQ3eG84OG13c0Rmd1Z1RFIwVzVUSlhDMTdXQ0NjRjdXbk1LYnZVSTY4eEtvWEdScmlpX3NfVkdGNFNCMkEtSEdxa3VHYVJFQm40eHlhY2dMaXZjLU43c0lWQk1kallTS29KYnBfVVBiUHQ3RkJoakRtalAwMFFEVktqWU9KcUFhem5lRmYxdjlUSG95YUZLcjJOMUVpYW5faHcxYS1HbHJVNjlaYWhaeHBuV3fSAcsBQVVfeXFMTTJ6ZUNTRExFNnIwQWhNVWticjRNRzBEbmYtOWdLTkFUS1o0SHZJUW1xN0VLQzh6MXJ1b3RMc2NCUGxDQ19lVnc2QTQ2YnB2amxZYUJaekNqdlVFN2k0SlJPczVFaG5pUC1lWFhUcTVnVUNQVmF5MFhyYjJiQ21lMEp6OG15NGpVeVd5aWlvWGhWNmJ0My1xSDd2c3VMMVpKQXBSRWdBTzJiZE4teWJCNlRmUi0zeGdIWVBLZ3J2bFB2OU56Mzh2U2Yta3M?oc=5\" target=\"_blank\">FBI, Meta pull plug on overseas scam compounds targeting Americans in sweeping global crackdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox Business</font>",
-      "published": "2026-12-16T11:00:00+00:00",
-      "source": "Fox Business"
+      "title": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1FXSzNyRTk2SmR5aXdxVHQzd2hqUzBfWTMteF9oWUxFd1duTzhuWUMtY0xBX0NyZ0dtRnZKbTBTSEFCcjFaUFh6Rk9pOGJCM1dleUJ3SFM2Uk5ZOHpvZy1DSWJLejFJdmFIRW5xZlZKa0tSWk10V01oVnp4SzFhU0tkNktfYU1aUkZBei11XzlWaEtIUUxLU2xpSzNONnRyMVJ0R0dLYlQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1FXSzNyRTk2SmR5aXdxVHQzd2hqUzBfWTMteF9oWUxFd1duTzhuWUMtY0xBX0NyZ0dtRnZKbTBTSEFCcjFaUFh6Rk9pOGJCM1dleUJ3SFM2Uk5ZOHpvZy1DSWJLejFJdmFIRW5xZlZKa0tSWk10V01oVnp4SzFhU0tkNktfYU1aUkZBei11XzlWaEtIUUxLU2xpSzNONnRyMVJ0R0dLYlQ?oc=5\" target=\"_blank\">‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
+      "published": "2026-12-16T22:01:00+00:00",
+      "source": "Fortune"
     }
   ],
   "product_launches": [
@@ -70,18 +70,18 @@
       "source": "www.meta.com"
     },
     {
-      "title": "Meta Muse AI agent launches in India with shopping and task tools - YourStory.com",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5\" target=\"_blank\">Meta Muse AI agent launches in India with shopping and task tools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YourStory.com</font>",
-      "published": "2026-12-16T14:54:29+00:00",
-      "source": "YourStory.com"
-    },
-    {
       "title": "What I Learned Spending Thousands on Meta Ads to Launch a New Product - Entrepreneur",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemp1MXRucERjRVdGUTBlUUc0LVI2dG5uREZNd3libnVqYXp6TzNtdTJNU0RaX204Nkh0WnRnbHY5RXdZXzV0dUhWdno0UFRjMDg3bVpkMVhKbmt5YXF3RU5iUVdmSndUMFJXbDZyaXFXajhlVmQwS3JhMllpWmFlSVFsUEpiUFYzYWN1UnY0YUhrNDduZHNUS0dZM1hiVkVJVWJfeWlydFJ1RFFRX3pnN0hlOGF3eVJ5c2c?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNemp1MXRucERjRVdGUTBlUUc0LVI2dG5uREZNd3libnVqYXp6TzNtdTJNU0RaX204Nkh0WnRnbHY5RXdZXzV0dUhWdno0UFRjMDg3bVpkMVhKbmt5YXF3RU5iUVdmSndUMFJXbDZyaXFXajhlVmQwS3JhMllpWmFlSVFsUEpiUFYzYWN1UnY0YUhrNDduZHNUS0dZM1hiVkVJVWJfeWlydFJ1RFFRX3pnN0hlOGF3eVJ5c2c?oc=5\" target=\"_blank\">What I Learned Spending Thousands on Meta Ads to Launch a New Product</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Entrepreneur</font>",
       "published": "2026-11-13T08:00:00+00:00",
       "source": "Entrepreneur"
+    },
+    {
+      "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5\" target=\"_blank\">Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
+      "published": "2026-12-01T22:53:19+00:00",
+      "source": "Mashable"
     },
     {
       "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses - New York Post",
@@ -91,25 +91,21 @@
       "source": "New York Post"
     },
     {
-      "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5\" target=\"_blank\">Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
-      "published": "2026-12-01T08:00:00+00:00",
-      "source": "Mashable"
+      "title": "Meta Muse AI agent launches in India with shopping and task tools - YourStory.com",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnFUN1VSM2ZzS0xkMkZlekVLLTNIMnk1RWkyOHVyd3hLOE5CcGVsY0dLc3RVeF9TZ2JhZ2lpWGtTaHVtcW4xbFVhNlozc2dOeWlPUG1uZ0RQUzRLMnRZZnMxenluVmJSTkJncHNFM2xsdDkyelhOT1VVc3JzT2YxVw?oc=5\" target=\"_blank\">Meta Muse AI agent launches in India with shopping and task tools</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">YourStory.com</font>",
+      "published": "2026-12-16T14:54:29+00:00",
+      "source": "YourStory.com"
     }
   ],
   "stock": {
     "ticker": "META",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-16",
-      "close": 678.0499877929688
+      "date": "2026-12-17",
+      "close": 708.3499755859375
     },
     "history": [
-      {
-        "date": "2026-12-08",
-        "close": 660.1154174804688
-      },
       {
         "date": "2026-12-09",
         "close": 650.672607421875
@@ -132,7 +128,11 @@
       },
       {
         "date": "2026-12-16",
-        "close": 678.0499877929688
+        "close": 677.9099731445312
+      },
+      {
+        "date": "2026-12-17",
+        "close": 708.3499755859375
       }
     ],
     "name": "Meta Platforms, Inc."
