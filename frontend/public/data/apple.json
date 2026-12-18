@@ -2,8 +2,15 @@
   "name": "Apple",
   "slug": "apple",
   "ticker": "AAPL",
-  "fetched_at": "2026-12-17T17:26:40.698863+00:00",
+  "fetched_at": "2026-12-18T17:05:32.248864+00:00",
   "news": [
+    {
+      "title": "Faster, more efficient local AI models for Mac built by Apple & Google collaboration - AppleInsider",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUxVVmtyUDItb2xMa1dQX0Vrb1JFT2lKb1Jldnh5cFB0dUFmci1kc2VqWE0zcDF4MlJYU1VQU1l1dFZyX0g4bWlrRDNrMFRZQlRkeEVyc2E2amhoUW42WThjak84TDJnZGJxSHdkMEc4b2tZcTB4VWJnVEhuNmg0cG41VDNWRmJlcnZGRlB5Slk0RUdRYmpIWHhnd29TT0NjYlNNWWxXTEF1dTN2d2RGU3JuM0xvWGE0N3huVlNlV2Z1Zw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOUxVVmtyUDItb2xMa1dQX0Vrb1JFT2lKb1Jldnh5cFB0dUFmci1kc2VqWE0zcDF4MlJYU1VQU1l1dFZyX0g4bWlrRDNrMFRZQlRkeEVyc2E2amhoUW42WThjak84TDJnZGJxSHdkMEc4b2tZcTB4VWJnVEhuNmg0cG41VDNWRmJlcnZGRlB5Slk0RUdRYmpIWHhnd29TT0NjYlNNWWxXTEF1dTN2d2RGU3JuM0xvWGE0N3huVlNlV2Z1Zw?oc=5\" target=\"_blank\">Faster, more efficient local AI models for Mac built by Apple & Google collaboration</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AppleInsider</font>",
+      "published": "2026-12-17T21:23:00+00:00",
+      "source": "AppleInsider"
+    },
     {
       "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset’s Future - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeHFuX3dvc1VIMXlSWDduQWtFNDlET2p2LXdoV2x1VmI4TVQ1NFk0MU93c3lCQnZPcHhPX25KdE5RSWhPME5mNG1PdjViN3lrcjI1NldOVHU1Vk9kVWJsaTZCWVpxLW94VVNDSFIyU0VuUkZjMFdjV2JtMkJGSDB1RFlLcExjcEhrbFBjdTFybG9MQy1oUmxENW1lV2oyYlZ2c2JZcTJWenVQNnU4NjRuV2JIb3Q4V3pvZ3dPSHA4WkIwa01TV0Zv?oc=5",
@@ -12,56 +19,26 @@
       "source": "Bloomberg"
     },
     {
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZXp2bmJJRkJQbE9MZEJ0OTVZS01XOVlxcDYxcHVTUl91bVBZa1B1Ump1Ui1yWi1zbXRXLU1zSGVrblplX2dTcWFkeDFOamx4VlU5czczWmVIVGRhXzVxODZhck5WUVBCSG0zS1haSEZ2UWs?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5hZXp2bmJJRkJQbE9MZEJ0OTVZS01XOVlxcDYxcHVTUl91bVBZa1B1Ump1Ui1yWi1zbXRXLU1zSGVrblplX2dTcWFkeDFOamx4VlU5czczWmVIVGRhXzVxODZhck5WUVBCSG0zS1haSEZ2UWs?oc=5\" target=\"_blank\">Apple Vision Pro availability has reportedly dried up at most of Apple’s stores</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
-      "published": "2026-12-16T20:21:56+00:00",
-      "source": "The Verge"
+      "title": "Watch Power On: End of the Road for Apple’s Vision Pro? - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVlsR1VRMEpGVEpzUHNUc2VJT0piRzN2bW5tUDRJQkpSX3BPSnVfUi1FakZqNTI1WTJsMVR5dmVSRG1HWkxVQTgwRXZ4cGhqeFpTcmg5cnh0NWsyWTJaTkM0Nl9ORThaX2JHYnE4dXZpOGltQkJlLUh0RU5XVF9MQ1ZXX0F1T0FpY3ZscG1VYUR1aFJlUlFPb1JOa2ZfR2xNRTJ0dg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxOcVlsR1VRMEpGVEpzUHNUc2VJT0piRzN2bW5tUDRJQkpSX3BPSnVfUi1FakZqNTI1WTJsMVR5dmVSRG1HWkxVQTgwRXZ4cGhqeFpTcmg5cnh0NWsyWTJaTkM0Nl9ORThaX2JHYnE4dXZpOGltQkJlLUh0RU5XVF9MQ1ZXX0F1T0FpY3ZscG1VYUR1aFJlUlFPb1JOa2ZfR2xNRTJ0dg?oc=5\" target=\"_blank\">Watch Power On: End of the Road for Apple’s Vision Pro?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "published": "2026-12-17T19:10:58+00:00",
+      "source": "Bloomberg.com"
     },
     {
-      "title": "Apple’s $3,500 Vision Pro Is Disappearing From Stores. Its Next Move Could Be Much Smarter - Inc.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlVUTGhLOEdEdlFkaGFmcXBxc2tsSW9YUDBPbF9IUnhyYTgtaTU2b0FzT2E2UjROdzJIa2k5UVhYYWJRUXg5eHZyeUV3ZHljaDlBWTI4RGVxNWFjYzdlZjJXVk1LdHU3TjVGWWZuZXhFRERxRDZTVUlneEFjbFNNc21UOWF5UndvX3RhdjNhSFZuQVQ2NjJQT2ZsWnhsRWdCcUR3eW9Nc0U4bzFSaWNVdTJ4ek9Fb211UGZacktPSnNhZTg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYlVUTGhLOEdEdlFkaGFmcXBxc2tsSW9YUDBPbF9IUnhyYTgtaTU2b0FzT2E2UjROdzJIa2k5UVhYYWJRUXg5eHZyeUV3ZHljaDlBWTI4RGVxNWFjYzdlZjJXVk1LdHU3TjVGWWZuZXhFRERxRDZTVUlneEFjbFNNc21UOWF5UndvX3RhdjNhSFZuQVQ2NjJQT2ZsWnhsRWdCcUR3eW9Nc0U4bzFSaWNVdTJ4ek9Fb211UGZacktPSnNhZTg?oc=5\" target=\"_blank\">Apple’s $3,500 Vision Pro Is Disappearing From Stores. Its Next Move Could Be Much Smarter</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Inc.com</font>",
-      "published": "2026-12-17T17:15:00+00:00",
-      "source": "Inc.com"
+      "title": "CNN’s The Vanishing Edge arrives on Apple Vision Pro - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OUV9BdGNOdEFGSFRWYzEtQUNzTGdhU2VvTllVMEZKUzBRUF9EN3pSLXRTWEM5ZUxrNW5KTVhMZEZDVDNZN0ZHMHdFOHVLTF9ZR0VsRTlIVDQtTnhjbDNFRERUWGl3WDV3X1VsM25LWmQybTJXcUUxX3JpTQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9OUV9BdGNOdEFGSFRWYzEtQUNzTGdhU2VvTllVMEZKUzBRUF9EN3pSLXRTWEM5ZUxrNW5KTVhMZEZDVDNZN0ZHMHdFOHVLTF9ZR0VsRTlIVDQtTnhjbDNFRERUWGl3WDV3X1VsM25LWmQybTJXcUUxX3JpTQ?oc=5\" target=\"_blank\">CNN’s The Vanishing Edge arrives on Apple Vision Pro</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
+      "published": "2026-12-18T14:28:00+00:00",
+      "source": "9to5Mac"
     },
     {
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3FoalQ3NTFYbUhMbTdSZUVDQ3Y4N1ZtQ0VHTTZPdDc4N0VqcWZoLVNBQk1SXy1nbTNBcGdKRjBKMko1cFU1Z1ZudkFCSU9OakdIX0V3OEY0Sk85Ujk5ZWF3aURoN2ZGa3ZjbEl6bkY3U2VLSnl0Qnoya3M1ZnJNS9IBhgFBVV95cUxOZ05tT01DNlRjalh3RWNNT1dNWFh5X2hXUXZVWHhrOWhRcE0xRzhNMS1vanpPTi1nMllFZzdxZ1RCRFJiX0kxcVdONFAzb3lUMnhUWFh6R0wyUGVjUHpiQmQtNHNUZzJjRmZaajUyLS1TR0dOcVhDcXIzQkdIeTRZXzRBUEx6dw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3FoalQ3NTFYbUhMbTdSZUVDQ3Y4N1ZtQ0VHTTZPdDc4N0VqcWZoLVNBQk1SXy1nbTNBcGdKRjBKMko1cFU1Z1ZudkFCSU9OakdIX0V3OEY0Sk85Ujk5ZWF3aURoN2ZGa3ZjbEl6bkY3U2VLSnl0Qnoya3M1ZnJNS9IBhgFBVV95cUxOZ05tT01DNlRjalh3RWNNT1dNWFh5X2hXUXZVWHhrOWhRcE0xRzhNMS1vanpPTi1nMllFZzdxZ1RCRFJiX0kxcVdONFAzb3lUMnhUWFh6R0wyUGVjUHpiQmQtNHNUZzJjRmZaajUyLS1TR0dOcVhDcXIzQkdIeTRZXzRBUEx6dw?oc=5\" target=\"_blank\">Apple is capping Siri AI just as it gives users more reasons to try it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "published": "2026-12-16T13:00:01+00:00",
-      "source": "CNBC"
-    },
-    {
-      "title": "Apple’s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027? - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGdUcm1jbTUyc2JZNjd5TjA2Q2RtLUFEME1HMjdvZUFVazRaWjAyQ3lkcHhCVXJ4UlV2SXFfcVVrNjBJT2w3ZzE4ZHF5bmFrS1E4bTIyU0xrWkJJVHNLY1ZCX2phTkUtQW5RMXg1ZDBScHVJWXFua05OanV3VDFGc0tYOXI1SkVRMWxWYm1ZNnZCNnB3TXpKb3Rn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOZGdUcm1jbTUyc2JZNjd5TjA2Q2RtLUFEME1HMjdvZUFVazRaWjAyQ3lkcHhCVXJ4UlV2SXFfcVVrNjBJT2w3ZzE4ZHF5bmFrS1E4bTIyU0xrWkJJVHNLY1ZCX2phTkUtQW5RMXg1ZDBScHVJWXFua05OanV3VDFGc0tYOXI1SkVRMWxWYm1ZNnZCNnB3TXpKb3Rn?oc=5\" target=\"_blank\">Apple’s Lead Over Alphabet Just Hit a Record $1.7 Trillion. Is It the Safest Big Tech Stock for 2027?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-17T15:17:30+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "Forget Paying Apple Prices, ESR’s iPad Keyboard Case Hits a Record Low at a Fraction of the Magic Keyboard’s Price - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMTZwc2M2Q2xtSzFFbzNYQlBRbmJ1VDRxU1lFQmE3b05EanEwMzRJMy1xYjZ3WGJKVTRsQy1hZDZoRTlXZ0E3cm1TaEtScl9xNDZ3S3ZLY3d2YkQ3SHZKR3gtOEtyUkxxYkVHeUVWRk1tMFpjb1F2NnJuemlRaFJNem16a0M0MG5rakh6QXNCZjA4UWFLTzVFdEtERlNIcFpIdjFaOFRsclBBdFUxMExQT1k1bnJvS1ExZHRuZ2dYR1lIUDh4N1ZPYmtiMkJIRHhsakViWHQwbXlKdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMTZwc2M2Q2xtSzFFbzNYQlBRbmJ1VDRxU1lFQmE3b05EanEwMzRJMy1xYjZ3WGJKVTRsQy1hZDZoRTlXZ0E3cm1TaEtScl9xNDZ3S3ZLY3d2YkQ3SHZKR3gtOEtyUkxxYkVHeUVWRk1tMFpjb1F2NnJuemlRaFJNem16a0M0MG5rakh6QXNCZjA4UWFLTzVFdEtERlNIcFpIdjFaOFRsclBBdFUxMExQT1k1bnJvS1ExZHRuZ2dYR1lIUDh4N1ZPYmtiMkJIRHhsakViWHQwbXlKdw?oc=5\" target=\"_blank\">Forget Paying Apple Prices, ESR’s iPad Keyboard Case Hits a Record Low at a Fraction of the Magic Keyboard’s Price</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
-      "published": "2026-12-17T15:58:00+00:00",
+      "title": "Eve’s New Smart Thermostat Is Apple-Friendly and Affordable - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xejRJREVweFluYWhpU19pLUtvckgtdmdEUXlMZnE0VmZ0c0hVTGVCeUprSGZDVHRrQkI1RzBzQkhObkhqTm5UU1FkdmFvaUR1YXNkSHA3MlUtN2dlZUZtVTc1VFZvS2I5S21kYzhMQ21wM2s?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1xejRJREVweFluYWhpU19pLUtvckgtdmdEUXlMZnE0VmZ0c0hVTGVCeUprSGZDVHRrQkI1RzBzQkhObkhqTm5UU1FkdmFvaUR1YXNkSHA3MlUtN2dlZUZtVTc1VFZvS2I5S21kYzhMQ21wM2s?oc=5\" target=\"_blank\">Eve’s New Smart Thermostat Is Apple-Friendly and Affordable</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
+      "published": "2026-12-18T16:30:10+00:00",
       "source": "Gizmodo"
     },
-    {
-      "title": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’ - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWk1BaFpFSXlhUGY3c3M2X0RLUGpEZFpZbDdHV3RPNzN5YVYwdzkwSDk2UThBczNTOGs3azVUazdQNFphQ2xtbklXWjZpSUxfQXd0N1pEYmJpZFNZME01VnBwVlNZU2xUUk5abHRGckxxbkI2aWdTRHN3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBlWk1BaFpFSXlhUGY3c3M2X0RLUGpEZFpZbDdHV3RPNzN5YVYwdzkwSDk2UThBczNTOGs3azVUazdQNFphQ2xtbklXWjZpSUxfQXd0N1pEYmJpZFNZME01VnBwVlNZU2xUUk5abHRGckxxbkI2aWdTRHN3?oc=5\" target=\"_blank\">Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font>",
-      "published": "2026-12-17T12:02:00+00:00",
-      "source": "The Guardian"
-    },
-    {
-      "title": "How the Big Apple came to loathe Big Tech - The Economist",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkhVckxmNVFUOW9NckpTZGZ3UkltSk5Rc1N3Yi1OR244dG1LckotSmkxV1FrcjA1dlJTcGowUmhpNlJaeVB5bUluSzhva2hUMUloRnZkNm52Tlp4M1ZxNVpnVXphVWEydERPc05mWmVxdHFXU0M4TEVTMHBNb0Q0SHd4SGhOemJZT25sQ2NmRUxqTmhhX240?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkhVckxmNVFUOW9NckpTZGZ3UkltSk5Rc1N3Yi1OR244dG1LckotSmkxV1FrcjA1dlJTcGowUmhpNlJaeVB5bUluSzhva2hUMUloRnZkNm52Tlp4M1ZxNVpnVXphVWEydERPc05mWmVxdHFXU0M4TEVTMHBNb0Q0SHd4SGhOemJZT25sQ2NmRUxqTmhhX240?oc=5\" target=\"_blank\">How the Big Apple came to loathe Big Tech</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Economist</font>",
-      "published": "2026-12-16T21:50:16+00:00",
-      "source": "The Economist"
-    }
-  ],
-  "product_launches": [
     {
       "title": "The New Apple Products And Services You Can Expect In 2027 - Engadget",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OczNoTlYtZzRDaG42bjJ4UEZ4X1lEV0N1cUJ4VmFGSEZ3ZG05YnNKSDNFOEU0ZWFPazI3ci1FSVU1cFpvcEVwSTk2MFFidFQ5bm9UODQ5NXpuZHo5MmV5Y3BzWjR3WjlYWFFmNWp0YkVPMVpE?oc=5",
@@ -70,6 +47,22 @@
       "source": "Engadget"
     },
     {
+      "title": "2026 tech gift guide for Apple users - 9to5Mac",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVJnaFBnQ3FXNnRmOEJ1X0F2ZmdWd0poVXdYdHNMZUVYUnI2RUdUS0tmMkM2WldYT1NoVWlHeWxvcFBrbTl6bnhHMkMxajk0b3BIZWZRU1JpRnZvUWJyNjItRGFPbFJLdHdwT2NfbG1TbTNTRGNKYS1vYWpRUDU1MHJRd2MxeWtKSFh0QS01T1FzdHBEX1d4ZDdMY2E3RmF3djhYaw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVJnaFBnQ3FXNnRmOEJ1X0F2ZmdWd0poVXdYdHNMZUVYUnI2RUdUS0tmMkM2WldYT1NoVWlHeWxvcFBrbTl6bnhHMkMxajk0b3BIZWZRU1JpRnZvUWJyNjItRGFPbFJLdHdwT2NfbG1TbTNTRGNKYS1vYWpRUDU1MHJRd2MxeWtKSFh0QS01T1FzdHBEX1d4ZDdMY2E3RmF3djhYaw?oc=5\" target=\"_blank\">2026 tech gift guide for Apple users</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">9to5Mac</font>",
+      "published": "2026-12-18T13:15:00+00:00",
+      "source": "9to5Mac"
+    },
+    {
+      "title": "Unwrap Apple's Best Holiday Deals: AirPods, iPad Air, and More Hit Record Lows - MacRumors",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2VCM290UjFkeWN1bnpJcDhqQ01scTEzTU5GdzhZQjV4c0V1aU90S0FJNVpGc2w3a1pYaTVyU3dSQUh6a0pTODlfZ09PODB1VXNzT3VDblJSdF9TRlk4NTltZHo1SEdjTTdYY0x2bkRHNEFXNGxBYnJXcnFkak5jMA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ2VCM290UjFkeWN1bnpJcDhqQ01scTEzTU5GdzhZQjV4c0V1aU90S0FJNVpGc2w3a1pYaTVyU3dSQUh6a0pTODlfZ09PODB1VXNzT3VDblJSdF9TRlk4NTltZHo1SEdjTTdYY0x2bkRHNEFXNGxBYnJXcnFkak5jMA?oc=5\" target=\"_blank\">Unwrap Apple's Best Holiday Deals: AirPods, iPad Air, and More Hit Record Lows</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MacRumors</font>",
+      "published": "2026-12-18T15:57:56+00:00",
+      "source": "MacRumors"
+    }
+  ],
+  "product_launches": [
+    {
       "title": "Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday - PYMNTS.com",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWZmTlZOb1k5S1JvVWJHaUJJT3Q2cVhTWDVvX1hKS01NYWNiNU92cUozWTMtSll3a2VhdV9zSi1qZmF6c1cyT2tPdkZWMjBqM3IxNk84MWk5TmUxMkVYQ05HR1poRFBrSGUxNFQxZXVBZm9FY0J5N1BtbmlwNkpVcVFoalpFdXFVTExxMTlTWl9UWjlXRlhlOG5tRi1KaWs2MGc?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWZmTlZOb1k5S1JvVWJHaUJJT3Q2cVhTWDVvX1hKS01NYWNiNU92cUozWTMtSll3a2VhdV9zSi1qZmF6c1cyT2tPdkZWMjBqM3IxNk84MWk5TmUxMkVYQ05HR1poRFBrSGUxNFQxZXVBZm9FY0J5N1BtbmlwNkpVcVFoalpFdXFVTExxMTlTWl9UWjlXRlhlOG5tRi1KaWs2MGc?oc=5\" target=\"_blank\">Apple Eyes Mass Product Launch to Mark iPhone’s 20th Birthday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PYMNTS.com</font>",
@@ -77,11 +70,18 @@
       "source": "PYMNTS.com"
     },
     {
-      "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUgtbm9rWXZuRTVjWWNMb3ZRNVBSWUNabmZvckFyLXg5WUtMeU15X2RXblY1NUZrVnRyc1kwUmF5M21BT0pieE1YYWh4NlI5MnRHVzBnZzZORzExSDcyRkp3amtMemJNRHJFc0hiRmxsYVJjYl9pV2Ywd29ITTZ3MXl4MlA5QktoSVZNVTNTd2hxNEtrVU9VU2lJNzE4dFJZR2NHaUdZM2c5ei1kVS0yRklKWGhoeklOSHBoRXRyWGFBRXViLUE?oc=5\" target=\"_blank\">Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg</font>",
-      "published": "2026-12-13T15:00:02+00:00",
-      "source": "Bloomberg"
+      "title": "The New Apple Products And Services You Can Expect In 2027 - Engadget",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OczNoTlYtZzRDaG42bjJ4UEZ4X1lEV0N1cUJ4VmFGSEZ3ZG05YnNKSDNFOEU0ZWFPazI3ci1FSVU1cFpvcEVwSTk2MFFidFQ5bm9UODQ5NXpuZHo5MmV5Y3BzWjR3WjlYWFFmNWp0YkVPMVpE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9OczNoTlYtZzRDaG42bjJ4UEZ4X1lEV0N1cUJ4VmFGSEZ3ZG05YnNKSDNFOEU0ZWFPazI3ci1FSVU1cFpvcEVwSTk2MFFidFQ5bm9UODQ5NXpuZHo5MmV5Y3BzWjR3WjlYWFFmNWp0YkVPMVpE?oc=5\" target=\"_blank\">The New Apple Products And Services You Can Expect In 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Engadget</font>",
+      "published": "2026-12-17T13:15:00+00:00",
+      "source": "Engadget"
+    },
+    {
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones - TechCrunch",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lwN0FGd0dseUlLYTF6SVNtazFBX1JOeW13SlBNaU05MXZjcnZiR1hGVnhrc1hkQmtrakp2eGExNDdrc056d0xtbW92V3JCVlozdTZTZDdLMU9iVEJ0Zk1WZUJ3eHZjbmhDSkdZY0NXMTBVRVU1T0hib1dKXzFDLXBRb2dyRWJNdUp3RE9iMmkySTV0UlIzQk4wQ3Fkdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lwN0FGd0dseUlLYTF6SVNtazFBX1JOeW13SlBNaU05MXZjcnZiR1hGVnhrc1hkQmtrakp2eGExNDdrc056d0xtbW92V3JCVlozdTZTZDdLMU9iVEJ0Zk1WZUJ3eHZjbmhDSkdZY0NXMTBVRVU1T0hib1dKXzFDLXBRb2dyRWJNdUp3RE9iMmkySTV0UlIzQk4wQ3Fkdw?oc=5\" target=\"_blank\">In 2027, Apple could launch smart glasses and so many iPhones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
+      "published": "2026-12-13T21:51:05+00:00",
+      "source": "TechCrunch"
     },
     {
       "title": "Apple Reportedly Plans Four AI Product Launches in Just a Few Months - MacRumors",
@@ -91,25 +91,21 @@
       "source": "MacRumors"
     },
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones - TechCrunch",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lwN0FGd0dseUlLYTF6SVNtazFBX1JOeW13SlBNaU05MXZjcnZiR1hGVnhrc1hkQmtrakp2eGExNDdrc056d0xtbW92V3JCVlozdTZTZDdLMU9iVEJ0Zk1WZUJ3eHZjbmhDSkdZY0NXMTBVRVU1T0hib1dKXzFDLXBRb2dyRWJNdUp3RE9iMmkySTV0UlIzQk4wQ3Fkdw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQT2lwN0FGd0dseUlLYTF6SVNtazFBX1JOeW13SlBNaU05MXZjcnZiR1hGVnhrc1hkQmtrakp2eGExNDdrc056d0xtbW92V3JCVlozdTZTZDdLMU9iVEJ0Zk1WZUJ3eHZjbmhDSkdZY0NXMTBVRVU1T0hib1dKXzFDLXBRb2dyRWJNdUp3RE9iMmkySTV0UlIzQk4wQ3Fkdw?oc=5\" target=\"_blank\">In 2027, Apple could launch smart glasses and so many iPhones</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-      "published": "2026-12-13T21:51:05+00:00",
-      "source": "TechCrunch"
+      "title": "Apple's early 2027 launches will include iPhones, MacBook Neo - AppleInsider",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNllfVnE2YnNDblJwWExVVTZ0VHA2S0JYUjRLNWVKb3dza3NqeXR6YTN1X1IwdnBLNWZScmJkSExMZVk2OUQ5WTVWcERnam5VQ0FQaUVoOEJETm5DTVpnZFkxVFc3QkstUWFxNmF4a01fWmFDOUc2dzhIVnk0dXIyR0tuZ3o2ZWNJQTNkVzRsbVNMYndxS3pkXzAzVlJoNl9oODJMYQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNNllfVnE2YnNDblJwWExVVTZ0VHA2S0JYUjRLNWVKb3dza3NqeXR6YTN1X1IwdnBLNWZScmJkSExMZVk2OUQ5WTVWcERnam5VQ0FQaUVoOEJETm5DTVpnZFkxVFc3QkstUWFxNmF4a01fWmFDOUc2dzhIVnk0dXIyR0tuZ3o2ZWNJQTNkVzRsbVNMYndxS3pkXzAzVlJoNl9oODJMYQ?oc=5\" target=\"_blank\">Apple's early 2027 launches will include iPhones, MacBook Neo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AppleInsider</font>",
+      "published": "2026-12-13T18:09:00+00:00",
+      "source": "AppleInsider"
     }
   ],
   "stock": {
     "ticker": "AAPL",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-17",
-      "close": 329.2699890136719
+      "date": "2026-12-18",
+      "close": 337.4700012207031
     },
     "history": [
-      {
-        "date": "2026-12-09",
-        "close": 352.2699890136719
-      },
       {
         "date": "2026-12-10",
         "close": 341.42999267578125
@@ -132,7 +128,11 @@
       },
       {
         "date": "2026-12-17",
-        "close": 329.2699890136719
+        "close": 328.7300109863281
+      },
+      {
+        "date": "2026-12-18",
+        "close": 337.4700012207031
       }
     ],
     "name": "Apple Inc."

@@ -2,66 +2,80 @@
   "name": "Amazon",
   "slug": "amazon",
   "ticker": "AMZN",
-  "fetched_at": "2026-12-17T17:26:48.041813+00:00",
+  "fetched_at": "2026-12-18T17:05:39.272278+00:00",
   "news": [
     {
-      "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas - Fox News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGFndWpSUkJCQVRmOHFKX1pQZldoRS1UcDI3aHlMVTljdkdpV195TU0yZTBaMEk1TmM1SU83VWJ5SE9ySXVadkg4OUZHRDEtQ3E0bFlfY3JUSGJ0aUY2QzJRUXB6Rkg0SUJKZWJSaW1CU0xGeG94RmpfUDc4SFBNZlNjcUNnSWNQampsLVI1YWd3bW9KYXVoalBuX25DYmtkVDZ4MkJfejFKSTYxNXFxSnRiTDdmOXZiTTA0VllnRFdsX1nSAcgBQVVfeXFMT2Q1UUVqbVBfVWZRNHM5N1Jrbkc5dlp2QmkzWVQxekd6b1Q5RzA0MHdRQlpXWWhidS16UU02cFhqMW5PR09UcWxPTkdKRDBGRUlMRWZKckIwU3h4QWd1dU5OcGtyWE1hTDFKMkxXRXZfeldyeEtUbXNqVy1iV2xmUDgzVndyZjhNWGZuTEM1UUxtRVU4Tjd2MHdQMXNkT3BvY2cwNVB0dEktUUQ0WlFJVUo3aDdnYlBienI3WVdYUXJXMXpiZFFubzk?oc=5",
-      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOGFndWpSUkJCQVRmOHFKX1pQZldoRS1UcDI3aHlMVTljdkdpV195TU0yZTBaMEk1TmM1SU83VWJ5SE9ySXVadkg4OUZHRDEtQ3E0bFlfY3JUSGJ0aUY2QzJRUXB6Rkg0SUJKZWJSaW1CU0xGeG94RmpfUDc4SFBNZlNjcUNnSWNQampsLVI1YWd3bW9KYXVoalBuX25DYmtkVDZ4MkJfejFKSTYxNXFxSnRiTDdmOXZiTTA0VllnRFdsX1nSAcgBQVVfeXFMT2Q1UUVqbVBfVWZRNHM5N1Jrbkc5dlp2QmkzWVQxekd6b1Q5RzA0MHdRQlpXWWhidS16UU02cFhqMW5PR09UcWxPTkdKRDBGRUlMRWZKckIwU3h4QWd1dU5OcGtyWE1hTDFKMkxXRXZfeldyeEtUbXNqVy1iV2xmUDgzVndyZjhNWGZuTEM1UUxtRVU4Tjd2MHdQMXNkT3BvY2cwNVB0dEktUUQ0WlFJVUo3aDdnYlBienI3WVdYUXJXMXpiZFFubzk?oc=5\" target=\"_blank\">Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font></li><li><a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNYzM4c0ZpX0lJSS1Bd2tOeDBwTTRNNTVoZGx1TGtIN0wzUGlfRVJ2anhlYlRwLVBrTjRNODVfVl9NMGI0RTVKaElYc2lNRDQ2UkVvaExFUE52UGh5dldBX2dVUUNMLTFhSF81TEdPNG9Va25CV0Y5cHEtZHZFVF9fS0dfMEo3blnSAYwBQVVfeXFMTlJSbWsyZHNnY0JManBzN1VWTXdiU09jZ2RsdmM3UjFvWnBpZk5PUnBJbHRydENNUVhPS0twd2w3U29hdVozaW1wUTEzZDhIdVRudDRLM0tXT1FuRHRhY3pPc012Y0YtbTBzc1ZpNGhmV09YRDhNZ1RDVmxEWlQ2b25YY2pKbTBkZzZmbXg?oc=5\" target=\"_blank\">New York City Council votes on delivery bill Amazon has fought for months</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NWVVkMEVaeEUxZzZpSFFveFpudkFmNHpOZ0Rzb1JTckFib0JoT0s5bzdJMUlhMWFUalc3ZzhkcDRyRktSZlkzRlVKUFpsdWc?oc=5\" target=\"_blank\">NYC Amazon delivery bill could mean higher costs, slower packages</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC7 New York</font></li></ol>",
-      "published": "2026-12-17T01:48:20+00:00",
-      "source": "Fox News"
+      "title": "How NYC’s delivery regulation bill targeting Amazon could become a national blueprint - Fox Business",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVdHaDQxaHNMMmI5blVDNFI1Xy1Cb0NmOVVtY21jU0FYSTNJNFJEa21qUEJOOTVJdEdMY1VYU3JvRXJJd2J6b08zOFVQdjFhWDlWX1FROVh5VXpsR2swQkNDUVEwVFpRcWQ5SlBMb1otdGhIX1diM25wZFh2NEMzeGsxYmJzQ2FHWTlqLWsyYnA3eXpEcm1WVU15Wkx1VWZQSU9hNVlocTdVWExRemVqakdrcTV5NFFMR2k40gHAAUFVX3lxTE11aWt4UkNQbFY5aWlscVVrd0J0RnRON1gzMmt0bHhxSzN4MHU2bXBBSERRNURsS0IxeEhYTm5ub0dYODAybHY0LVNvOGNwQzE5SFpEUVAwYWpHY2syb2d1X2RURDM4MlMzY2pSelJRLWtsUHotb0F2c3pyWldXY1o5QmNyU1R6ZXRYOTJCU0J2SkhUTFFYV2FJZVo0UTRheUl1N2FJWXctQlo4a0VqTUo5Mk1IbFA5LWZYTHU3S0pyTg?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUVdHaDQxaHNMMmI5blVDNFI1Xy1Cb0NmOVVtY21jU0FYSTNJNFJEa21qUEJOOTVJdEdMY1VYU3JvRXJJd2J6b08zOFVQdjFhWDlWX1FROVh5VXpsR2swQkNDUVEwVFpRcWQ5SlBMb1otdGhIX1diM25wZFh2NEMzeGsxYmJzQ2FHWTlqLWsyYnA3eXpEcm1WVU15Wkx1VWZQSU9hNVlocTdVWExRemVqakdrcTV5NFFMR2k40gHAAUFVX3lxTE11aWt4UkNQbFY5aWlscVVrd0J0RnRON1gzMmt0bHhxSzN4MHU2bXBBSERRNURsS0IxeEhYTm5ub0dYODAybHY0LVNvOGNwQzE5SFpEUVAwYWpHY2syb2d1X2RURDM4MlMzY2pSelJRLWtsUHotb0F2c3pyWldXY1o5QmNyU1R6ZXRYOTJCU0J2SkhUTFFYV2FJZVo0UTRheUl1N2FJWXctQlo4a0VqTUo5Mk1IbFA5LWZYTHU3S0pyTg?oc=5\" target=\"_blank\">How NYC’s delivery regulation bill targeting Amazon could become a national blueprint</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox Business</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOU0hPM2FXSWk2cDdCUTBNR1U5QWw2V0w2dGZ1cFZqUGFNdE03MHNseUlmNXViX25YTkM5Sm9qZ2twdHVFRW1zVXVYWV9NNEFzUmZyRjl1REFZLWZhVlk3Y2FEa0toMnB5M0ZDWDBTYjVSTUVhWi1vaE8wN21xbGZVZGlWUHFheThUbmZKbW1palhJbUpsT1N3RVg2WjljdmZWNDczd2tJVXlfLWxPZlN6SjZwZklWdV9XclB1ag?oc=5\" target=\"_blank\">NYC becomes first American city to regulate Amazon delivery operations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Politico</font></li><li><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOTmxKQXpjMEQ2bU1iWEF5YWd6eXN1YVZLVnQtUC1SMEdtdVVlLWtmWFpVNTlGV3RUSkoyWWJQU0FWRktsa2pKaFc3bldGUUN2Wk9OYUFxSlNKN013aG9HcnFsZWlxc2RnS0JPWDFqYmY0cTcyRmNrVVd3eTRKNDFNVDJiOXlkT1l1eTY2RUFneHd2Sno2?oc=5\" target=\"_blank\">Exclusive: Amazon taps Zipline for its first drone delivery partnership</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Axios</font></li></ol>",
+      "published": "2026-12-17T22:37:00+00:00",
+      "source": "Fox Business"
     },
     {
-      "title": "LEGO Tuxedo Cat Sneaks Into Amazon’s Year-End Clearance at Its Lowest Price in 365 Days - Gizmodo",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUHNXQlNLN19mM2tQREZhZWpydGNQTDVHRUZVWGl3dzMxTkhqM2VtM0g4bG90S1dmaDJQTUN1SEZHWFhpNU9GN2FON3UtbjdONVB0NU5hTzlldVBNSDY5S3ZBZWh5QlBFcnhCc196V29RdVVxbGxKSEVLSkJfSlVVNkhob2ZIdXQ2ZGZLenpNdlFBUDlUZEtVTWlRNXp2Q1RJR1VuWHFNNzUwTFYyaExyNk5idWJSeTA4?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUHNXQlNLN19mM2tQREZhZWpydGNQTDVHRUZVWGl3dzMxTkhqM2VtM0g4bG90S1dmaDJQTUN1SEZHWFhpNU9GN2FON3UtbjdONVB0NU5hTzlldVBNSDY5S3ZBZWh5QlBFcnhCc196V29RdVVxbGxKSEVLSkJfSlVVNkhob2ZIdXQ2ZGZLenpNdlFBUDlUZEtVTWlRNXp2Q1RJR1VuWHFNNzUwTFYyaExyNk5idWJSeTA4?oc=5\" target=\"_blank\">LEGO Tuxedo Cat Sneaks Into Amazon’s Year-End Clearance at Its Lowest Price in 365 Days</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
-      "published": "2026-12-17T16:55:52+00:00",
+      "title": "Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’ - Deadline",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3hqZmNyX0pYRHVadzR2eEN0bkJPVk9GYTBPWTlzX1MwRlBWUFJHckFBZEpTclA1OC16OHpSdzl5RThidmJQQ1lDTnctb3RSM0tYQ095WkRsdWZLUDE1MUFsWTJrWk43WkI5SG8zb0s1TUtEMXJKTmU1MXN5dUVUanpZb2dwYl9zWlA2R1pzNFEzNUZrMlFzQzVn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3hqZmNyX0pYRHVadzR2eEN0bkJPVk9GYTBPWTlzX1MwRlBWUFJHckFBZEpTclA1OC16OHpSdzl5RThidmJQQ1lDTnctb3RSM0tYQ095WkRsdWZLUDE1MUFsWTJrWk43WkI5SG8zb0s1TUtEMXJKTmU1MXN5dUVUanpZb2dwYl9zWlA2R1pzNFEzNUZrMlFzQzVn?oc=5\" target=\"_blank\">Amazon Nearing International Deal For Jeremy Renner & Thunder Road Action-Thriller ’12 Bullets’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deadline</font>",
+      "published": "2026-12-18T14:50:00+00:00",
+      "source": "Deadline"
+    },
+    {
+      "title": "Amazon Cuts 58% Off the Echo Dot Max to Clear Out Its Best-Selling Alexa Speaker Ahead of Christmas - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNzFVdE1HaEZMR2NxT29qRjBlM2xya0dNZDc3S1lvU0xZaWxQUlpVN1N2MHNSQTBsVG5QTzd5ZlJTXzgxd3ZfOTI4TFNuM0draC1BYlVNNjhXTnVNcF9lV1ZYVGpKZUdxQ3Z6aVQ4YTluaW0zbDRFbnRIUXZVWldLOV8wR0pEUTdBcG5kYnFZeVdacG5JaUhkazRLcVJEMlVzV0VqY042WEJDRDQxTXVxSWI2cHc5eEtmS1ZBTnk4V00wTE42QWxrRQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNzFVdE1HaEZMR2NxT29qRjBlM2xya0dNZDc3S1lvU0xZaWxQUlpVN1N2MHNSQTBsVG5QTzd5ZlJTXzgxd3ZfOTI4TFNuM0draC1BYlVNNjhXTnVNcF9lV1ZYVGpKZUdxQ3Z6aVQ4YTluaW0zbDRFbnRIUXZVWldLOV8wR0pEUTdBcG5kYnFZeVdacG5JaUhkazRLcVJEMlVzV0VqY042WEJDRDQxTXVxSWI2cHc5eEtmS1ZBTnk4V00wTE42QWxrRQ?oc=5\" target=\"_blank\">Amazon Cuts 58% Off the Echo Dot Max to Clear Out Its Best-Selling Alexa Speaker Ahead of Christmas</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gizmodo</font>",
+      "published": "2026-12-18T16:27:00+00:00",
       "source": "Gizmodo"
     },
     {
-      "title": "My favorite Barefoot Dreams throw is 50% off for the holidays - USA Today",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWxnb1NMcDlOREh4WFRZZUxuMENaWmNaZ09za0h6c0xGQjFiQUMyYmJIOGdjbWFuUVJSUm9hNUpzZGcwNjhGOGRQWlRuTHd3LWZxd09VbTZKX2xhT2ZRUW9zT0UtOG1iMGw0clRMZ0tyNEh2SW1LcWtPU2xZaUJXMUo2X3BQYmRhNkluRjA3X1hCVFdmVHV0d05zN05GdmduSlpJM1RONWZnbDFjS25tS2E1REhlMy1xNDBzdUhvYw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWxnb1NMcDlOREh4WFRZZUxuMENaWmNaZ09za0h6c0xGQjFiQUMyYmJIOGdjbWFuUVJSUm9hNUpzZGcwNjhGOGRQWlRuTHd3LWZxd09VbTZKX2xhT2ZRUW9zT0UtOG1iMGw0clRMZ0tyNEh2SW1LcWtPU2xZaUJXMUo2X3BQYmRhNkluRjA3X1hCVFdmVHV0d05zN05GdmduSlpJM1RONWZnbDFjS25tS2E1REhlMy1xNDBzdUhvYw?oc=5\" target=\"_blank\">My favorite Barefoot Dreams throw is 50% off for the holidays</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
-      "published": "2026-12-17T16:59:00+00:00",
-      "source": "USA Today"
-    },
-    {
-      "title": "I Dug Through Amazon’s Early Super Saturday Deals and Found KitchenAid, Caraway, and More Up to 80% Off - Allrecipes",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEFSRXVjWVNRakowMWpqbUtscnpCSlBZaktXNnp3RS00NkYxeU9pVENSRjRaUS1FMXdjbmdUT0VQMmFCQjk4cGlnaXcyVF9iaXlMYkNEanFaaDFCS0dHWGFfT3FhM0dyNmpFS1BpU08wbGlvOXdGSGw4Z1habHlMdHFUNUIxaGJWRzVz?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUEFSRXVjWVNRakowMWpqbUtscnpCSlBZaktXNnp3RS00NkYxeU9pVENSRjRaUS1FMXdjbmdUT0VQMmFCQjk4cGlnaXcyVF9iaXlMYkNEanFaaDFCS0dHWGFfT3FhM0dyNmpFS1BpU08wbGlvOXdGSGw4Z1habHlMdHFUNUIxaGJWRzVz?oc=5\" target=\"_blank\">I Dug Through Amazon’s Early Super Saturday Deals and Found KitchenAid, Caraway, and More Up to 80% Off</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Allrecipes</font>",
-      "published": "2026-12-17T15:30:00+00:00",
-      "source": "Allrecipes"
-    },
-    {
-      "title": "Shop deals up to 45% off December 19 and 20 during Amazon’s Super Saturday and Sunday - About Amazon",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0RHOERxbXFLMTZxUUhQVEhQbWFiNURQdWdVd2xlekV2c1JWMmk1TTRmNTZnM1gyX2VCbkJ6Ujk0bmlTQ29xWkxBay1HQjZxSWpWZXJGdDVwX2UzQVNxTGdRUHc0ZzJzTHhIVmxWYUdkcVZLV1ZaMHo5RWJQVkx5TThUZC13d2s?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0RHOERxbXFLMTZxUUhQVEhQbWFiNURQdWdVd2xlekV2c1JWMmk1TTRmNTZnM1gyX2VCbkJ6Ujk0bmlTQ29xWkxBay1HQjZxSWpWZXJGdDVwX2UzQVNxTGdRUHc0ZzJzTHhIVmxWYUdkcVZLV1ZaMHo5RWJQVkx5TThUZC13d2s?oc=5\" target=\"_blank\">Shop deals up to 45% off December 19 and 20 during Amazon’s Super Saturday and Sunday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">About Amazon</font>",
-      "published": "2026-12-17T15:00:08+00:00",
-      "source": "About Amazon"
-    },
-    {
-      "title": "Early Amazon Super Saturday Deals Just Dropped: Shop Our Favorite Brands for Up to 80% Off ASAP - EatingWell",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FMTkxeHZaTHkwdFJvTkRoRURZaDhKU3VvbFgxSklLWlY5djdKaS1iZTAxbGtETnJuSmRVR0Yya3hBM3NrNDlvNnZqZ1JVYkxEZmFkZXpRem5zOFpuSTZSWnJUME1OSE45UUNlYmloSGNJV25fdlNzbGxSN25FUkE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE9FMTkxeHZaTHkwdFJvTkRoRURZaDhKU3VvbFgxSklLWlY5djdKaS1iZTAxbGtETnJuSmRVR0Yya3hBM3NrNDlvNnZqZ1JVYkxEZmFkZXpRem5zOFpuSTZSWnJUME1OSE45UUNlYmloSGNJV25fdlNzbGxSN25FUkE?oc=5\" target=\"_blank\">Early Amazon Super Saturday Deals Just Dropped: Shop Our Favorite Brands for Up to 80% Off ASAP</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">EatingWell</font>",
-      "published": "2026-12-17T15:20:00+00:00",
-      "source": "EatingWell"
-    },
-    {
-      "title": "Trump says Amazon, Microsoft will be allowed to sign White House Accord - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmk3SGxQTkt3TTJJbm1wVmpJNjVCZTNzTXljNGJjSi1BMVlrOG5fWDlBWG13N1dQRWE1M3h6bFN6UjIyemFDR2luTnNaLVozdlR6UW5mdzl1OEk4VHRfa1ZnSkJhTWJMWGhOU2RMc1RFdnlDVmZxV3pXV0Ezd00tOEdXdl91S0xmcXo1LTlqcW8yTWkySXJULVVIZmN6cWZkQVAxeV8zLXFOaThPVEhDNnFmRllBRXRQb1RaVExzcWRMek80UHJn?oc=5\" target=\"_blank\">Trump says Amazon, Microsoft will be allowed to sign White House Accord</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-17T01:36:33+00:00",
-      "source": "Reuters"
-    },
-    {
-      "title": "Microsoft and Amazon join Trump's voluntary AI safety pact - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5\" target=\"_blank\">Microsoft and Amazon join Trump's voluntary AI safety pact</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "published": "2026-12-17T01:22:00+00:00",
+      "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUFlkbC1EV3lCdWxqbzlOU2J6N2o4dElQRVo1TTdBUmJzLWNGMW1UUVdQVFhpOXBaV0ZiVFhyQW44U1RnMG5TUlRRZnVSWmZld2paZktfcnRfRFptRGI4QWlSQVlfODd2ZUQ5RUlYRlRCb3ZhV1p2VXZIMjRjeGEwMklvcVJPOUFpZjVfQnlwTWY1N19kMWFWZjNmbmxJdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNUFlkbC1EV3lCdWxqbzlOU2J6N2o4dElQRVo1TTdBUmJzLWNGMW1UUVdQVFhpOXBaV0ZiVFhyQW44U1RnMG5TUlRRZnVSWmZld2paZktfcnRfRFptRGI4QWlSQVlfODd2ZUQ5RUlYRlRCb3ZhV1p2VXZIMjRjeGEwMklvcVJPOUFpZjVfQnlwTWY1N19kMWFWZjNmbmxJdw?oc=5\" target=\"_blank\">Jim Cramer says now is the time to scoop up shares of Amazon. Here's why</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "published": "2026-12-17T23:27:26+00:00",
       "source": "CNBC"
+    },
+    {
+      "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXN4eUdaSUdFcFJ6RmNYYUh5TENpb25JNTVqa3R5OEl1RlJiTFhqemEyNnlKdkh0cE1MOXhEU095OFBXMng1Y0dCU3YxZmdJNzRLT254VHJMSndGZlFYelA5V0RUX1pObWNkLTlVX0ZIT3FIazYtTkFJVjJxakVjZ0ZmTUdmY2ZYYmdoSW9iYXBDSnBOcXF3SkFVNTJ6dXUtdVRsNy1RSE9RaWFYNUtZNW9Cek9qNnJHeFNXdFduSQ?oc=5\" target=\"_blank\">Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
+      "published": "2026-12-17T20:37:04+00:00",
+      "source": "CNBC"
+    },
+    {
+      "title": "Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5\" target=\"_blank\">Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-18T06:14:00+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice - 6abc Philadelphia",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWxzcG1OdkRTbzF3TWlGMWdmVUpBTURzZlJ4bmFKZkRTbXNWd2hpc2trNGQwRlpXMXhPYXQ5RkNzZlBDMVhtUXc4Mlpzc09KY1BSOGlzdXV3X2J1WElBM2NHVnpxZnJZYnhFbEJ3QkwtOXh4SDVvMVpTODFDZVBJOHVfN1dGb0NrQl9GUnVMNlBJU0dyc3kzVHk1SGV1VXVqUnR1V1pHcm02Ti1TVThESm8wV003Q3Z3SHNTbzlhblVSUlJiOUZwc2tvWE1QTHFaakNacmxTRzRlUDJ0ZF8tWVNvV2JXOXFkenc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQWxzcG1OdkRTbzF3TWlGMWdmVUpBTURzZlJ4bmFKZkRTbXNWd2hpc2trNGQwRlpXMXhPYXQ5RkNzZlBDMVhtUXc4Mlpzc09KY1BSOGlzdXV3X2J1WElBM2NHVnpxZnJZYnhFbEJ3QkwtOXh4SDVvMVpTODFDZVBJOHVfN1dGb0NrQl9GUnVMNlBJU0dyc3kzVHk1SGV1VXVqUnR1V1pHcm02Ti1TVThESm8wV003Q3Z3SHNTbzlhblVSUlJiOUZwc2tvWE1QTHFaakNacmxTRzRlUDJ0ZF8tWVNvV2JXOXFkenc?oc=5\" target=\"_blank\">Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">6abc Philadelphia</font>",
+      "published": "2026-12-18T13:13:49+00:00",
+      "source": "6abc Philadelphia"
+    },
+    {
+      "title": "US appeals court overturns $525 million patent verdict against Amazon - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0RjQ2J4Z0ZaNEgtM3VFQ0JMZEtyUU9GWTYzTEpUb08xZEZ6c3c5X050eDRoQWxGX0xIUUFVVS1GQ0xfTGdpQnBvM1k5WVdfcjd2czY3cmF1enVhbGhRdWxBdmVGOUFGeXpfaWJCU0g1bDQ5TUNRQnVvSmdDVDdpZ1BnclZXd2xTYjBiRDlYTDVEeElNMjg5dE9yT0RyNUEzQnoxQ2swREhYZlRhemNN?oc=5\" target=\"_blank\">US appeals court overturns $525 million patent verdict against Amazon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-17T17:07:55+00:00",
+      "source": "Reuters"
     }
   ],
   "product_launches": [
+    {
+      "title": "Amazon launches Ads Coach on WhatsApp for sellers in India - Storyboard18",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmFBWG4zVUkySDVySXVFUGVqM1prM2RGd0xGYVZ4dEFyMVBONW1YeXp5QzBLbXViVUdnd0N3TW9tNGg5S01vcVJWSWNLaGJpRW9ZZ1NKcWkxWW9lNXBGaEFaZDdxaERqNnVyWGxpT0JmVWtuYU5XYjJFUXljUXFMVm5zTlA4X21RSExSUjF0OHY5bHB4bTZoSFlzN1lPTWpCdjNobk43SnhSazlNMFpoNmQxYWo5UnRSRGfSAb8BQVVfeXFMTm9RLWpYR0c4bUktbFdsSEI5Rm1jSGFxSWo2dmJRV0JiX09VV1RINVhRSjZVcEo1Rjg3M1JmNmpZbDI0MGd5M2ZCZ2twNkV1ZjNRSW05QTZ5ZDYxTjhmQVQ2Q1ZIWGRSbldNQ2tQUjJXYUl4QmlRT2xldW8zWXc1VGNXMUZQbHpnTE1KbmRjaTBvc2JTQ29LZDg3RHhyMHM5UXltcTJFREhvaG91cGhBSWZLWXByNzBVYkNOdmExSzg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmFBWG4zVUkySDVySXVFUGVqM1prM2RGd0xGYVZ4dEFyMVBONW1YeXp5QzBLbXViVUdnd0N3TW9tNGg5S01vcVJWSWNLaGJpRW9ZZ1NKcWkxWW9lNXBGaEFaZDdxaERqNnVyWGxpT0JmVWtuYU5XYjJFUXljUXFMVm5zTlA4X21RSExSUjF0OHY5bHB4bTZoSFlzN1lPTWpCdjNobk43SnhSazlNMFpoNmQxYWo5UnRSRGfSAb8BQVVfeXFMTm9RLWpYR0c4bUktbFdsSEI5Rm1jSGFxSWo2dmJRV0JiX09VV1RINVhRSjZVcEo1Rjg3M1JmNmpZbDI0MGd5M2ZCZ2twNkV1ZjNRSW05QTZ5ZDYxTjhmQVQ2Q1ZIWGRSbldNQ2tQUjJXYUl4QmlRT2xldW8zWXc1VGNXMUZQbHpnTE1KbmRjaTBvc2JTQ29LZDg3RHhyMHM5UXltcTJFREhvaG91cGhBSWZLWXByNzBVYkNOdmExSzg?oc=5\" target=\"_blank\">Amazon launches Ads Coach on WhatsApp for sellers in India</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Storyboard18</font>",
+      "published": "2026-12-18T11:31:02+00:00",
+      "source": "Storyboard18"
+    },
+    {
+      "title": "Amazon Launches Product Carbon Footprinting Solution - ESG Today",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2UyTk52Rm94NVVfNlpjZXhMLXA5SVFIVTlCUnN2OHBYY2VCeVFGaGhmMThFbzhUclVDV0tkbll3bTZHQ0o0V3lyZTNXNHVoMW5KZzRTb3V2UUhxWTE4UlA2cHE3eURQOHFvWS1vSWNPSmd1RkE5eWtheUphMms4QTRtNC0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2UyTk52Rm94NVVfNlpjZXhMLXA5SVFIVTlCUnN2OHBYY2VCeVFGaGhmMThFbzhUclVDV0tkbll3bTZHQ0o0V3lyZTNXNHVoMW5KZzRTb3V2UUhxWTE4UlA2cHE3eURQOHFvWS1vSWNPSmd1RkE5eWtheUphMms4QTRtNC0?oc=5\" target=\"_blank\">Amazon Launches Product Carbon Footprinting Solution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESG Today</font>",
+      "published": "2026-11-13T08:00:00+00:00",
+      "source": "ESG Today"
+    },
     {
       "title": "Run your whole selling business in AWS Quick - Amazon Web Services",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeTRTa2pkZzYxVDIxRjJjSFJ3NFJfazB5ZjRMR29CWTI4Rm5NeXZ5S1FiaEdfMnM0QlpkTVB0TkR0RnlrNkJfSVN2VlF1OHNrRnhwQUVQdUI5WWlER09HWHl0LVJtRjVPQTA0Sm5KTmE2NE93YWN3dm5ETl9EUlNXRFlHRmVJaU80ZFcydWpoeGZJTnl3Tnc?oc=5",
@@ -77,39 +91,21 @@
       "source": "BigGo Finance"
     },
     {
-      "title": "Natural Elements selects Qura Creatine for premium creatine range - Nutraceutical Business Review",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlmZHR3Z1UwRDhPYlJFa1FpTFl2dHNuU3RGNWNOTjhKYkpibVpvb2MyY2J3d19YSFVyOFBWYVNHTlp2VjlnTEI0UjBzUEFxcVN0US02THFLRnRQLTd2Tkt6NVhLLXNkVkdQXzhnUUZDY1hsQ1M5Qk9pd04weTJhYTFRS2xSWVFCM1c0ZnFfUTRIekg4MjFmNw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPNDlmZHR3Z1UwRDhPYlJFa1FpTFl2dHNuU3RGNWNOTjhKYkpibVpvb2MyY2J3d19YSFVyOFBWYVNHTlp2VjlnTEI0UjBzUEFxcVN0US02THFLRnRQLTd2Tkt6NVhLLXNkVkdQXzhnUUZDY1hsQ1M5Qk9pd04weTJhYTFRS2xSWVFCM1c0ZnFfUTRIekg4MjFmNw?oc=5\" target=\"_blank\">Natural Elements selects Qura Creatine for premium creatine range</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nutraceutical Business Review</font>",
-      "published": "2026-12-16T12:49:32+00:00",
-      "source": "Nutraceutical Business Review"
-    },
-    {
-      "title": "Amazon Launches Product Carbon Footprinting Solution - ESG Today",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2UyTk52Rm94NVVfNlpjZXhMLXA5SVFIVTlCUnN2OHBYY2VCeVFGaGhmMThFbzhUclVDV0tkbll3bTZHQ0o0V3lyZTNXNHVoMW5KZzRTb3V2UUhxWTE4UlA2cHE3eURQOHFvWS1vSWNPSmd1RkE5eWtheUphMms4QTRtNC0?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNR2UyTk52Rm94NVVfNlpjZXhMLXA5SVFIVTlCUnN2OHBYY2VCeVFGaGhmMThFbzhUclVDV0tkbll3bTZHQ0o0V3lyZTNXNHVoMW5KZzRTb3V2UUhxWTE4UlA2cHE3eURQOHFvWS1vSWNPSmd1RkE5eWtheUphMms4QTRtNC0?oc=5\" target=\"_blank\">Amazon Launches Product Carbon Footprinting Solution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ESG Today</font>",
-      "published": "2026-11-13T08:00:00+00:00",
-      "source": "ESG Today"
-    },
-    {
-      "title": "MyEco Group Ltd (ASX:MCO) Expands Eco-Friendly Product Range with Bamboo Tissue, Amazon Launch, and UK Growth - Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVN5RXJFTDVSV3AwWnIwaE9EVl9JQVhhbVNuZ0kxcjlIVWdKa1NxSUlKRlhaWnRUb092elptLTRDcXVBTElkUlpDVnBCbmh6dEdLZTlfLXN6ODhjQWs5WDN4WjNiV0RoQ1c4enUtT2Jvb0FGeWNnV3liU3VNSUVScHhnZ1hRSUw4T2JKdEJVa0EzSnZlQlVCd2RXQVo1SDRmTlR6WWFIVVU5b3RVampTSG9yM2c1aDhzTERHNXdpV1NCY3BZV2cwZ29ERTc5NF9FX0VMX3QyNmU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRVN5RXJFTDVSV3AwWnIwaE9EVl9JQVhhbVNuZ0kxcjlIVWdKa1NxSUlKRlhaWnRUb092elptLTRDcXVBTElkUlpDVnBCbmh6dEdLZTlfLXN6ODhjQWs5WDN4WjNiV0RoQ1c4enUtT2Jvb0FGeWNnV3liU3VNSUVScHhnZ1hRSUw4T2JKdEJVa0EzSnZlQlVCd2RXQVo1SDRmTlR6WWFIVVU5b3RVampTSG9yM2c1aDhzTERHNXdpV1NCY3BZV2cwZ29ERTc5NF9FX0VMX3QyNmU?oc=5\" target=\"_blank\">MyEco Group Ltd (ASX:MCO) Expands Eco-Friendly Product Range with Bamboo Tissue, Amazon Launch, and UK Growth</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kalkine</font>",
-      "published": "2026-12-17T04:07:00+00:00",
-      "source": "Kalkine"
+      "title": "Everything announced at Amazon’s October 2026 hardware launch - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJBenB2NXVUNGhVVlZGTTNCXzROSkRTakFzdTRiR21xWkpxU0VVNlRvR2d1ODFpSER0a2pZcTBldjFGVklSbm1VbHEyUWp1X3dmdEIzZjFLNDBVVjlkTlUtRHlpRnlOTnltRTJnV0RKLUZhWXpmRHBQV190VnJDYzliMDJuaUp6WFUwQVNWazNQTk1iVzNuanlyLWNpVlU?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJBenB2NXVUNGhVVlZGTTNCXzROSkRTakFzdTRiR21xWkpxU0VVNlRvR2d1ODFpSER0a2pZcTBldjFGVklSbm1VbHEyUWp1X3dmdEIzZjFLNDBVVjlkTlUtRHlpRnlOTnltRTJnV0RKLUZhWXpmRHBQV190VnJDYzliMDJuaUp6WFUwQVNWazNQTk1iVzNuanlyLWNpVlU?oc=5\" target=\"_blank\">Everything announced at Amazon’s October 2026 hardware launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
+      "published": "2026-10-28T07:00:00+00:00",
+      "source": "The Verge"
     }
   ],
   "stock": {
     "ticker": "AMZN",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-17",
-      "close": 259.1200866699219
+      "date": "2026-12-18",
+      "close": 265.8900146484375
     },
     "history": [
-      {
-        "date": "2026-12-09",
-        "close": 257.54998779296875
-      },
       {
         "date": "2026-12-10",
         "close": 249.88999938964844
@@ -132,7 +128,11 @@
       },
       {
         "date": "2026-12-17",
-        "close": 259.1200866699219
+        "close": 259.42999267578125
+      },
+      {
+        "date": "2026-12-18",
+        "close": 265.8900146484375
       }
     ],
     "name": "Amazon.com, Inc."
