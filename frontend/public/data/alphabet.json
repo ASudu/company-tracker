@@ -2,22 +2,79 @@
   "name": "Alphabet",
   "slug": "alphabet",
   "ticker": "GOOGL",
-  "fetched_at": "2026-12-20T16:31:42.973506+00:00",
-  "news": [],
+  "fetched_at": "2026-12-21T20:35:08.488959+00:00",
+  "news": [
+    {
+      "title": "Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTXFBNGJDZkRISTdwUURZRHFyTFAySHpXekU4eHlTcEs5SWQ0NGJzaElxc3FRZ0Q4Z3VER2Y3SEtuNHo5X2FiTXNQOWRwNlJ4Y2w5UnpzN2d0YjRkX3k2ZjdaNHFkSEJfVXlQRnc1eFczY0FpSjJ4SWVVdUVEcF9VdEU1b2NBajgzaE5XcHAtZ1VrVWY3eTdpMjlRakwtdElCR1ZGWU1DZ2lCX1V3UnI3cG1QRm5FREo3M3FubjVzN05zeVJlS1dRaVRtd0l1RktGVVE?oc=5\" target=\"_blank\">Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "2026-12-21T07:11:22+00:00",
+      "source": "Reuters"
+    },
+    {
+      "title": "Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried? - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXdCVDdEREFNTDN3MHV1Z21TV2tpc3VlbjE2aVZoMWphVW5LTFhaWExuTEctVDNpT0lyTDlkeTFiWl9iMk85VUpZdkh4Mm1lN3hkM2Zham1KaHVrb3lKY0h1S2xGOU9FSEsxc3VUQS00Mk5GcmVKbXZEN0tTaTJIMGVfa05peE9mY2dKRlR6ZVRfRGZ5SG5rRl9EVVFGSnZucGZtbDQyRWNlbXdLbG5ISUdkbDNiTFBsTHo5Wg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQNXdCVDdEREFNTDN3MHV1Z21TV2tpc3VlbjE2aVZoMWphVW5LTFhaWExuTEctVDNpT0lyTDlkeTFiWl9iMk85VUpZdkh4Mm1lN3hkM2Zham1KaHVrb3lKY0h1S2xGOU9FSEsxc3VUQS00Mk5GcmVKbXZEN0tTaTJIMGVfa05peE9mY2dKRlR6ZVRfRGZ5SG5rRl9EVVFGSnZucGZtbDQyRWNlbXdLbG5ISUdkbDNiTFBsTHo5Wg?oc=5\" target=\"_blank\">Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "published": "2026-12-21T20:15:02+00:00",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLVVJNTRGUko2eThVTVFFejBPa1pNQUE5U3RfRU94OXp2c0l4WERVdndPazNONm5GZG03VUt1WUNoQ3B3ZHliYlhXcTFhVjdTZ1hpMGtTVkRjaHNPc0I5ZWFBWHFIUTBrTVhLRTlrbzR5ejZCY0ZlY2d2RW5tcEZjaDRoQUtDbGh3QjFDSmNleHk4UEllaVdEaklhVmRsOGRHV0JROEo2VW42MzBCZm04MGtKXzRPczBiZk9EQ3pfVlBBNV9hRzZYMGJ4REJoNEc4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLVVJNTRGUko2eThVTVFFejBPa1pNQUE5U3RfRU94OXp2c0l4WERVdndPazNONm5GZG03VUt1WUNoQ3B3ZHliYlhXcTFhVjdTZ1hpMGtTVkRjaHNPc0I5ZWFBWHFIUTBrTVhLRTlrbzR5ejZCY0ZlY2d2RW5tcEZjaDRoQUtDbGh3QjFDSmNleHk4UEllaVdEaklhVmRsOGRHV0JROEo2VW42MzBCZm04MGtKXzRPczBiZk9EQ3pfVlBBNV9hRzZYMGJ4REJoNEc4?oc=5\" target=\"_blank\">OpenAI's Skydive and Meta's Muse Charm Prove AI's Business Model Is Still a Work in Progress</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "published": "2026-12-21T20:00:02+00:00",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "Cars.com Climbs, Alphabet Gains on New Model | Stock Movers - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEtETlFvd2Itd0JqTkRqZ19TUHBmOUpiYmdMVXg2ek4zYjIyVXVId3VZa1hHZkV5Y0JBMmFoR2FtZnJBYVBIT3hSVi1UMVgwVXEyejVwM0QwcjBKSXljaUFKUzEwMGlUYWU4ZmVpbzltQzM4cE1Wenh1WEhnX0tLU1BCdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEtETlFvd2Itd0JqTkRqZ19TUHBmOUpiYmdMVXg2ek4zYjIyVXVId3VZa1hHZkV5Y0JBMmFoR2FtZnJBYVBIT3hSVi1UMVgwVXEyejVwM0QwcjBKSXljaUFKUzEwMGlUYWU4ZmVpbzltQzM4cE1Wenh1WEhnX0tLU1BCdw?oc=5\" target=\"_blank\">Cars.com Climbs, Alphabet Gains on New Model | Stock Movers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-21T14:31:27+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Alphabet Stock Has Had a Volatile Ride in 2026. Here Are 3 Takeaways Before 2027. - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjByY3pSNUZERzRESTcyX2hvREhSZ2JHa2x4bGVRQ0VPczlXTjNZb0l5MkswQkZrSFlaRG1LRXNKZmI1NVdoZXNDQmY5ZmpVSVhTb0xFSmtYaXZRV1p4VUFrOG5BVmJCak9ycDBzN3ZSazYxMVVRQ1prMHpEM2lNZjJjQXBZcWRiRmtHcE5FYkFMeW01WEJZaEFoQThKR05rSG1HcVRwTWRSZw?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVjByY3pSNUZERzRESTcyX2hvREhSZ2JHa2x4bGVRQ0VPczlXTjNZb0l5MkswQkZrSFlaRG1LRXNKZmI1NVdoZXNDQmY5ZmpVSVhTb0xFSmtYaXZRV1p4VUFrOG5BVmJCak9ycDBzN3ZSazYxMVVRQ1prMHpEM2lNZjJjQXBZcWRiRmtHcE5FYkFMeW01WEJZaEFoQThKR05rSG1HcVRwTWRSZw?oc=5\" target=\"_blank\">Alphabet Stock Has Had a Volatile Ride in 2026. Here Are 3 Takeaways Before 2027.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font></li><li><a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOLVU1NUVFNlZOZW55R1dubXRsM0RzdTZpN0YyNjcyWTZDdmJOWjAtRVJoei01S2I1Mlpqc1ZNeUdlV0JudVVvWUNERVp6TGMzajl5LXVSSXJ0c1hDMmFvTkV4UTI1MmlqUUl5RWpJNHVlVUtkNEhRVWpqVjFBdVZTX1czZFN1Y19HdFN5d0VzdndmemY1T0lCem5DalR5SzQ?oc=5\" target=\"_blank\">Why Alphabet Stock Rallied on Monday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5\" target=\"_blank\">Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font></li></ol>",
+      "published": "2026-12-21T12:15:02+00:00",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "Alphabet, CoreWeave higher premarket; Anthropic dips - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0x5dHpTRkZSTzVMSTg4SmkxNlBzU29heUNISkt1MjRTdmVhaGJYVDE4R2FFa01yajZZb2ozR0Nxa0pPcGZKYkIwZHF2TnZaV0lvYTZIVFJWdnMzZ0FPRjl2SGhLeE9VRVViWXBtdE5abzlmeExjZS1xWU5yMHdIRlFmZmVMWTVLTlpGdnNYN2pCX1BzYlhTMF9KbjkwQjJvZ0RhTjdEbUtzWFk?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOU0x5dHpTRkZSTzVMSTg4SmkxNlBzU29heUNISkt1MjRTdmVhaGJYVDE4R2FFa01yajZZb2ozR0Nxa0pPcGZKYkIwZHF2TnZaV0lvYTZIVFJWdnMzZ0FPRjl2SGhLeE9VRVViWXBtdE5abzlmeExjZS1xWU5yMHdIRlFmZmVMWTVLTlpGdnNYN2pCX1BzYlhTMF9KbjkwQjJvZ0RhTjdEbUtzWFk?oc=5\" target=\"_blank\">Alphabet, CoreWeave higher premarket; Anthropic dips</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
+      "published": "2026-12-21T18:56:35+00:00",
+      "source": "Investing.com"
+    },
+    {
+      "title": "Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDBmLWFhOUM4VUtxRnBPU1VnT0hJTTN2Uk5MSWZta0hDbV9yWjc5MjNJWHdmR2VQaDNjdEVidnpBRHA0dE1IY3FucUgydXNNdWpKekd1VXJ2UHk2MWplWmYzdnFodWVpYkVLcUs4czk5ZjNTWkFyczdIOEVXeUxlaXdxak9mbURaYUhhc3JJZm9iMWpEaVhLUVd4bWxhRC0zbDRueGxobXdFSjNqMnM5ZmhTN2VKeHBEUy12Yk1MajV1QkhhZ25j?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQZDBmLWFhOUM4VUtxRnBPU1VnT0hJTTN2Uk5MSWZta0hDbV9yWjc5MjNJWHdmR2VQaDNjdEVidnpBRHA0dE1IY3FucUgydXNNdWpKekd1VXJ2UHk2MWplWmYzdnFodWVpYkVLcUs4czk5ZjNTWkFyczdIOEVXeUxlaXdxak9mbURaYUhhc3JJZm9iMWpEaVhLUVd4bWxhRC0zbDRueGxobXdFSjNqMnM5ZmhTN2VKeHBEUy12Yk1MajV1QkhhZ25j?oc=5\" target=\"_blank\">Alphabet Stock: Google’s Powerful New Gemini AI Agent Could Unlock Billions in Revenue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barchart.com</font>",
+      "published": "2026-12-18T20:42:32+00:00",
+      "source": "Barchart.com"
+    },
+    {
+      "title": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap - TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT2JYb2FlQXFfSGl1MloxU2pxVjQtcV9oMFFSTXY0VnAwa2lvcjd2MjJIalJmcHpubmFUd09lbE9SN01yM1VtNHkzRGdxMEI4a3M5MXRONjhsdVRDTDZMS2cyUl9sRFFSSDlhVHhCYVRQZnBQbi1NbmM4MndmVkNGZDJpeWxXZjIyRE5icTc3WDYxTkxTdHUxNGRTS0FlVFdxVl81ZV9hbV9oc2ZCbEpjb1IxYURCakVyWGtFQXdUa3NNYXdNWkpmTUxjSk1SNEhwYmFaazhZYw?oc=5\" target=\"_blank\">Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TIKR.com</font>",
+      "published": "2026-12-20T14:37:30+00:00",
+      "source": "TIKR.com"
+    }
+  ],
   "product_launches": [
+    {
+      "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches - MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOV2RnZ1FyelBaWDJTNVFZaldTOElTQTIwMzJCa1h5LW43bVNrUnJrX2J4TnpPMUNtcEs4cFR6b0JPLUJWYmhueXhzSk95ekp5Rk1qbkR6MEpoSTRMM3plcnRyd3IxVlQtRHBid09hRy1rajE1VDlzcWFkaUtuT1EwblViVXBsZVpENlViaU1MQWR5eE1oZkMzZGpWT2NOWGNZcnN6VE16YXVzZFNhQUU0?oc=5\" target=\"_blank\">Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MarketWatch</font>",
+      "published": "2026-12-21T18:02:00+00:00",
+      "source": "MarketWatch"
+    },
     {
       "title": "Alphabet (GOOGL) Launches Gemini Helium To Push Harder Into AI Coding - Simply Wall St",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnFnV0s3YlJYdW1PSVlIWGV2VGkydllOQlJDVWIyMWRzTDNlYV9wUVlnWXh4bzdVOVR2WHFLVWxOa2JnTk90VVFkN0FzZ2hING5EeXh0c2xhQ0pxZWR3SHZFeHFPeEZYNjkzUm9yNE9SNXB2MnNsSnpBT2E4Q2FkRXNXQjI2NGN6RldaWDAwRXI4aEY4TnJoVzZYUlNQd0ZIZ0UtYUwwQ3hqZDVaVUJfVmNxVTRhZFRXa19mSnBkdkJ6eVXSAcgBQVVfeXFMT2taLTA4UjB5QlRTYWRCclZDU3RCbTlWeXNhQUpUTGJnalc0b3p2RTRpZEQ1Z0hFZmYtbDMwY21hbjY5OVdiSFlsVnRNYjU1NEswNkxqVGVZX0U4aXc3OUlCekVuc1B3c3ltd1hOREV3ZXRUYXE5U0lua1V6MnRkOXpXd0FKLUxaT2pLRG5yQUlNZWVwQWVjMFgyU1lNSXc1RjlVN0c1SC1WMHc0R0d2T2lzY1F3REhhUjkzejNwbFBVcE9vOTFtZ04?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQnFnV0s3YlJYdW1PSVlIWGV2VGkydllOQlJDVWIyMWRzTDNlYV9wUVlnWXh4bzdVOVR2WHFLVWxOa2JnTk90VVFkN0FzZ2hING5EeXh0c2xhQ0pxZWR3SHZFeHFPeEZYNjkzUm9yNE9SNXB2MnNsSnpBT2E4Q2FkRXNXQjI2NGN6RldaWDAwRXI4aEY4TnJoVzZYUlNQd0ZIZ0UtYUwwQ3hqZDVaVUJfVmNxVTRhZFRXa19mSnBkdkJ6eVXSAcgBQVVfeXFMT2taLTA4UjB5QlRTYWRCclZDU3RCbTlWeXNhQUpUTGJnalc0b3p2RTRpZEQ1Z0hFZmYtbDMwY21hbjY5OVdiSFlsVnRNYjU1NEswNkxqVGVZX0U4aXc3OUlCekVuc1B3c3ltd1hOREV3ZXRUYXE5U0lua1V6MnRkOXpXd0FKLUxaT2pLRG5yQUlNZWVwQWVjMFgyU1lNSXc1RjlVN0c1SC1WMHc0R0d2T2lzY1F3REhhUjkzejNwbFBVcE9vOTFtZ04?oc=5\" target=\"_blank\">Alphabet (GOOGL) Launches Gemini Helium To Push Harder Into AI Coding</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Simply Wall St</font>",
       "published": "2026-12-20T02:10:27+00:00",
       "source": "Simply Wall St"
-    },
-    {
-      "title": "Alphabet Falls 2% After Google’s Lyria 4 Launch - Timothy Sykes",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6TUJrXy1xQnNfUzhkVG9lbUt2VUhMOUVYZmw3UzRIS3RKMlZJdzlrX3FTeGRWTHVaVVQwdTRpalYxQjBLTlpJdVMtdF94cl9IRk9ZNlpjQXVvRkt4SGszcTBTSndQaXVCSExPSVdUUGZZZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFB6TUJrXy1xQnNfUzhkVG9lbUt2VUhMOUVYZmw3UzRIS3RKMlZJdzlrX3FTeGRWTHVaVVQwdTRpalYxQjBLTlpJdVMtdF94cl9IRk9ZNlpjQXVvRkt4SGszcTBTSndQaXVCSExPSVdUUGZZZw?oc=5\" target=\"_blank\">Alphabet Falls 2% After Google’s Lyria 4 Launch</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Timothy Sykes</font>",
-      "published": "2026-12-15T15:15:00+00:00",
-      "source": "Timothy Sykes"
     },
     {
       "title": "Alphabet Is Getting Ready For War (NASDAQ:GOOG) - Seeking Alpha",
@@ -34,25 +91,21 @@
       "source": "Bloomberg"
     },
     {
-      "title": "Alphabet raises $3.78B in Asian bonds; shares rise 3% - scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblBTVXB5Yl9mNzZIaUUzUE1ESGtyUmN1clYwcHotLXZreFVJdTRnMHlKaWYxNW56emUtbS1lZjkteXBzekR5V1BRS0VlWEt0SUcwZ1pEZjVJUTIwUWIwNFJtbVF6UXhBRFQ0UEVQbm5MelktVVVPd1RSRnBLT2hMdnlha1RhM0dlZG1zTTVjQnZDRzNFVlVhY1FEQmtOVzBPSWw4TWhzaTlGOF9oRGNUNUpZbmlLd195RkNlUG10aU1UQQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPblBTVXB5Yl9mNzZIaUUzUE1ESGtyUmN1clYwcHotLXZreFVJdTRnMHlKaWYxNW56emUtbS1lZjkteXBzekR5V1BRS0VlWEt0SUcwZ1pEZjVJUTIwUWIwNFJtbVF6UXhBRFQ0UEVQbm5MelktVVVPd1RSRnBLT2hMdnlha1RhM0dlZG1zTTVjQnZDRzNFVlVhY1FEQmtOVzBPSWw4TWhzaTlGOF9oRGNUNUpZbmlLd195RkNlUG10aU1UQQ?oc=5\" target=\"_blank\">Alphabet raises $3.78B in Asian bonds; shares rise 3%</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">scanx.trade</font>",
-      "published": "2026-12-15T19:27:43+00:00",
-      "source": "scanx.trade"
+      "title": "Alphabet stock rises 4% as Anthropic IPO boosts investor optimism - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzVMcThfNzdKVEtVMFBGYmJvVU9TUWc5cl9CUnJheEVGaHdUSnUwRkVjTDFoU09rTUJlUElKa19vLXNYbmFjMy1VSnlYQ24zTUVlcEZPZjUxVl9saFc4ZzVENDBCci0zaFJfYmMxMTM3elJ6T09XNUZzUHRGR1pCRkwxRWZRclRHVHF4SGx1MTVnNElTN1I4bkVNamR1X1hIUG9aWUdYVXlMTDcyVjJNRzJuT1lGdm9DeEIwTHdB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzVMcThfNzdKVEtVMFBGYmJvVU9TUWc5cl9CUnJheEVGaHdUSnUwRkVjTDFoU09rTUJlUElKa19vLXNYbmFjMy1VSnlYQ24zTUVlcEZPZjUxVl9saFc4ZzVENDBCci0zaFJfYmMxMTM3elJ6T09XNUZzUHRGR1pCRkwxRWZRclRHVHF4SGx1MTVnNElTN1I4bkVNamR1X1hIUG9aWUdYVXlMTDcyVjJNRzJuT1lGdm9DeEIwTHdB?oc=5\" target=\"_blank\">Alphabet stock rises 4% as Anthropic IPO boosts investor optimism</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TradingView</font>",
+      "published": "2026-11-19T08:00:00+00:00",
+      "source": "TradingView"
     }
   ],
   "stock": {
     "ticker": "GOOGL",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-18",
-      "close": 282.489990234375
+      "date": "2026-12-21",
+      "close": 289.95770263671875
     },
     "history": [
-      {
-        "date": "2026-12-10",
-        "close": 271.9800109863281
-      },
       {
         "date": "2026-12-11",
         "close": 268.8500061035156
@@ -76,6 +129,10 @@
       {
         "date": "2026-12-18",
         "close": 282.489990234375
+      },
+      {
+        "date": "2026-12-21",
+        "close": 289.95770263671875
       }
     ],
     "name": "Alphabet Inc."
