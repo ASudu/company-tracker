@@ -2,63 +2,63 @@
   "name": "Microsoft",
   "slug": "microsoft",
   "ticker": "MSFT",
-  "fetched_at": "2026-12-23T18:24:56.305051+00:00",
+  "fetched_at": "2026-12-24T18:03:51.648915+00:00",
   "news": [
     {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created - The Hacker News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0otaFU3enNkQ3owQm9vdUxHQVpNVm9IUVVBcDAyV3pvUkFJMzBTcTNubUZ4SXdHYnItZ3FtTjMzU1NSQWhJM1hoRXZCWHZsVnpLMFV5SzZKdmhNNGFmNTdNbnZpRnZDLTVnWHBJZmdOUDh3em1jck82Sy1Ld00weGtiTQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNT0otaFU3enNkQ3owQm9vdUxHQVpNVm9IUVVBcDAyV3pvUkFJMzBTcTNubUZ4SXdHYnItZ3FtTjMzU1NSQWhJM1hoRXZCWHZsVnpLMFV5SzZKdmhNNGFmNTdNbnZpRnZDLTVnWHBJZmdOUDh3em1jck82Sy1Ld00weGtiTQ?oc=5\" target=\"_blank\">Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>",
-      "published": "2026-12-23T08:06:00+00:00",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29CTGQ0S3c5VmZEUjF6aXktWmdlR3ptRVlaODFPTzhsM0gzMHg5S2dRWDlTZW1IZXJJQXhpSDhBdDBSSEQ1UEYycmItbzg1eEtLVkJKdWdiV3BDNzZjejY4ZGVZUEViNnBnd1hmelJRTFlDaXE0aHZDRFJvYTNkb2x3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPR29CTGQ0S3c5VmZEUjF6aXktWmdlR3ptRVlaODFPTzhsM0gzMHg5S2dRWDlTZW1IZXJJQXhpSDhBdDBSSEQ1UEYycmItbzg1eEtLVkJKdWdiV3BDNzZjejY4ZGVZUEViNnBnd1hmelJRTFlDaXE0aHZDRFJvYTNkb2x3?oc=5\" target=\"_blank\">Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Hacker News</font>",
+      "published": "2026-12-24T06:32:00+00:00",
       "source": "The Hacker News"
     },
     {
-      "title": "I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days. - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlh3TW8tcW1ka0xlcHJtOUQ0c2VSQzRPbVVkZUJIWmkwZEhyQVJSV0ZzNzRXYmV3UXZLU0ZyUXBlMUhLb1cydm9lcEstemRXVElGeGtPRzNiMzJSN2JWSXJuSG1GZkxidFczbURrOTdSdDRaUERoeEw0QUNIMVBKZ2VJNEp1aXlKTnpUVVpzbHA0QVlRRmFLcmwwYWxpbDUw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlh3TW8tcW1ka0xlcHJtOUQ0c2VSQzRPbVVkZUJIWmkwZEhyQVJSV0ZzNzRXYmV3UXZLU0ZyUXBlMUhLb1cydm9lcEstemRXVElGeGtPRzNiMzJSN2JWSXJuSG1GZkxidFczbURrOTdSdDRaUERoeEw0QUNIMVBKZ2VJNEp1aXlKTnpUVVpzbHA0QVlRRmFLcmwwYWxpbDUw?oc=5\" target=\"_blank\">I'm the ex-VP of HR at Microsoft. If you decline a buyout offer, here's what to do in the next 30 days.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-      "published": "2026-12-23T10:00:00+00:00",
-      "source": "Business Insider"
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw - BleepingComputer",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVFxOEh0Vml4V0NnLTRjcVJ2VTY1LVRTMTUwZWh6eUF1enZYbzJ2WlRQRmJSY0VCTXp0VXZQMGZJTzd0dkR5MjNQcURiV0s3dmlUZXI3eVBFZ2pWT1FQbFNLa3FYekUwQmxfQ3JMejBYWVJsR1p1MFNvenVCME1fVXZuVVpqcFFqa2xXcFNZYXFBamhxVkRzV0ZnTk5QN1VRU2lScW42S1l6SVnSAbABQVVfeXFMT0hRWFl2YmZtSEtlLTlVOWJqQ082RVNaZmtCSmxhajFnUDJkNWE1T3NoM09XX2lLVkhVZUZaeG5Sb3poS2Q3TnZtYTFCNkpEY0hCQlhFSTRXWkZBbWFPcWxleFl0aUxvTWV5N1VoN29HMGpJQ28tYmJBd0pULXBxYVFVcW4xZEhpU1F0SzhuR0ttUEhTeVVMZkkySFlxS2NwRHYyOXJXQUQ1bVhvc0Zzd2w?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVFxOEh0Vml4V0NnLTRjcVJ2VTY1LVRTMTUwZWh6eUF1enZYbzJ2WlRQRmJSY0VCTXp0VXZQMGZJTzd0dkR5MjNQcURiV0s3dmlUZXI3eVBFZ2pWT1FQbFNLa3FYekUwQmxfQ3JMejBYWVJsR1p1MFNvenVCME1fVXZuVVpqcFFqa2xXcFNZYXFBamhxVkRzV0ZnTk5QN1VRU2lScW42S1l6SVnSAbABQVVfeXFMT0hRWFl2YmZtSEtlLTlVOWJqQ082RVNaZmtCSmxhajFnUDJkNWE1T3NoM09XX2lLVkhVZUZaeG5Sb3poS2Q3TnZtYTFCNkpEY0hCQlhFSTRXWkZBbWFPcWxleFl0aUxvTWV5N1VoN29HMGpJQ28tYmJBd0pULXBxYVFVcW4xZEhpU1F0SzhuR0ttUEhTeVVMZkkySFlxS2NwRHYyOXJXQUQ1bVhvc0Zzd2w?oc=5\" target=\"_blank\">Microsoft shares mitigations for unpatched Windows SMB flaw</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BleepingComputer</font>",
+      "published": "2026-12-24T10:50:25+00:00",
+      "source": "BleepingComputer"
     },
     {
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Tl9Eel9oX3N1dkpxNEI5QnpMV09fSzBFQ1ZaUnhCY1QtZE5XOW1uSXZITk8wdHYtZjFsN3gzenNhRkZXNGsxUnFxcnBCM2pDaE1HdUtRS0RrMUU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE90Tl9Eel9oX3N1dkpxNEI5QnpMV09fSzBFQ1ZaUnhCY1QtZE5XOW1uSXZITk8wdHYtZjFsN3gzenNhRkZXNGsxUnFxcnBCM2pDaE1HdUtRS0RrMUU?oc=5\" target=\"_blank\">Microsoft boss calls out 'ever-increasing tax' created by new AI models</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
-      "published": "2026-12-21T20:46:23+00:00",
-      "source": "BBC"
+      "title": "Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders - Tom's Hardware",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQy1Ha3h6cGZ3R1FFU2lNSmVXVWk0ejFzTmJYT2RTUXdRMkgzaGVEY21NUVBKTHozNTZyYWtyTUJEVWxFczRoMDRkUF9Oemo2VHRkZ1hHQWlOb09PXzUtZXBYS25mSnJvRHNvWDdZNGd0a3dNQkZGTnBwY1M5YWRaWThDLWhoZ3lZa2xOZGd5TVZLNU5zOTZITDYtbzE5d3A0MGc1ZjU4eEo1QjEzS29WWkEzZEk2S01hNjNacllEN2tYaHRkYTYwdDZYZ3NVVWNPRXZrenRQcEhZb1FJZ3hpekp6Uko4TXdHV0pCZmFpMjBVU0Rma29WQkNFeVZYYnU4eGExSEFlSTRva0lNWUF2Z3drYzVlSlhXSVlzSUdtNDZWZ1FVcGNRYXBSOEUwZUpscHJXTEhzaTdBclZqaTlmcDlncTZZQjBDZThCMnQ2cW1VTHRuUXh3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQy1Ha3h6cGZ3R1FFU2lNSmVXVWk0ejFzTmJYT2RTUXdRMkgzaGVEY21NUVBKTHozNTZyYWtyTUJEVWxFczRoMDRkUF9Oemo2VHRkZ1hHQWlOb09PXzUtZXBYS25mSnJvRHNvWDdZNGd0a3dNQkZGTnBwY1M5YWRaWThDLWhoZ3lZa2xOZGd5TVZLNU5zOTZITDYtbzE5d3A0MGc1ZjU4eEo1QjEzS29WWkEzZEk2S01hNjNacllEN2tYaHRkYTYwdDZYZ3NVVWNPRXZrenRQcEhZb1FJZ3hpekp6Uko4TXdHV0pCZmFpMjBVU0Rma29WQkNFeVZYYnU4eGExSEFlSTRva0lNWUF2Z3drYzVlSlhXSVlzSUdtNDZWZ1FVcGNRYXBSOEUwZUpscHJXTEhzaTdBclZqaTlmcDlncTZZQjBDZThCMnQ2cW1VTHRuUXh3?oc=5\" target=\"_blank\">Microsoft to bring native NVMe driver to Windows 11, dramatically improving SSD performance and reducing CPU usage — new driver ships alongside improvements for SLC drives to Windows Insiders</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Tom's Hardware</font>",
+      "published": "2026-12-24T16:43:48+00:00",
+      "source": "Tom's Hardware"
     },
     {
-      "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPdnNXRmtKZHZ3Z0t5SGUteFRSRTJfdEVZQXdHQXlNVWxVTk1PYlNpWFE0QW0wWE5oMXU5RXBGeWdLeTRpbXNEYWRYbXY5WWlHUl9tRnlMcHU0eXRKZGNnanl5ZEo1bm90TDJ0c3hjN1RmMTlTRUo4YnVPS3Q5RUphcEtRd3VZaGVtSUMyOEVybWhua0FkcjZvbzZFb29Wbzlm?oc=5\" target=\"_blank\">Microsoft Resolves Xbox Outage, Citing Server Issue</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
-      "published": "2026-12-22T19:22:00+00:00",
-      "source": "WSJ"
+      "title": "Microsoft CEO warns AI is 'finding vulnerabilities everywhere' - ABC News - Breaking News, Latest News and Videos",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNUHM0TmE5V25YYVktbmJxU2lhLWFBdHdRaFh6S0taRTBJLVdlWmdSY2Y0R2JINkU5Wk11d3RSRmZEd0ZfbUtJTWstc29TUnFUYlVjV2lUT20yQm9ya2NjaVJ5cVVtdXVhYjlBMXNneWo1aUQzcDgzVTRzSklJQ1RJaThhLXdRODdXSXdlS1RLS1M5VGN5RFRuTUxB0gGfAUFVX3lxTE4wUTk1Ty1JQzlKd28zeFRHUW9tQ0Rvc2UydDNoa1MwdDB6SnZpRlRUVW5XNUhLOXpCckN1TmJEX21kNnZfQkMweERERnRjMXp3QWozeldpWUptUmJMVnVlZ3ZwS3BrdXp6RDI0aWV5UFVkTkFpUXVCZm5oR1N6VVA2RUloUm5XYml6TTVSWFZZczhFbUJvYWF2aVEwWElsaw?oc=5\" target=\"_blank\">Microsoft CEO warns AI is 'finding vulnerabilities everywhere'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOX04zNzc4XzdFWHJZVG1LcGhSSEJ3UEdsUkxodE51SmEtdW1WbWRVZmhCTmVYV21XbW1TT3RxdERhWnhvMWltUEU4MWdXNllNU05WUUVhcGYyQ3VmbnFxUDRTbnhKSE9oaUVyd0JkT1lTa1pOQVQ1WjcwbTAtenhMWHZMMkY0WXhMd1VGLWRlWmRfOXd6QXBCdzR3?oc=5\" target=\"_blank\">Read the conversations between hackers and AI agents as they execute cyberattacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font></li><li><a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1JhZ1Y3WWRTdE11YXpWMm92MjZmUTFYUXdYc3kzNTVyLWYzQTd2S24zUlpxVWhJczJCREVhSEJYanZKbTZYVGtkdDJuYjJ1OV9iTWRxNnlVRmJ2QnB6MDAzZlFBaXRPZ0JodTFqdTQ1bXItSDdDb2M3QUtEZ2M4M1BWQQ?oc=5\" target=\"_blank\">An AI-run attack on 25 financial targets cost about $30, Microsoft says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Next Web</font></li></ol>",
+      "published": "2026-12-21T15:31:13+00:00",
+      "source": "ABC News - Breaking News, Latest News and Videos"
     },
     {
-      "title": "Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXlENnllbm9zR3F4TU9PUklCUW50UGxndEZ4eG81T1lQZUtBajRWMU5SRkJtX3piczQwWHdlVjNlMmR5ZkxkUHRsRHY5WDhTektDUVJMWC1vZHdoOUNkNkotbllFX3BuMjZQTGZLTkpqQ3ctdENyeFAyeWVXT09pUEhFOWFLQzlSRm00QmZfMjg5RFN3OWJaRFBpNA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXlENnllbm9zR3F4TU9PUklCUW50UGxndEZ4eG81T1lQZUtBajRWMU5SRkJtX3piczQwWHdlVjNlMmR5ZkxkUHRsRHY5WDhTektDUVJMWC1vZHdoOUNkNkotbllFX3BuMjZQTGZLTkpqQ3ctdENyeFAyeWVXT09pUEhFOWFLQzlSRm00QmZfMjg5RFN3OWJaRFBpNA?oc=5\" target=\"_blank\">Microsoft CEO warns AI’s advances risk a ‘permanent tax’ on businesses as they try to keep up with cybersecurity threats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-23T12:30:00+00:00",
-      "source": "Yahoo Finance"
+      "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix - The Register",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMzV4Zl9tOHFyQk9sUnZfYURhY2xubjJQOEpwY1RsLU82OENQNng5V1Z5TXFpTXd5VVpHQ3BWaExVc2E2bVF4SVk1ZXE5NXo5Sng5LUlLRzBNUkowc0RYeVBaM1hCZUtHenphSnkzU1hZNk9lbFZUMzVqRXB6QmFpUmtGMVh0eHhvTHMyaVF0VVhjYk1mVGhRNmIwdEVWcEM0STNQd3ZMRFRYOWlndjhzV1ZxX3UteWZUS1QzSmw5N1ExWDJBZ3hka3RodXVMM1I5ZjQtYmhGSQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMzV4Zl9tOHFyQk9sUnZfYURhY2xubjJQOEpwY1RsLU82OENQNng5V1Z5TXFpTXd5VVpHQ3BWaExVc2E2bVF4SVk1ZXE5NXo5Sng5LUlLRzBNUkowc0RYeVBaM1hCZUtHenphSnkzU1hZNk9lbFZUMzVqRXB6QmFpUmtGMVh0eHhvTHMyaVF0VVhjYk1mVGhRNmIwdEVWcEM0STNQd3ZMRFRYOWlndjhzV1ZxX3UteWZUS1QzSmw5N1ExWDJBZ3hka3RodXVMM1I5ZjQtYmhGSQ?oc=5\" target=\"_blank\">Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Register</font>",
+      "published": "2026-12-24T13:18:16+00:00",
+      "source": "The Register"
     },
     {
-      "title": "Broadcom, Microsoft lead Wall Street's 2027 top tech picks - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc29ZRDN0clZLMUNuaWV4elZ4cDY4WHZSZkNjeDQwUWR5VjVNX3dFR3pmeDdZWm41OXJyV3VuZUx1UUtYVHVkazNBczkxbnVsMk8xeWU1cndQRld2bVdBSklUTE04VEs0eEVHdFVsVWg1emlac1pvRDE4QTlVUTVNOV9yM2UzWjhDc3JGMVc4Q25vb3JSbnJHanFaci1ESHp5?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPc29ZRDN0clZLMUNuaWV4elZ4cDY4WHZSZkNjeDQwUWR5VjVNX3dFR3pmeDdZWm41OXJyV3VuZUx1UUtYVHVkazNBczkxbnVsMk8xeWU1cndQRld2bVdBSklUTE04VEs0eEVHdFVsVWg1emlac1pvRDE4QTlVUTVNOV9yM2UzWjhDc3JGMVc4Q25vb3JSbnJHanFaci1ESHp5?oc=5\" target=\"_blank\">Broadcom, Microsoft lead Wall Street's 2027 top tech picks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
-      "published": "2026-12-22T18:39:46+00:00",
-      "source": "CNBC"
+      "title": "NFL Week 16 predictions by Microsoft Copilot AI for every game - USA Today",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPYVliMVJ0Q1piZkt4cDIzLVJzM0oweTdiRzJZQXVvVGpIV3RtQkJtRV84aHRGSGV1QS1oclhPX0RiU0tJbDdDaENMTjN1ODhMREYyWGIwQU5IWE1kSzlEREV6c19rWUFSb09KelhQZnJWblluRmNKYl9oaFBmYjNaZVg3dzRhbFBVeEdnVEdRRlBTYXBYV2JQTWFSRlEwRExORDBoNkFkUXdRRnltVy1jNlk4Zw?oc=5\" target=\"_blank\">NFL Week 16 predictions by Microsoft Copilot AI for every game</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">USA Today</font>",
+      "published": "2026-12-24T11:03:00+00:00",
+      "source": "USA Today"
     },
     {
-      "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials - Cybersecurity Dive",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5\" target=\"_blank\">Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>",
-      "published": "2026-12-22T20:30:11+00:00",
-      "source": "Cybersecurity Dive"
+      "title": "Why Cheyenne Might Say No to Microsoft's $35 Million ‘Christmas Present’ - Cowboy State Daily",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUd0Y3VwSy1VSmNkNHRlOEljRkhOa0hzeG5HQVVGQlpUTHk3cFgxOEstNXk1YVI1UjRQeHlRSnZUdFRpWDdVVWRwd3Z4YThUQkZNWGo4SDJfTU9kZFVkWWFTbmZQMXRRc3UzQm9jU0dyWUZjZjBCUkhNUjJIZlV2bFpETDlIWENsOWpQN1pFSDRWUExZNm1fY2JPR0RiVlNVTThfX2tnNXY4SDBTUGc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUd0Y3VwSy1VSmNkNHRlOEljRkhOa0hzeG5HQVVGQlpUTHk3cFgxOEstNXk1YVI1UjRQeHlRSnZUdFRpWDdVVWRwd3Z4YThUQkZNWGo4SDJfTU9kZFVkWWFTbmZQMXRRc3UzQm9jU0dyWUZjZjBCUkhNUjJIZlV2bFpETDlIWENsOWpQN1pFSDRWUExZNm1fY2JPR0RiVlNVTThfX2tnNXY4SDBTUGc?oc=5\" target=\"_blank\">Why Cheyenne Might Say No to Microsoft's $35 Million ‘Christmas Present’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cowboy State Daily</font>",
+      "published": "2026-12-24T01:01:00+00:00",
+      "source": "Cowboy State Daily"
     },
     {
-      "title": "Satya Nadella may be right about AI’s cyber crisis. He’s just leaving out Microsoft’s own role in creating the mess - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5\" target=\"_blank\">Satya Nadella may be right about AI’s cyber crisis. He’s just leaving out Microsoft’s own role in creating the mess</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
-      "published": "2026-12-22T10:27:00+00:00",
-      "source": "Fortune"
+      "title": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI - TechPowerUp",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVlhcFdnUlA2aG8tUWhKR3UzQjM5OU93WXllVUtBNXIxRFNBd0IzSEc5LVlkdDBmc0dQRjdfelVVZDdNblNoNmM2WWlONWZ3ZU15N2xVWHQ3VnhURGFCWTNXOFFmRHNMczNtNjF5azBmei1qZ2ZOU0htckxlLV9EaVY1aEpQNG00elIyYk0tU2xxb2tXeVdNYVZSdU9vT1ZyNFhRR01PM0dPd9IBrwFBVV95cUxQZnlWNS1weUtScXJINHJFTWRkRXVKRnF2WkIyNE90ZHJZTV9QZm5vNF82b0hOQVNzc1BwTXR5bHBaWm9KZ0I0U1lGT0dkVkdQSFlSNFNwbjRmSzFGT2FLZTYzMVFyd2EwM2x5SnlLYVNxMklRazk5cFB6LXc1c2NlUUNrZjN2QUE1QTI0S05hbU82UkFhcU4wQi1HeXE4cHRvVTlhVEtSMDdoQ0txUTVz?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVlhcFdnUlA2aG8tUWhKR3UzQjM5OU93WXllVUtBNXIxRFNBd0IzSEc5LVlkdDBmc0dQRjdfelVVZDdNblNoNmM2WWlONWZ3ZU15N2xVWHQ3VnhURGFCWTNXOFFmRHNMczNtNjF5azBmei1qZ2ZOU0htckxlLV9EaVY1aEpQNG00elIyYk0tU2xxb2tXeVdNYVZSdU9vT1ZyNFhRR01PM0dPd9IBrwFBVV95cUxQZnlWNS1weUtScXJINHJFTWRkRXVKRnF2WkIyNE90ZHJZTV9QZm5vNF82b0hOQVNzc1BwTXR5bHBaWm9KZ0I0U1lGT0dkVkdQSFlSNFNwbjRmSzFGT2FLZTYzMVFyd2EwM2x5SnlLYVNxMklRazk5cFB6LXc1c2NlUUNrZjN2QUE1QTI0S05hbU82UkFhcU4wQi1HeXE4cHRvVTlhVEtSMDdoQ0txUTVz?oc=5\" target=\"_blank\">Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechPowerUp</font>",
+      "published": "2026-12-24T02:35:41+00:00",
+      "source": "TechPowerUp"
     }
   ],
   "product_launches": [
@@ -91,25 +91,21 @@
       "source": "The Verge"
     },
     {
-      "title": "Amazon Challenges Microsoft With Document, Spreadsheet Apps - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1F6SFVIcldpMElPTGg3TXNaemwzRVA1azVreEFjS0NaUUJFX0VIUExsWEJvR2FDa3hpRGtBVWJ4MWpSRzdsYU00TnFYZlRXdkRiNjl2VjNyaURFZl9UR3dHSl9VOEZWU1ZuRkItZXVmVHphc0NmZzhZTGgxOEJHNjJ4d010S2Z3ZjNVODFGQXg0SjVEU0xIZWpYdEQ2ZS1vY1gzRmNwLWtvUjBTWlE?oc=5\" target=\"_blank\">Amazon Challenges Microsoft With Document, Spreadsheet Apps</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
-      "published": "2026-11-30T08:00:00+00:00",
-      "source": "Bloomberg.com"
+      "title": "Microsoft Advertising Launches Product Explorer - Search Engine Journal",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczlkYm5PT2IzT3RiWVFfY0FET1l2V1FTSm92clFMaEl6YlJtVVA0NHJhYWE2YUNTaEFzQTJRNTJkdkpOUmdqSzdrR3ZtLXRMOFZHTlVkMDI0akdHak5ZYWUxRThXdVpsSVRFOVdCaG9uNWh2RzQ4VGotdjBIWHlBSGwxRWlCWGd6UlhLU0pRbkRZeTRrOEE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQczlkYm5PT2IzT3RiWVFfY0FET1l2V1FTSm92clFMaEl6YlJtVVA0NHJhYWE2YUNTaEFzQTJRNTJkdkpOUmdqSzdrR3ZtLXRMOFZHTlVkMDI0akdHak5ZYWUxRThXdVpsSVRFOVdCaG9uNWh2RzQ4VGotdjBIWHlBSGwxRWlCWGd6UlhLU0pRbkRZeTRrOEE?oc=5\" target=\"_blank\">Microsoft Advertising Launches Product Explorer</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Search Engine Journal</font>",
+      "published": "2026-06-15T07:00:00+00:00",
+      "source": "Search Engine Journal"
     }
   ],
   "stock": {
     "ticker": "MSFT",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-23",
-      "close": 458.5150146484375
+      "date": "2026-12-24",
+      "close": 466.6300048828125
     },
     "history": [
-      {
-        "date": "2026-12-15",
-        "close": 422.2799987792969
-      },
       {
         "date": "2026-12-16",
         "close": 422.2900085449219
@@ -127,8 +123,16 @@
         "close": 458.760009765625
       },
       {
+        "date": "2026-12-22",
+        "close": 458.9100036621094
+      },
+      {
         "date": "2026-12-23",
-        "close": 458.5150146484375
+        "close": 460.2099914550781
+      },
+      {
+        "date": "2026-12-24",
+        "close": 466.6300048828125
       }
     ],
     "name": "Microsoft Corporation"

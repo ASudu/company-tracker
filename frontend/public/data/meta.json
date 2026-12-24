@@ -2,56 +2,14 @@
   "name": "Meta",
   "slug": "meta",
   "ticker": "META",
-  "fetched_at": "2026-12-23T18:25:03.163039+00:00",
+  "fetched_at": "2026-12-24T18:03:58.546476+00:00",
   "news": [
     {
-      "title": "Meta is ‘glasslighting’ me on smart glasses privacy - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1ByTXF5WkhjMkswVGlFREhscHkwVGppM0xiNFliMXNtREctVEI5TlEyaGcydmdJdXhHN0phb2g0LXpLVW14S0VIVVZKUlQwNkxoeFNXN1VCbmxmOU1FRHhJWGQ3VjItWTJQVFVSZ25ZWDFSVS1fU2ZwS2w3bG9JbkFITkY2Z1NJYUF0V1puODd1OE40MDRxSGNBcXpoSXBwNWI0YnhISWdfWjlzTTNzQw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPc1ByTXF5WkhjMkswVGlFREhscHkwVGppM0xiNFliMXNtREctVEI5TlEyaGcydmdJdXhHN0phb2g0LXpLVW14S0VIVVZKUlQwNkxoeFNXN1VCbmxmOU1FRHhJWGQ3VjItWTJQVFVSZ25ZWDFSVS1fU2ZwS2w3bG9JbkFITkY2Z1NJYUF0V1puODd1OE40MDRxSGNBcXpoSXBwNWI0YnhISWdfWjlzTTNzQw?oc=5\" target=\"_blank\">Meta is ‘glasslighting’ me on smart glasses privacy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Verge</font>",
-      "published": "2026-12-23T12:30:00+00:00",
-      "source": "The Verge"
-    },
-    {
-      "title": "Meta smart glasses could face Dutch ban over privacy backlash - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5\" target=\"_blank\">Meta smart glasses could face Dutch ban over privacy backlash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-23T14:01:35+00:00",
-      "source": "Reuters"
-    },
-    {
-      "title": "Smart glasses face growing global privacy pushback - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5\" target=\"_blank\">Smart glasses face growing global privacy pushback</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "2026-12-23T14:00:48+00:00",
-      "source": "Reuters"
-    },
-    {
-      "title": "I Put Both Meta’s and Google’s AI Agents on My Face - WIRED",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2s0dnBTUVpmYVdwbk1xdUk0UlBDZ3VMOVJIU2MyV1dsdGFsX295RG55VFp3OC14eGZQaUN6R2xhQVVrbmdxM0VSYW54X29uOVpmMVo1eU16bFN4YXhhekdxSTQ4VFZnWWo1M2pKVUZWN2xhTFlIRUk2RC1TRVZrS3dydw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2s0dnBTUVpmYVdwbk1xdUk0UlBDZ3VMOVJIU2MyV1dsdGFsX295RG55VFp3OC14eGZQaUN6R2xhQVVrbmdxM0VSYW54X29uOVpmMVo1eU16bFN4YXhhekdxSTQ4VFZnWWo1M2pKVUZWN2xhTFlIRUk2RC1TRVZrS3dydw?oc=5\" target=\"_blank\">I Put Both Meta’s and Google’s AI Agents on My Face</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WIRED</font>",
-      "published": "2026-12-23T10:00:00+00:00",
-      "source": "WIRED"
-    },
-    {
-      "title": "Coinbase launches connector in Meta's Muse AI assistant - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEJIcVVHUmVxNWpJYkx1UEFEX3A0Z0pHNThTZ1JvbEk5aDJuckJ0elRsc21aVFNPeklqQ0NXekhpemlrLXFvUldtSlZzeWFmaG02MHNKYXcxbWQ0UDIwdmFOSjEzaHVNci0tc0FuVkZXOUJ2djh4Q0N3Xzk2VVd1c3U3X0hZMDlfbXhjbHRzbmpLWXRfYjd4cVNmeDlmRVpPZEQ1blNn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPMEJIcVVHUmVxNWpJYkx1UEFEX3A0Z0pHNThTZ1JvbEk5aDJuckJ0elRsc21aVFNPeklqQ0NXekhpemlrLXFvUldtSlZzeWFmaG02MHNKYXcxbWQ0UDIwdmFOSjEzaHVNci0tc0FuVkZXOUJ2djh4Q0N3Xzk2VVd1c3U3X0hZMDlfbXhjbHRzbmpLWXRfYjd4cVNmeDlmRVpPZEQ1blNn?oc=5\" target=\"_blank\">Coinbase launches connector in Meta's Muse AI assistant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-23T17:08:47+00:00",
-      "source": "Yahoo Finance"
-    },
-    {
-      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation - Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHlNaHVCVXpGOUdWVVh2TTcxMTk3dmZfNUREcUc3bURNZ2tGcjhUalM2NzZoSkFMNWRqN3VsX3l6c2N4TUxLLWxZWTctSjlkOHRNQjlRRlVfWE4zUUdHM1ZEYzVXa2RLaS1RM3ZITy1RSWk0d044c2F0MnNXdE9qOG5IVQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNOHlNaHVCVXpGOUdWVVh2TTcxMTk3dmZfNUREcUc3bURNZ2tGcjhUalM2NzZoSkFMNWRqN3VsX3l6c2N4TUxLLWxZWTctSjlkOHRNQjlRRlVfWE4zUUdHM1ZEYzVXa2RLaS1RM3ZITy1RSWk0d044c2F0MnNXdE9qOG5IVQ?oc=5\" target=\"_blank\">US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo! Finance Canada</font>",
-      "published": "2026-12-23T17:53:57+00:00",
-      "source": "Yahoo! Finance Canada"
-    },
-    {
-      "title": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOamt2UDFCUGYwMHVoZDZsZmRWc1hMX1FESVBPNW1ZT1BMWWR5bFQ1RDk0NGQtd1ZLUDE3czhuazh3eUFSVzlTVXNSZkMxNC1DVmJJMVpNZEVtOUJGZzJoOEUwUUlKWWVMNGdfTUp4NXd6eWJBd2ZhMGxSZ2dYSFNNSDVheWtCM0IwQWFKV0JIeF83QVgxM2c?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOamt2UDFCUGYwMHVoZDZsZmRWc1hMX1FESVBPNW1ZT1BMWWR5bFQ1RDk0NGQtd1ZLUDE3czhuazh3eUFSVzlTVXNSZkMxNC1DVmJJMVpNZEVtOUJGZzJoOEUwUUlKWWVMNGdfTUp4NXd6eWJBd2ZhMGxSZ2dYSFNNSDVheWtCM0IwQWFKV0JIeF83QVgxM2c?oc=5\" target=\"_blank\">Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
-      "published": "2026-12-23T17:15:00+00:00",
-      "source": "Yahoo Finance"
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3kwTmZ0QUV3TVBXNUNSOEVtNzJxMUFIa3JWYlUyYXZsaHctaHE5X3F6WmEwc3NzM0hrQ0NLLTBBbThaM2ZhZEp1eUZoamg3QWdadDR0blJfeVlrUG96dVctMWQ3cGp6TkQ5aVhWM0taMk9fR1B0U0NhLVF6WGwtbEh2WnpzWUQzc1lVaXJmYVFrdTZa0gGaAUFVX3lxTE5pYlE1bVF2YWxDemJkYlFqQU1aTGhuWWtwR1ZrT3gwTHNOdjNhS2xrWnVkTnBpWUsxNVVTcG41VlRJRzFrNWpvaHo1V1Zac1dlMzd0UHRma2dHVlFpZFB6ZUswYUl5ay1LZ1RldkZxMm9RV0NiamJ1elpNMUdmVGMxcWdwdHNpTjBaVWFCRHNFek5VZ1Z0Ti1ZQmc?oc=5",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3kwTmZ0QUV3TVBXNUNSOEVtNzJxMUFIa3JWYlUyYXZsaHctaHE5X3F6WmEwc3NzM0hrQ0NLLTBBbThaM2ZhZEp1eUZoamg3QWdadDR0blJfeVlrUG96dVctMWQ3cGp6TkQ5aVhWM0taMk9fR1B0U0NhLVF6WGwtbEh2WnpzWUQzc1lVaXJmYVFrdTZa0gGaAUFVX3lxTE5pYlE1bVF2YWxDemJkYlFqQU1aTGhuWWtwR1ZrT3gwTHNOdjNhS2xrWnVkTnBpWUsxNVVTcG41VlRJRzFrNWpvaHo1V1Zac1dlMzd0UHRma2dHVlFpZFB6ZUswYUl5ay1LZ1RldkZxMm9RV0NiamJ1elpNMUdmVGMxcWdwdHNpTjBaVWFCRHNFek5VZ1Z0Ti1ZQmc?oc=5\" target=\"_blank\">Meta ordered to halt sales of smart glasses in the Netherlands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDFzQm9vby0wMnZVWUlMTkdiMTFublI0RzJNZWtoVm1yV3lPMlR4VS1SZ3VNa19ZMXNfckVfMTFhbVJnMVg5dGNxSlRTTTRRX3pFcjNLNkZBdUZUUmVXUlk4WEYxX1B6Qll5UjdObWJWRjhMMjZMRkxwMDhFc2xIY1RnRmtyc2lQMDk0bUZkLVQxS0l0WmVoZ2VJRFYzX3YzUVFrTndjRDJVamZjTnd1MUR4ck1IaWxmSTFKUE13?oc=5\" target=\"_blank\">Dutch court bans sale of Meta smart glasses over personal privacy concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Guardian</font></li><li><a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE02amlUTnM4U0JNR09reU5iTDZWRHY1VGVwalBUbmh3OExZeVJ5T3pOSmVWejY4NDFmUkVGeXRLS2p6eDU0TzcyWWY0NmJuaG9IbzBuZ1RXYmRGLTY1UXFNbnZ4M2d6LXh1TUhVd1JqbkNZQzd2eG93V3lsNFYxUQ?oc=5\" target=\"_blank\">Dutch court orders Meta to stop selling smart glasses over privacy infringement</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNN</font></li><li><a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5\" target=\"_blank\">Sale of Meta smart glasses banned in Netherlands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font></li><li><a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5\" target=\"_blank\">Meta ordered to halt sales of smart glasses in the Netherlands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font></li><li><a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNMUtwdi1rRC03Q2RhMGtqb2dhVWFuUkJLRjFRNVF1cUI4MjAzVkplRGNzSG9ubEJkNGNYSEtqb3FPREVYQUEyTzVrS3dLOURRVWxQLXg5MlFWZHZKUVRqLXp5V0I4VDJuVG9LODFPTjUzS0xiczJRUG1jbUQ4MlhHM1JTYjFCSG13SFF5ZlJXLWZkNFVZdm1weUZSVWVxbURhdG1RUUYxOFZvTV83?oc=5\" target=\"_blank\">Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font></li><li><a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQMUFTR2Njci1LOWZLMEp5eWRuOFpPR1JSTFhIOWJkWUhnbmxJNE1kWkJVdG9vek9UdElwaTNuSTFqdjdXR1UtTU5JbGZ6dE1HNC13R3dUdGlCMnU3QUFmZnc2ZmFWUklrZkZCcG9ibktlcEQ4YlpvRW1FMFR0dXlkVkNHcm9UeW1oY0xvMm9jTDNTakZaMGpqUTZTSWN1U0VMZTAySzctV0lzYmg2YUNBelJVX29HQdIBuwFBVV95cUxQUzFkdVBFUGRBUEVWTjBheFc4MGJMeHdLVXhkdE9wTXFrdW1nOENvdkxTcHJiSEhheVhoSDBiOWJERU1PYklrZUdZemVvdVpnLWNLY2JCbnVMazlLVm1vSkF3aGFWRTZ1MEl5bkNUakRvOWgzWUtxbnVDcDVBN1BQMmFCaDdsTi1zMUxadXdrWXRYNE5RX25Wdmdoc1VuMHJpdTE3TFZzWm16U1Y0NTN3WEVQQkhadmtLUE9V?oc=5\" target=\"_blank\">Dutch court orders Meta to halt sales of smart glasses over privacy fears</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al Jazeera</font></li><li><a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxOUS1zRG9kU1JJZzJ2S21tUU5IVm5BdHhjN04yMkwzQzFwd281VTZsdWJ1QThwU3FmeFIxQTBEVlcxMGp2WTRuY2I5V2p2bDIyeWN3UEVLQ3g5SEdic2ZKc0NTdjNVWWtndUZoaTB6YXBHYm53dS01cTBjejVQWlRMdlF0amYtQQ?oc=5\" target=\"_blank\">Meta to Appeal Dutch Ban on Smartglasses Sale</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font></li><li><a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFRLeUc2VXRxSGs1YWtvRzZmN0NtMG1sZkJmakZkaWM3cHplbEFOTXE2alBvREw3VjZjT3dwWVVUNUtpSDRBTnVLdW1fNzhkNTJsRFZUWkVnaXprNWY4aWUzLTRrQUZObGFWVlhpemhSTnB2TFBCMENJX3lnOTBFcV9Wc2xFQzM5eGNOVDJENGdfWGJqSEgzTmJB0gGaAUFVX3lxTE5CQkJfNXhjUk45dkZ3QXNjWm9sVE02c2p0blJVS294MnlhMHJoOGsxaGJscnJqNGxnZGdfcDdDcy1KMXM5X1hWWVhqWmVDLWtEMnJHa0JfQXpLZEhGN1ZGS3FpdWJ0V1dBY2p0Nm1lV2VZR0duZzlEM3cxVjVSaG84TTN6YUpaUktOOVNhS2Rnbmx4NXE1djA1aGc?oc=5\" target=\"_blank\">Meta ordered to stop selling smart glasses in the Netherlands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DW.com</font></li></ol>",
+      "published": "2026-12-24T11:39:39+00:00",
+      "source": "CNBC"
     },
     {
       "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users - CNBC",
@@ -59,6 +17,48 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5\" target=\"_blank\">AI enters its voice era as OpenAI, Anthropic and Meta vie to win users</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CNBC</font>",
       "published": "2026-12-23T12:00:01+00:00",
       "source": "CNBC"
+    },
+    {
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography - Engineering at Meta",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlJfb3U0V19PNnhwanJjQ3MydEFfUTBGT0FmczJVRktQQmdEdTFlZWhTMU05RXR2OHlFMG1FUEtoZGdSaWNtMU5nenBKTzFfanRoemlYRnFJZkFTMmFIYUtnSVRLLUQwa0R2NmdPWjI1ZHdSWnVtR3RzMkZNLU4wQk9KRElvaWhsOXNsdFlnV3dpWWpfOC11a2VGMFJwUmNsenA0ODFlc2o?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNlJfb3U0V19PNnhwanJjQ3MydEFfUTBGT0FmczJVRktQQmdEdTFlZWhTMU05RXR2OHlFMG1FUEtoZGdSaWNtMU5nenBKTzFfanRoemlYRnFJZkFTMmFIYUtnSVRLLUQwa0R2NmdPWjI1ZHdSWnVtR3RzMkZNLU4wQk9KRElvaWhsOXNsdFlnV3dpWWpfOC11a2VGMFJwUmNsenA0ODFlc2o?oc=5\" target=\"_blank\">Accelerating Meta’s Migration to Post-Quantum Cryptography</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Engineering at Meta</font>",
+      "published": "2026-12-21T17:06:58+00:00",
+      "source": "Engineering at Meta"
+    },
+    {
+      "title": "Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUm0wcWtHbmxRNTl0QVRlSWY3VXB0Qmx5emRJbm1qanlfMU42Z1NhZFBwSUc2ZThrUlNBSFRjbGkzNE9DNV9UX2pEcnJoVXFXb3NuTlJHMDBTRFEwV3hydDl6NllXbFd0ZFp4OGhuVXVLMXlqVmRESThB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5OUm0wcWtHbmxRNTl0QVRlSWY3VXB0Qmx5emRJbm1qanlfMU42Z1NhZFBwSUc2ZThrUlNBSFRjbGkzNE9DNV9UX2pEcnJoVXFXb3NuTlJHMDBTRFEwV3hydDl6NllXbFd0ZFp4OGhuVXVLMXlqVmRESThB?oc=5\" target=\"_blank\">Why Meta’s Smart Glasses Sales Ban Is a Warning Shot for the Stock</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "published": "2026-12-24T16:35:00+00:00",
+      "source": "Barron's"
+    },
+    {
+      "title": "Dutch court rules Meta smart glasses illegal - upi",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWNNNmtpbkZmNWFJZlVQM0x0enpHN0VlNWc3dEMzenUzb19TbXRxNExhblNmZGJlbzNNT1FMTWd5MUlxcXd0eV9xeTNNZTFhZlloTTVTVmJtSWwtM1djYWlOSXpCbEJ0Z0FaMmh1Z3laNEV0SkplamsyWUxvbmdRaFluZVEybkJBUDUyc3hwVDdhc2tISWJCMXNJOXhFaDNsT3liNklHSdIBrAFBVV95cUxNYkdoR1J6S2tJMUVoRUJ1clcxbndlSThmN0xtYkp5dmU5Zl9reGdNQkV1SUJBSVVCeFpyOVF0UVR0VEo3SUkzRFBXdWJSNW9WNUUweHdobG9YYlBSZWctOTg2R1NQMEg0S2trWnY1WXdBQmJnM0JPUm5ZbjlxTmU5UlJYZDNLRlgxZ2p2dDN2UnNKbUpCYjB4eExxaHFocVNfZ05od2xTSkJjakFn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWNNNmtpbkZmNWFJZlVQM0x0enpHN0VlNWc3dEMzenUzb19TbXRxNExhblNmZGJlbzNNT1FMTWd5MUlxcXd0eV9xeTNNZTFhZlloTTVTVmJtSWwtM1djYWlOSXpCbEJ0Z0FaMmh1Z3laNEV0SkplamsyWUxvbmdRaFluZVEybkJBUDUyc3hwVDdhc2tISWJCMXNJOXhFaDNsT3liNklHSdIBrAFBVV95cUxNYkdoR1J6S2tJMUVoRUJ1clcxbndlSThmN0xtYkp5dmU5Zl9reGdNQkV1SUJBSVVCeFpyOVF0UVR0VEo3SUkzRFBXdWJSNW9WNUUweHdobG9YYlBSZWctOTg2R1NQMEg0S2trWnY1WXdBQmJnM0JPUm5ZbjlxTmU5UlJYZDNLRlgxZ2p2dDN2UnNKbUpCYjB4eExxaHFocVNfZ05od2xTSkJjakFn?oc=5\" target=\"_blank\">Dutch court rules Meta smart glasses illegal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">upi</font>",
+      "published": "2026-12-24T14:11:38+00:00",
+      "source": "upi"
+    },
+    {
+      "title": "Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0RCdC0xc0RxaGpFdHNSQzMzX01lY29aZkJ0LUZxaGlxYlpLcElPT21CLWJnLVpncUMzaTZYNkUzdFJRcTNLSy13Y0NoZjJNckNEcnJoWHZqRkZaODhldlM5cDkyS3YxZm9JWi1uenZhc1hxM3BKVGMwQ2tka19WR0Y2ZXpfTjRIOFcwUlpFNG9XU21Lb3RrLWtB?oc=5\" target=\"_blank\">Meta Platforms (META) Shares Soared Following Launch of Consumer AI Agent Muse</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-24T16:13:24+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Meta Smart Glasses Banned in Netherlands on Privacy Concerns - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOM0J3UnlaWjBDbk02Q3M4RWxRNjJIYzVCcVNkRktBSndmUG5HVExQQU9hb0tPaDAxZmE1akhYQVROWXNxRFQtTGRJXzM0eHhwbThJT3ZxbmRxZEtOUVlYWFljaWpYWGtldGJuVG5tdFZRLXRTVVFsd09KYUV5QlBGTXFCY2RaVl9SUktOUzJTeW1DNkktemhIM0VTUTJMRHVLdVl2VU0tNXdkWHFGdF9rSkdzSGhIVVVsZ2xvLTBsQQ?oc=5\" target=\"_blank\">Meta Smart Glasses Banned in Netherlands on Privacy Concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+      "published": "2026-12-24T16:12:56+00:00",
+      "source": "Bloomberg.com"
+    },
+    {
+      "title": "Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRjhBdDY1djkydFZybXZheUpVYWtUckt5Z3ZtM0F3SV8zNGxLV1ZuNE8zMG5EZXlhenVnQU9IVGNCRFlRcG1XM1E0Ym5wcUNfSHJ5VnNlb1hmQ0RrS1FkcjRBNEx0WnNpSHNaNnBKdWx3bkpfLVUyclplMHUtaFEzZEJmQWdLYXVSaHdj?oc=5\" target=\"_blank\">Meta Smart Glasses Sales Banned In Netherlands Over Privacy Concerns</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investor's Business Daily</font>",
+      "published": "2026-12-24T15:45:00+00:00",
+      "source": "Investor's Business Daily"
     }
   ],
   "product_launches": [
@@ -77,13 +77,6 @@
       "source": "Entrepreneur"
     },
     {
-      "title": "Introducing Meta VR Glasses, A New Era for Virtual Reality - www.meta.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5ZzFINlR6Sk8tRV9CazNxcENKa2JDb1lVdC0zU3g0bVRPeTlqMXpydjlRWFd3dWo0N1JndjIxN0dIcnl0UjllWHVKRDhHbmRCT2VDc1ZyTjlwRWp0bGQ5NG5IaFRKS3Vsdm9wQVY4MW9ZNDRwR3Qw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFB5ZzFINlR6Sk8tRV9CazNxcENKa2JDb1lVdC0zU3g0bVRPeTlqMXpydjlRWFd3dWo0N1JndjIxN0dIcnl0UjllWHVKRDhHbmRCT2VDc1ZyTjlwRWp0bGQ5NG5IaFRKS3Vsdm9wQVY4MW9ZNDRwR3Qw?oc=5\" target=\"_blank\">Introducing Meta VR Glasses, A New Era for Virtual Reality</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.meta.com</font>",
-      "published": "2026-09-23T07:00:00+00:00",
-      "source": "www.meta.com"
-    },
-    {
       "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses - New York Post",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5\" target=\"_blank\">Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
@@ -96,20 +89,23 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT05BenRoT0RlNWlVT2RJdXVhem84TFg3dXppWGU4Z0JwVTQyUk9neHJSS1BySFBVeXJ5TEIwZ1BGU3JUTzNSY3BWNkNUcDV2OWYwamxPNXJTWFg3anFsNl8xSjhxbUZ1aDJFUnhPeFZRa1hrUkRQRVBfM0JNVGVnX3ZOMVFJMU9aZkhqYmt3TWd2bnJzdGwyVHNWRjZUaE8tVHZNUF9QRG1fd3RhbHNNWlYtN19yaWpNQ2dn?oc=5\" target=\"_blank\">Launch: Telekom offers Meta Ray-Ban Display</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Deutsche Telekom</font>",
       "published": "2026-10-13T07:00:00+00:00",
       "source": "Deutsche Telekom"
+    },
+    {
+      "title": "Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed? - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xREdXajRJcG01VmcwX1BnTks1RUVacmtmZEg0VDI2eU1fMFNfU1ppQlVvY2tmRnlXQndSVFo3UWJpVXVqUXJvZDhHM3RBSW5iNGlqdFNNZmhDNV9TREd6T3R3aTFzQQ?oc=5\" target=\"_blank\">Meta's Muse Charm AI wearable launches for $299. Can it succeed where others failed?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Mashable</font>",
+      "published": "2026-12-01T22:53:19+00:00",
+      "source": "Mashable"
     }
   ],
   "stock": {
     "ticker": "META",
     "currency": "USD",
     "latest": {
-      "date": "2026-12-23",
-      "close": 729.8099975585938
+      "date": "2026-12-24",
+      "close": 736.8900146484375
     },
     "history": [
-      {
-        "date": "2026-12-15",
-        "close": 657.719970703125
-      },
       {
         "date": "2026-12-16",
         "close": 677.9099731445312
@@ -127,8 +123,16 @@
         "close": 722.489990234375
       },
       {
+        "date": "2026-12-22",
+        "close": 732.0399780273438
+      },
+      {
         "date": "2026-12-23",
-        "close": 729.8099975585938
+        "close": 730.219970703125
+      },
+      {
+        "date": "2026-12-24",
+        "close": 736.8900146484375
       }
     ],
     "name": "Meta Platforms, Inc."
