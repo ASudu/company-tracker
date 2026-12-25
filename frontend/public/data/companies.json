@@ -1,113 +1,113 @@
 {
-  "generated_at": "2026-12-24T18:04:28.596369+00:00",
+  "generated_at": "2026-12-25T18:05:02.082785+00:00",
   "companies": [
     {
       "name": "Apple",
       "slug": "apple",
       "ticker": "AAPL",
-      "last_updated": "2026-12-24T18:03:49.706544+00:00"
+      "last_updated": "2026-12-25T18:04:26.116969+00:00"
     },
     {
       "name": "Microsoft",
       "slug": "microsoft",
       "ticker": "MSFT",
-      "last_updated": "2026-12-24T18:03:51.648915+00:00"
+      "last_updated": "2026-12-25T18:04:28.330836+00:00"
     },
     {
       "name": "Alphabet",
       "slug": "alphabet",
       "ticker": "GOOGL",
-      "last_updated": "2026-12-24T18:03:53.865790+00:00"
+      "last_updated": "2026-12-25T18:04:30.320786+00:00"
     },
     {
       "name": "Amazon",
       "slug": "amazon",
       "ticker": "AMZN",
-      "last_updated": "2026-12-24T18:03:56.207921+00:00"
+      "last_updated": "2026-12-25T18:04:32.400873+00:00"
     },
     {
       "name": "Meta",
       "slug": "meta",
       "ticker": "META",
-      "last_updated": "2026-12-24T18:03:58.546476+00:00"
+      "last_updated": "2026-12-25T18:04:34.561797+00:00"
     },
     {
       "name": "NVIDIA",
       "slug": "nvidia",
       "ticker": "NVDA",
-      "last_updated": "2026-12-24T18:04:01.351819+00:00"
+      "last_updated": "2026-12-25T18:04:36.894741+00:00"
     },
     {
       "name": "Johnson & Johnson",
       "slug": "johnson-and-johnson",
       "ticker": "JNJ",
-      "last_updated": "2026-12-24T18:04:03.974186+00:00"
+      "last_updated": "2026-12-25T18:04:39.156522+00:00"
     },
     {
       "name": "Vertex Pharmaceuticals",
       "slug": "vertex-pharmaceuticals",
       "ticker": "VRTX",
-      "last_updated": "2026-12-24T18:04:06.225002+00:00"
+      "last_updated": "2026-12-25T18:04:41.308233+00:00"
     },
     {
       "name": "Insilico Medicine",
       "slug": "insilico-medicine",
       "ticker": null,
-      "last_updated": "2026-12-24T18:04:08.086250+00:00"
+      "last_updated": "2026-12-25T18:04:43.047981+00:00"
     },
     {
       "name": "Amgen",
       "slug": "amgen",
       "ticker": "AMGN",
-      "last_updated": "2026-12-24T18:04:10.431017+00:00"
+      "last_updated": "2026-12-25T18:04:45.103636+00:00"
     },
     {
       "name": "Alcon",
       "slug": "alcon",
       "ticker": "ALC",
-      "last_updated": "2026-12-24T18:04:12.615001+00:00"
+      "last_updated": "2026-12-25T18:04:47.146830+00:00"
     },
     {
       "name": "TCS",
       "slug": "tcs",
       "ticker": "TCS.NS",
-      "last_updated": "2026-12-24T18:04:14.970219+00:00"
+      "last_updated": "2026-12-25T18:04:49.231232+00:00"
     },
     {
       "name": "SBI",
       "slug": "sbi",
       "ticker": "SBIN.NS",
-      "last_updated": "2026-12-24T18:04:17.171463+00:00"
+      "last_updated": "2026-12-25T18:04:51.301413+00:00"
     },
     {
       "name": "Infosys",
       "slug": "infosys",
       "ticker": "INFY",
-      "last_updated": "2026-12-24T18:04:19.470071+00:00"
+      "last_updated": "2026-12-25T18:04:53.450841+00:00"
     },
     {
       "name": "IDFC First Bank",
       "slug": "idfc-first-bank",
       "ticker": "IDFCFIRSTB.NS",
-      "last_updated": "2026-12-24T18:04:21.712165+00:00"
+      "last_updated": "2026-12-25T18:04:55.623076+00:00"
     },
     {
       "name": "Yes Bank",
       "slug": "yes-bank",
       "ticker": "YESBANK.NS",
-      "last_updated": "2026-12-24T18:04:23.981571+00:00"
+      "last_updated": "2026-12-25T18:04:57.814291+00:00"
     },
     {
       "name": "Torrent Pharamceuticals",
       "slug": "torrent-pharamceuticals",
       "ticker": "TORNTPHARM.NS",
-      "last_updated": "2026-12-24T18:04:26.306696+00:00"
+      "last_updated": "2026-12-25T18:04:59.853840+00:00"
     },
     {
       "name": "Mahindra & Mahindra",
       "slug": "mahindra-and-mahindra",
       "ticker": "M&M.NS",
-      "last_updated": "2026-12-24T18:04:28.595668+00:00"
+      "last_updated": "2026-12-25T18:05:02.082246+00:00"
     }
   ]
 }
