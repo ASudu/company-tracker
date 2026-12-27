@@ -2,9 +2,102 @@
   "name": "Meta",
   "slug": "meta",
   "ticker": "META",
-  "fetched_at": "2026-12-26T17:08:42.271984+00:00",
-  "news": [],
-  "product_launches": [],
+  "fetched_at": "2026-12-27T17:37:57.550152+00:00",
+  "news": [
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5\" target=\"_blank\">Sale of Meta smart glasses banned in Netherlands</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>",
+      "published": "2026-12-24T16:40:54+00:00",
+      "source": "BBC"
+    },
+    {
+      "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5\" target=\"_blank\">Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+      "published": "2026-12-25T11:23:00+00:00",
+      "source": "Business Insider"
+    },
+    {
+      "title": "Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUowM29OUzZWemx2Wk1EQUtyMjdMWXVHMUs5dEE5SmxKamQ5ZC05c3hFM3JLQjBIcTRNRVg5ZG40MFlOTmllZnkzZURkSEUwTzJXWnNJS2tXeVJoQi1jNFp2WDdMT19VVU43YS1PQUhwc1E2bnFkU2dvVFhyMHB2dDdaSWFEU2dpOWdpNDlnOXV0Wm85SGNuNlczUEpHdmVqZ2pn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQdUowM29OUzZWemx2Wk1EQUtyMjdMWXVHMUs5dEE5SmxKamQ5ZC05c3hFM3JLQjBIcTRNRVg5ZG40MFlOTmllZnkzZURkSEUwTzJXWnNJS2tXeVJoQi1jNFp2WDdMT19VVU43YS1PQUhwc1E2bnFkU2dvVFhyMHB2dDdaSWFEU2dpOWdpNDlnOXV0Wm85SGNuNlczUEpHdmVqZ2pn?oc=5\" target=\"_blank\">Jim Cramer: “The Domestic Users of Semiconductors Are the Winners.” That’s Good News for Meta and Microsoft</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-27T16:07:23+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSGxSSG1OM0xLa1pER0RtVFQ4bWNGYnJTVjFiNzIwR1EzZTFfdmZGU2gtZHJucjZrTEhoQV9kUTdNeFlQV29rdzM1WUpSVWM1VDZRVlpjdzFGSU9BbnNNT0NFemM5LXA4QXRxcGhiYkRMYWhJWUZxRWVCajhDYm1XZGpzei1vc081Uk9ZR1RkSUdYSGRsOUxiSF9HSlFZQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNSGxSSG1OM0xLa1pER0RtVFQ4bWNGYnJTVjFiNzIwR1EzZTFfdmZGU2gtZHJucjZrTEhoQV9kUTdNeFlQV29rdzM1WUpSVWM1VDZRVlpjdzFGSU9BbnNNT0NFemM5LXA4QXRxcGhiYkRMYWhJWUZxRWVCajhDYm1XZGpzei1vc081Uk9ZR1RkSUdYSGRsOUxiSF9HSlFZQQ?oc=5\" target=\"_blank\">Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-27T16:09:50+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNidDB1LVRVNk1hRkNkVkYySVB4b0tnZVBwZzJrdGhOcTFwbzJCbWN2dXNsTGFhYWl3a0tEZENMdndQc1NOVG8ycG1vVm5GNUhKbWRjYmtlMXFfQTNiYnBIdUczWk1fREk3Rkg0eGdQMnRMSmFKaWlTM00zVUVsR0RWYnFUNjBoY2YxMw?oc=5\" target=\"_blank\">Meta Is Up 13.3% in 2026 on Muse Hype. Evercore Sees $45 Billion a Year From It by 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "2026-12-27T16:37:03+00:00",
+      "source": "Yahoo Finance"
+    },
+    {
+      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJSMkl3RUtNeTZQQ251VnZ5V1JNWG1WSWJHd2FtdU5MMWhrMElVMDEtZHRfLUhnTEpDZEJUU0VxTnkwVEZNVllyRmxWM0pOSjVtMElma3ctcDJDVWxFNEZwYkVhMWlFWVBWME1temx5LXpSaUlsRDNycWR0NUNDZnNkTXI1bGkwZjVHQlpGbw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOODJSMkl3RUtNeTZQQ251VnZ5V1JNWG1WSWJHd2FtdU5MMWhrMElVMDEtZHRfLUhnTEpDZEJUU0VxTnkwVEZNVllyRmxWM0pOSjVtMElma3ctcDJDVWxFNEZwYkVhMWlFWVBWME1temx5LXpSaUlsRDNycWR0NUNDZnNkTXI1bGkwZjVHQlpGbw?oc=5\" target=\"_blank\">Amazon said to be eyeing Meta, OpenAI for AI shopping assistants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
+      "published": "2026-12-26T13:33:32+00:00",
+      "source": "Seeking Alpha"
+    },
+    {
+      "title": "Pixelworks Signs TrueCut Licensing Deal With Meta - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMG1tVUtRTnlFdlNCVHRzZnZ1TkZLcHMxTkRCSDVMTTRnbHJaMmFDejRHdmhMRWZaRU9zOGZySFRoV1BidDZIb3IwVWtEVUxTakI2c1pjNFRBaFVDOGFLbXppcV8xSmg1aUNfV19BZ3VMVWU2R0hCSlpmaUlhdk5hMmxvcDhsd0V4MmszTG4xS3NySGxlS1RPUEo0NDJINnhTSnRfZQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQMG1tVUtRTnlFdlNCVHRzZnZ1TkZLcHMxTkRCSDVMTTRnbHJaMmFDejRHdmhMRWZaRU9zOGZySFRoV1BidDZIb3IwVWtEVUxTakI2c1pjNFRBaFVDOGFLbXppcV8xSmg1aUNfV19BZ3VMVWU2R0hCSlpmaUlhdk5hMmxvcDhsd0V4MmszTG4xS3NySGxlS1RPUEo0NDJINnhTSnRfZQ?oc=5\" target=\"_blank\">Pixelworks Signs TrueCut Licensing Deal With Meta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "published": "2026-12-27T16:38:59+00:00",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal - Lee News Central",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNclpwaU0taUVia3BOaXZnUUstVy1vcklQeUJ3dkgtaTBtNlBSckxHbHc1aUw0UUdFUWZ0UDA3RGZtY0piRGxXYmxPaUxGWXZ1WmdZTWdHOEpmM293LTJmSW1OazM4NXg5c2lpRjZQSi02WEF5SlRZS2VzQmZQYVc4eUplTlMwMEIwT2FHUG5Od3pwSXpUd29QT0Y2VTZyV2lyRHFBSlpmYWdiWUJsWUhnZkNsc0Zab0JfNmFqS0d6WWxCR3JjajhLeVMxR013TnBKU3MwMWlCRGdUdl9xYTRjajJFOVJWbkswM3BKeDgteXNVZDlHTTBPZDhOYkwyRFNhY3JN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxNclpwaU0taUVia3BOaXZnUUstVy1vcklQeUJ3dkgtaTBtNlBSckxHbHc1aUw0UUdFUWZ0UDA3RGZtY0piRGxXYmxPaUxGWXZ1WmdZTWdHOEpmM293LTJmSW1OazM4NXg5c2lpRjZQSi02WEF5SlRZS2VzQmZQYVc4eUplTlMwMEIwT2FHUG5Od3pwSXpUd29QT0Y2VTZyV2lyRHFBSlpmYWdiWUJsWUhnZkNsc0Zab0JfNmFqS0d6WWxCR3JjajhLeVMxR013TnBKU3MwMWlCRGdUdl9xYTRjajJFOVJWbkswM3BKeDgteXNVZDlHTTBPZDhOYkwyRFNhY3JN?oc=5\" target=\"_blank\">Meta planned to scan and destroy millions of books for AI, court docs reveal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lee News Central</font>",
+      "published": "2026-12-26T16:30:00+00:00",
+      "source": "Lee News Central"
+    }
+  ],
+  "product_launches": [
+    {
+      "title": "Everything We Announced at Meta Connect 2026 - www.meta.com",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Jd1Zrc1RBOXgxcFEzbnlYemlFdUpfVmRHUzBMeldPRWhzM1FxZTFMRVN4aTBFT3dKLW1UV0RVMlZvdDZVUVdXTGNHZjc0a3l6ekFqcV9CVWFFYVhzOThXSlgxbUJRclVhTXVZbGFoOEpNeXZDLWRN?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1Jd1Zrc1RBOXgxcFEzbnlYemlFdUpfVmRHUzBMeldPRWhzM1FxZTFMRVN4aTBFT3dKLW1UV0RVMlZvdDZVUVdXTGNHZjc0a3l6ekFqcV9CVWFFYVhzOThXSlgxbUJRclVhTXVZbGFoOEpNeXZDLWRN?oc=5\" target=\"_blank\">Everything We Announced at Meta Connect 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.meta.com</font>",
+      "published": "2026-09-23T07:00:00+00:00",
+      "source": "www.meta.com"
+    },
+    {
+      "title": "What I Learned Spending Thousands on Meta Ads to Launch a New Product - Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNemp1MXRucERjRVdGUTBlUUc0LVI2dG5uREZNd3libnVqYXp6TzNtdTJNU0RaX204Nkh0WnRnbHY5RXdZXzV0dUhWdno0UFRjMDg3bVpkMVhKbmt5YXF3RU5iUVdmSndUMFJXbDZyaXFXajhlVmQwS3JhMllpWmFlSVFsUEpiUFYzYWN1UnY0YUhrNDduZHNUS0dZM1hiVkVJVWJfeWlydFJ1RFFRX3pnN0hlOGF3eVJ5c2c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNemp1MXRucERjRVdGUTBlUUc0LVI2dG5uREZNd3libnVqYXp6TzNtdTJNU0RaX204Nkh0WnRnbHY5RXdZXzV0dUhWdno0UFRjMDg3bVpkMVhKbmt5YXF3RU5iUVdmSndUMFJXbDZyaXFXajhlVmQwS3JhMllpWmFlSVFsUEpiUFYzYWN1UnY0YUhrNDduZHNUS0dZM1hiVkVJVWJfeWlydFJ1RFFRX3pnN0hlOGF3eVJ5c2c?oc=5\" target=\"_blank\">What I Learned Spending Thousands on Meta Ads to Launch a New Product</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Entrepreneur</font>",
+      "published": "2026-11-13T08:00:00+00:00",
+      "source": "Entrepreneur"
+    },
+    {
+      "title": "Apple to Launch this New Product to Compete with Meta - TelecomTalk",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zQmdDampubXNSUjUwZ1NtZE5JYXV6dWxFZXVmYXRTbXBaemRWUG1OSW9ZSFAyUVZmbWNxY2tTY3hiSzM3QVo2S0lWd0VPTUZUZS02R1dVdTJINnlKbkVkLTNLTU43UXB0NHRVRFNPRml6VGJ1?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9zQmdDampubXNSUjUwZ1NtZE5JYXV6dWxFZXVmYXRTbXBaemRWUG1OSW9ZSFAyUVZmbWNxY2tTY3hiSzM3QVo2S0lWd0VPTUZUZS02R1dVdTJINnlKbkVkLTNLTU43UXB0NHRVRFNPRml6VGJ1?oc=5\" target=\"_blank\">Apple to Launch this New Product to Compete with Meta</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TelecomTalk</font>",
+      "published": "2026-12-26T05:48:38+00:00",
+      "source": "TelecomTalk"
+    },
+    {
+      "title": "Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027 - The Information",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQejFwM3NHQXF4NnREQTN4SFItWW9xUGhMRTUwRnBaWktVN2lndkhBWlRGdEdjUExFVTM3WkFsdFozd1Bjam53bmdmWGN1SU1yc0sxUHRvS3BJamp5enBQUjMxcWIzQjk2M2Q2TXlxODQwaE5ldUc1SmlSaFphM2dOYThuc2d4Vmc4YTNkNFIyc25Ibnl2TTlWenJ3bjcwWWNpTGc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQejFwM3NHQXF4NnREQTN4SFItWW9xUGhMRTUwRnBaWktVN2lndkhBWlRGdEdjUExFVTM3WkFsdFozd1Bjam53bmdmWGN1SU1yc0sxUHRvS3BJamp5enBQUjMxcWIzQjk2M2Q2TXlxODQwaE5ldUc1SmlSaFphM2dOYThuc2d4Vmc4YTNkNFIyc25Ibnl2TTlWenJ3bjcwWWNpTGc?oc=5\" target=\"_blank\">Meta Plans Enterprise Version of Its Muse Assistant in First Half of 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Information</font>",
+      "published": "2026-12-17T08:00:00+00:00",
+      "source": "The Information"
+    },
+    {
+      "title": "Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPekRfOWhWN091bFhhclctLUhyTzFJZDZYUjlCM0ZuTmQxZW9ESURKelNhRmJqSVVjV1RkQXlxeTNRNnlVODF5YXZaeEgyLU5zRW42MzhRLVFaZnZTa1VELWNWT3E3SEZZbEJCd1FfX1BmV25STXcyUVZPNjVCdDJXR2R5cXpmYnRONWt3TDdEdHlWSzhpLVh1TmFkU2g?oc=5\" target=\"_blank\">Meta launches first AI-powered device Muse Charm for $299 — offering alternative to smartphones, smart glasses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
+      "published": "2026-12-01T08:00:00+00:00",
+      "source": "New York Post"
+    }
+  ],
   "stock": {
     "ticker": "META",
     "currency": "USD",
